@@ -411,7 +411,7 @@ names_rd=fieldnames(MLO_rd);
 names_clap=names_rd(contains(names_rd,"clap"));
 for i=1:length(names_clap) %[output:group:999e2b96]
    
-indclap=MLO_rd.(names_clap{i})==0 %[output:7e02fb23] %[output:5ed40e7d] %[output:664f69b0] %[output:95c1242a] %[output:0790e93a] %[output:4591500e] %[output:8031940b] %[output:2d4fa781] %[output:51d6c39c] %[output:13ea656f] %[output:1544e39f]
+indclap=MLO_rd.(names_clap{i})==0 %[output:0672f02d] %[output:9b98c0be] %[output:0cf26833] %[output:29fe5339] %[output:2d24b43d] %[output:2a25b478] %[output:23f31243] %[output:796a0dce] %[output:36043b29] %[output:512521ae] %[output:639aefa0]
 MLO_rd.(names_clap{i})(indclap)=NaN;
 end %[output:group:999e2b96]
 % Use the homogenized time series BsB_S1S10
@@ -497,6 +497,8 @@ MLO_tr.BaG_ae_psap_clap_ae33=[];
 clear MLO_expA_tr MLO_expSC_tr MLO_cal2 MLO_rd_old;
 %%
 
+%%
+
 [MLO_result_MK,MLO_result_LMSlog,MLO_result_LMSlin]=all_trend_STN(MLO_tr,MLO_st); %[output:7daca7d3] %[output:691d70ae] %[output:56b72ec6] %[output:4cbd50fa] %[output:8767859a] %[output:11b066ec] %[output:009c4dd0] %[output:29858109] %[output:8c609ceb] %[output:43878f87] %[output:92137970] %[output:0a50c7ad] %[output:9533c316] %[output:96569083] %[output:3f72c21c] %[output:8a64f282] %[output:819da75a] %[output:5ad1ea29] %[output:0ac26fcc] %[output:21f31491] %[output:47f7eba9] %[output:184e0113] %[output:8b5c357c] %[output:9dfc1fb3] %[output:72c69771] %[output:92bbcedd] %[output:40aa086e] %[output:18c8d889] %[output:53b4c1d4] %[output:77ee198a] %[output:6577f61e] %[output:21cf559b] %[output:6ba35594] %[output:914fd866] %[output:4a8a6645] %[output:94b07b84] %[output:16cee0e4] %[output:07b88436] %[output:94d83b3f] %[output:7261d18d] %[output:6c4e33ba] %[output:44f1c894] %[output:43e6e121] %[output:5ca5a6ff] %[output:32a14f56] %[output:71e76d47] %[output:7ab5e6f4] %[output:34001b96] %[output:5f3e610b] %[output:106c22b1] %[output:782857ca] %[output:41d65df9] %[output:1891fe05] %[output:38c80f41] %[output:2b079263] %[output:0874b400] %[output:881ddcf0] %[output:44031ae0] %[output:34396911] %[output:27c4bfa6] %[output:4a0ad7c1] %[output:65e8ab02] %[output:6d460f76] %[output:164e8471] %[output:50dc1af8] %[output:5f574c25] %[output:450a624e] %[output:74e66a45] %[output:6a5fabc0] %[output:7675f741] %[output:24aa0d05] %[output:57521f4e] %[output:435b04ff] %[output:5834e47b] %[output:51c0283c] %[output:03ea7eb2] %[output:8cb754ed] %[output:2521d800] %[output:96422d9e] %[output:6b93ccef] %[output:1ff1e6a5] %[output:5a750aa8] %[output:3a652dd5] %[output:6a45a07e] %[output:440cb725] %[output:03527de8] %[output:62b980ac] %[output:145cb312] %[output:1fb44726] %[output:9a72e9db] %[output:970d9f46] %[output:627b9ef2] %[output:7bb8a256] %[output:047d3508] %[output:53258313] %[output:00eb0146] %[output:5f73b0d6] %[output:61911cd4] %[output:9d41c5c9] %[output:0e4470d9] %[output:4e2b6092] %[output:6f127a96] %[output:4b83007b] %[output:0484a902] %[output:11101af8] %[output:37495a31] %[output:3c309555] %[output:74ccd857] %[output:14be6490] %[output:65bbdc35] %[output:196cb9c7] %[output:6e09b832] %[output:51081c51] %[output:5d738641] %[output:8f359d5a] %[output:4481adb1] %[output:40ddc0bb] %[output:547dbc7b] %[output:3725f127] %[output:75f627c0] %[output:4ccb3eb6] %[output:5df4caf1] %[output:03d4c46f] %[output:5d7ad6d2] %[output:27351042] %[output:4a092aea] %[output:1540ae5a] %[output:81dcf9e7] %[output:03814767] %[output:3c0856bc] %[output:644bdff9] %[output:49c60f87] %[output:08f093fe] %[output:6afaeda3] %[output:1537097e] %[output:50a0bede] %[output:3bd90208] %[output:6bb0d786] %[output:4925dd53] %[output:7f550899] %[output:77943ab5] %[output:5744ba15] %[output:8431292a] %[output:1c856963] %[output:5c9fe296] %[output:11153c03] %[output:2693967a] %[output:39a6b9c9] %[output:64f431c9] %[output:72d925c7] %[output:9e3df2f5] %[output:173985e8] %[output:2c0fdeaf] %[output:3ce2d07c] %[output:21497ac0] %[output:02bba6a4] %[output:5ee0f6eb] %[output:1f63a72f] %[output:96ec5789] %[output:9a056215] %[output:7cca7a2c] %[output:4549027b] %[output:4115420d] %[output:8d4861a9] %[output:0931055f] %[output:350777ed] %[output:1a4e8313] %[output:1ee5317e] %[output:84db3364] %[output:10d3ba1e] %[output:61806ca5] %[output:63e1ac1d] %[output:7aac0809] %[output:2fba3f96] %[output:2dd0c217] %[output:0a526f37] %[output:1e8ae956] %[output:1b27364e] %[output:6ba2f081] %[output:9c95ff84]
 % make only one time series with homo1 and AE33 data (abs, expA and SSA)
 % not sure it is necessary
@@ -524,19 +526,30 @@ writetable(MLO_result_LMSlin_present,'MLO_res_LMSlin_present.txt'); %, 'delimite
 % compute all trend only until 2022 for coherence for map
 P10=timerange('2023-01-01','2026-01-01');
 MLO_tr22=MLO_tr;
-MLO_tr22(P10,:)=NaN; %[output:3d619543]
+names22=fieldnames(MLO_tr22);
+for i=1:numel(names22)-3
+MLO_tr22.(names22{i})(P10)=NaN;
+end
+% remove not used data
+MLO_tr22.Ba3_A82_ae33=[];
+MLO_tr22.expA_fit=[];
+MLO_tr22.SSA0AE=[];
+MLO_tr22.expS_bg_MLO_tr=[];
+MLO_tr22.expS_gr=[];
+MLO_tr22.expS_br=[];
+
 %%
 % NO this: use all data but only not Ba3 for present trend
-[MLO_result_MK22,MLO_result_LMSlog22,MLO_result_LMSlin22]=all_trend_STN(MLO_tr,MLO_st); %[output:59e5c07c] %[output:98f1737e] %[output:6a259ee5] %[output:30107ed0] %[output:86913e46] %[output:86ae1794] %[output:0d65490a] %[output:1fb13ebd] %[output:17813802] %[output:62813a08] %[output:57d58dda] %[output:7dbfbb5b] %[output:281b8db5] %[output:9703e02a] %[output:75e1381e] %[output:433c385b] %[output:9012bd15] %[output:432e6906] %[output:98bdac5e] %[output:91e26909] %[output:3d068893] %[output:89132f54] %[output:20dd97a2] %[output:59bbc593] %[output:2c998b4e] %[output:61384b29] %[output:676b78ab] %[output:1de67dfe] %[output:1555129b] %[output:63316fac] %[output:6852646d] %[output:49ad3ea2] %[output:31881498] %[output:89c25b2e] %[output:431a590d] %[output:3d4f5acc] %[output:44b6fe82] %[output:8c1b98ab] %[output:0dceedde] %[output:9dafe738] %[output:4d5d3991] %[output:0b49fca7] %[output:57e28deb] %[output:229a40b4] %[output:9f66856c] %[output:9b56944a] %[output:98c72be3] %[output:8b70f32f] %[output:22372109] %[output:97dfb77a] %[output:93ed799a] %[output:9a30654e] %[output:5ad853e2] %[output:94afcfa6] %[output:3cb0572b] %[output:10869dee] %[output:511a9ba0] %[output:11c2cc34] %[output:28efcf19] %[output:8c9fc4d7] %[output:7d6adce1] %[output:92d1bc50] %[output:771ddec4] %[output:48187208] %[output:5b471001] %[output:55e80d49] %[output:2b9f215a] %[output:9adc4cad] %[output:355379ca] %[output:3a82d0c1] %[output:8373293f] %[output:3d0d2235] %[output:67ac51ca] %[output:9cfe8fa2] %[output:22d5e231] %[output:302840ca] %[output:550ea67e] %[output:372051f5] %[output:083af83f] %[output:860b4267] %[output:6b7bcdb1] %[output:2d88d7fc] %[output:515cd56f] %[output:37f4ed21] %[output:4b21e9b5] %[output:1b7fe61b] %[output:310232db] %[output:6487bf70] %[output:3f4d62cd] %[output:66532130] %[output:4c5523b3] %[output:06d28da8] %[output:00135a40] %[output:9a07706f] %[output:858bea75] %[output:628d544e] %[output:00aecbf3] %[output:9610ba5f] %[output:82fac96f] %[output:12419720] %[output:0e3b2499] %[output:87bf7e4b] %[output:3a16d8ca] %[output:77e60e6f] %[output:65915a7b] %[output:6bacbedd] %[output:93276de6] %[output:6db1c725] %[output:7ad67874] %[output:69b7c3e9] %[output:190530e9] %[output:46ed0118] %[output:370377e0] %[output:309bfdfb] %[output:3f1bb495] %[output:55542bd7] %[output:15a6f9f1] %[output:44b2e047] %[output:1359598b] %[output:8ce27118] %[output:9dbdb39d] %[output:31f421e2] %[output:35fc1edd] %[output:5558999d] %[output:4d1a220d] %[output:40ab9bdc] %[output:4f465fd1] %[output:394eb751] %[output:18a11ff6] %[output:5ae7b219] %[output:6dee4860] %[output:6f88328c] %[output:5a2be3a6] %[output:094299d1] %[output:68ff7093] %[output:94f290f7] %[output:892e4778] %[output:8ed20ad6] %[output:6ac1ba10] %[output:1f3cd523] %[output:4d1772be] %[output:583b9292] %[output:2ca426da] %[output:059a2990] %[output:2fd1e05c] %[output:4c1cef6b] %[output:45f57394] %[output:7ef74ba3] %[output:3358b62c] %[output:0ae26367] %[output:51c88e2c] %[output:04b6eb43] %[output:4d249b88] %[output:85986063] %[output:3f90aed5] %[output:346d758c] %[output:80b93dc6] %[output:26b2ce6c] %[output:67d1ee70] %[output:5055efa3] %[output:8633091b] %[output:28754ac1] %[output:66b79876] %[output:71e84bf7] %[output:463028d2] %[output:8a02e87f] %[output:71f84cf7] %[output:12724ccc] %[output:214e3706] %[output:3c89837d] %[output:3d516f1d] %[output:5f772d61] %[output:130f004f] %[output:6de7d553] %[output:400a7d65] %[output:4f965591] %[output:148c6383] %[output:76af6f19] %[output:77849cf2] %[output:757a5e2f] %[output:06978dce] %[output:3a4db530] %[output:2362cc63] %[output:41595d72] %[output:51b040a8] %[output:5e3c6c8f] %[output:327ea8ad] %[output:8e21ce04] %[output:3609f707] %[output:0a1dedf0] %[output:97c71e2b] %[output:31c0cb8e] %[output:69a4bc62] %[output:8c6a82ec] %[output:33cb0187] %[output:41263c8d] %[output:2e7dbdc0] %[output:47edae40] %[output:1f053cf7] %[output:95a971e1] %[output:334a2840] %[output:49204063] %[output:6804cc6d] %[output:75d5ffed] %[output:95a232f0] %[output:15857ebd] %[output:6be91978] %[output:8c694714] %[output:855e2d48] %[output:824a3d00] %[output:83d45c79] %[output:96a1fc1e] %[output:9db438f5] %[output:98fa302a] %[output:48031cf5] %[output:2261c2dd] %[output:95723cc6] %[output:295e44d9] %[output:42f76616] %[output:90e4dc8e] %[output:67858de1] %[output:32b5fb61] %[output:3eaa9cc1] %[output:635de8f2] %[output:0857736b] %[output:9293f623] %[output:12f37b2a] %[output:829ac9f7] %[output:71cf94ce] %[output:4703aac0] %[output:20edc517] %[output:36a2bd34] %[output:370831e2] %[output:19f3464a] %[output:2c29ba4b] %[output:1929e0bb] %[output:8c906ac7] %[output:43a60f55] %[output:39c35e9d] %[output:47cea7b7] %[output:7ca87854] %[output:2668f26a] %[output:7edeab23] %[output:0140b7a6] %[output:13fffbdc] %[output:01c2ea91] %[output:81f8a675] %[output:3fcd517c] %[output:41702c92] %[output:3292f211] %[output:1168d03b] %[output:72016153] %[output:530ae009] %[output:03355161] %[output:45adebb6] %[output:2104104e] %[output:5fa3211b] %[output:6b15c5ea] %[output:2d16e8a1] %[output:02e090a3] %[output:456c9889] %[output:96d5c9d8] %[output:0d93a46b] %[output:6aa4ba47] %[output:2dfe4951] %[output:2e506fda] %[output:033dfb7d] %[output:929df44a] %[output:0e38ca1a] %[output:85d6be29] %[output:12249d04] %[output:6b9ff3a1] %[output:2c9e9183] %[output:3885dcb7] %[output:73abecde] %[output:3f45b41b] %[output:69e60037] %[output:9e8543d6] %[output:6f6eb02f] %[output:25ce1c9c] %[output:8b5febd5] %[output:5033a840] %[output:3187f9a7] %[output:7708404f] %[output:710924d6] %[output:79e4fc6f] %[output:98dbb739] %[output:51447b7c] %[output:9655d290] %[output:135f7590] %[output:84d006e3] %[output:1c7575f9] %[output:04f69dfb] %[output:1f2ebffe] %[output:34eb889f] %[output:252917bf] %[output:9a7635e6] %[output:0721f5a4] %[output:345642f3] %[output:32a01465] %[output:0fc3f6c8] %[output:99312fe7] %[output:6c78418b] %[output:52d68318] %[output:0acd2952] %[output:7ee41ed6] %[output:62789c26] %[output:15501e2e] %[output:6949bef0] %[output:5f75a1eb] %[output:103734d1] %[output:147192cb] %[output:8dffcf54] %[output:56e3d87e] %[output:4b660e78] %[output:7df7f2ad] %[output:1da6e4a6] %[output:3bc478d1] %[output:8d00033c] %[output:884fc1cd] %[output:3627716b] %[output:8c5ffa0c] %[output:96e7b1b0] %[output:97fff6f7] %[output:4629151d] %[output:060eef26] %[output:87210ed5] %[output:4b014e8f] %[output:11524587] %[output:2cd24c98] %[output:0d156e82] %[output:328b7726] %[output:1da066bd] %[output:87f7d9b4] %[output:383cfe7c] %[output:6c2778f5] %[output:186116fe] %[output:24aa8ffb] %[output:9a0ecb32] %[output:5fda4f5e] %[output:22fbca55] %[output:60595b92] %[output:5921b86b] %[output:87e484a8] %[output:236ed6c2] %[output:8dafb288] %[output:8b934d7d] %[output:51e6f097] %[output:5d60b099] %[output:229611ec] %[output:54f1c4b7] %[output:4d07ab76] %[output:1fd01ed7] %[output:2d60b6cc] %[output:419ff267] %[output:2b07e8b6] %[output:24acbd94] %[output:2f07897e] %[output:104a27a1] %[output:08595ca8] %[output:0a7d86dc] %[output:4e7f48be] %[output:98e67a13] %[output:162edff5] %[output:7111247d] %[output:3f52226f] %[output:0cd432ee] %[output:3dd51346] %[output:792e1ccf] %[output:0291b4f0] %[output:665930fa] %[output:8e9e22bb] %[output:0aa4eb7c] %[output:10d457b6] %[output:9be7d1ca] %[output:2bd576fb] %[output:4bf0237d] %[output:266a4e2a] %[output:59768bd8] %[output:21d1bb56] %[output:3cc784db] %[output:9e7aa3d7] %[output:071e8ea0] %[output:8eb9d1ec] %[output:57b48c07] %[output:33fe7673] %[output:1a5f3c19] %[output:9ab16a12] %[output:17559201] %[output:97a9ea44] %[output:30ffd511] %[output:37ab7f95] %[output:38122745] %[output:131aff81] %[output:9b8c9542] %[output:2079614f] %[output:8cbf4444] %[output:682df635] %[output:2b62cd3e] %[output:74ea0433] %[output:450fa3e5] %[output:054a135e] %[output:8c7f84d9] %[output:05aa815e] %[output:1f8c873b] %[output:62cf130a] %[output:8dbac247] %[output:2c5c8e72] %[output:889e801b] %[output:73e99599] %[output:25befab1] %[output:70dab343] %[output:2076871c] %[output:94f630f5] %[output:3cfdb78e] %[output:59bcc8e3] %[output:236fa145] %[output:395f53f9] %[output:31ba1dda] %[output:22917fba] %[output:1528eb93] %[output:55a00260] %[output:3afcb33e] %[output:435725cb]
+[MLO_result_MK22,MLO_result_LMSlog22,MLO_result_LMSlin22]=all_trend_STN(MLO_tr22,MLO_st); %[output:59e5c07c] %[output:98f1737e] %[output:6a259ee5] %[output:30107ed0] %[output:86913e46] %[output:86ae1794] %[output:0d65490a] %[output:1fb13ebd] %[output:17813802] %[output:62813a08] %[output:57d58dda] %[output:7dbfbb5b] %[output:281b8db5] %[output:9703e02a] %[output:75e1381e] %[output:433c385b] %[output:9012bd15] %[output:432e6906] %[output:98bdac5e] %[output:91e26909] %[output:3d068893] %[output:89132f54] %[output:20dd97a2] %[output:59bbc593] %[output:2c998b4e] %[output:61384b29] %[output:676b78ab] %[output:1de67dfe] %[output:1555129b] %[output:63316fac] %[output:6852646d] %[output:49ad3ea2] %[output:31881498] %[output:89c25b2e] %[output:431a590d] %[output:3d4f5acc] %[output:44b6fe82] %[output:8c1b98ab] %[output:0dceedde] %[output:9dafe738] %[output:4d5d3991] %[output:0b49fca7] %[output:57e28deb] %[output:229a40b4] %[output:9f66856c] %[output:9b56944a] %[output:98c72be3] %[output:8b70f32f] %[output:22372109] %[output:97dfb77a] %[output:93ed799a] %[output:9a30654e] %[output:5ad853e2] %[output:94afcfa6] %[output:3cb0572b] %[output:10869dee] %[output:511a9ba0] %[output:11c2cc34] %[output:28efcf19] %[output:8c9fc4d7] %[output:7d6adce1] %[output:92d1bc50] %[output:771ddec4] %[output:48187208] %[output:5b471001] %[output:55e80d49] %[output:2b9f215a] %[output:9adc4cad] %[output:355379ca] %[output:3a82d0c1] %[output:8373293f] %[output:3d0d2235] %[output:67ac51ca] %[output:9cfe8fa2] %[output:22d5e231] %[output:302840ca] %[output:550ea67e] %[output:372051f5] %[output:083af83f] %[output:860b4267] %[output:6b7bcdb1] %[output:2d88d7fc] %[output:515cd56f] %[output:37f4ed21] %[output:4b21e9b5] %[output:1b7fe61b] %[output:310232db] %[output:6487bf70] %[output:3f4d62cd] %[output:66532130] %[output:4c5523b3] %[output:06d28da8] %[output:00135a40] %[output:9a07706f] %[output:858bea75] %[output:628d544e] %[output:00aecbf3] %[output:9610ba5f] %[output:82fac96f] %[output:12419720] %[output:0e3b2499] %[output:87bf7e4b] %[output:3a16d8ca] %[output:77e60e6f] %[output:65915a7b] %[output:6bacbedd] %[output:93276de6] %[output:6db1c725] %[output:7ad67874] %[output:69b7c3e9] %[output:190530e9] %[output:46ed0118] %[output:370377e0] %[output:309bfdfb] %[output:3f1bb495] %[output:55542bd7] %[output:15a6f9f1] %[output:44b2e047] %[output:1359598b] %[output:8ce27118] %[output:9dbdb39d] %[output:31f421e2] %[output:35fc1edd] %[output:5558999d] %[output:4d1a220d] %[output:40ab9bdc] %[output:4f465fd1] %[output:394eb751] %[output:18a11ff6] %[output:5ae7b219] %[output:6dee4860] %[output:6f88328c] %[output:5a2be3a6] %[output:094299d1] %[output:68ff7093] %[output:94f290f7] %[output:892e4778] %[output:8ed20ad6] %[output:6ac1ba10] %[output:1f3cd523] %[output:4d1772be] %[output:583b9292] %[output:2ca426da] %[output:059a2990] %[output:2fd1e05c] %[output:4c1cef6b] %[output:45f57394] %[output:7ef74ba3] %[output:3358b62c] %[output:0ae26367] %[output:51c88e2c] %[output:04b6eb43] %[output:4d249b88] %[output:85986063] %[output:3f90aed5] %[output:346d758c] %[output:80b93dc6] %[output:26b2ce6c] %[output:67d1ee70] %[output:5055efa3] %[output:8633091b] %[output:28754ac1] %[output:66b79876] %[output:71e84bf7] %[output:463028d2] %[output:8a02e87f] %[output:71f84cf7] %[output:12724ccc] %[output:214e3706] %[output:3c89837d] %[output:3d516f1d] %[output:5f772d61] %[output:130f004f] %[output:6de7d553] %[output:400a7d65] %[output:4f965591] %[output:148c6383] %[output:76af6f19] %[output:77849cf2] %[output:757a5e2f] %[output:06978dce] %[output:3a4db530] %[output:2362cc63] %[output:41595d72] %[output:51b040a8] %[output:5e3c6c8f] %[output:327ea8ad] %[output:8e21ce04] %[output:3609f707] %[output:0a1dedf0] %[output:97c71e2b] %[output:31c0cb8e] %[output:69a4bc62] %[output:8c6a82ec] %[output:33cb0187] %[output:41263c8d] %[output:2e7dbdc0] %[output:47edae40] %[output:1f053cf7] %[output:95a971e1] %[output:334a2840] %[output:49204063] %[output:6804cc6d] %[output:75d5ffed] %[output:95a232f0] %[output:15857ebd] %[output:6be91978] %[output:8c694714] %[output:85a590a7] %[output:60b0f289] %[output:503f5d19] %[output:70fe4240] %[output:58b44000] %[output:3612415c] %[output:10051d48] %[output:2a0e132a] %[output:43549cd5] %[output:70fcd1de] %[output:38e7b637] %[output:028ac8d0] %[output:4d55d409] %[output:06f986f8] %[output:1cad91b9] %[output:4d87fdf7] %[output:3b9f92c4] %[output:48641887] %[output:0774a269] %[output:7830527c] %[output:83c6de11] %[output:9532f5a7] %[output:4d66b9ff] %[output:5fd6bb6f] %[output:982d48d9] %[output:59dcce31] %[output:4af9a7b4] %[output:967af17e] %[output:15724007] %[output:22c13ba5] %[output:2df6301e] %[output:7864844a] %[output:38e2c52c] %[output:65319a76] %[output:126eb586] %[output:30522512] %[output:73b40c8a] %[output:34c5f883] %[output:9a235fbf] %[output:02f37b91] %[output:5ec726c5] %[output:87427a11] %[output:3819845b] %[output:469d2744] %[output:01072365] %[output:7c470203] %[output:4136521d] %[output:4217a766] %[output:206f03a0] %[output:6f51b028] %[output:43fb74a1] %[output:11ea5f3a] %[output:27b3790a] %[output:2074a873] %[output:2b31c707] %[output:296ae6fe] %[output:3b1122e7] %[output:4ca22345] %[output:8fa549c6] %[output:270270bb] %[output:6b0dea36] %[output:84a60982] %[output:7bab4326] %[output:19a9c18d] %[output:5f9e7e9a] %[output:1b8f679a] %[output:7e30aa1b] %[output:5c0988bc] %[output:1a669744] %[output:870f19ba] %[output:74a2b67f] %[output:4f24da61] %[output:8746e3ac] %[output:1b470b8c] %[output:189cb041] %[output:3ddaae66] %[output:940760cd] %[output:17e16dea] %[output:08a1dd9c] %[output:89374d2f] %[output:9864a6ef] %[output:19d3ece8] %[output:392bda5a] %[output:95aa21cd] %[output:1ec7502d] %[output:5aaf4789] %[output:92aec487] %[output:01e1317e] %[output:5d5c4cc6] %[output:246d4f05] %[output:2fd0260e] %[output:19dd7096] %[output:8a63d2eb] %[output:7954b69c] %[output:7a948f60] %[output:183b6578] %[output:48d9c3dc] %[output:8590693e] %[output:0c3f3635] %[output:6a9d4ae3] %[output:8f6dd043] %[output:0a36af8c] %[output:9b1513aa] %[output:75d8077a] %[output:9b521442] %[output:68520171] %[output:78d92ec7] %[output:9c46fee3] %[output:13bd061c] %[output:03c9cd76] %[output:4fe25557] %[output:7b4ffff6] %[output:437f2da5] %[output:5285cadd] %[output:19bb67ce] %[output:637c5cc4] %[output:3b5580cc] %[output:5e202617] %[output:41ee94cf] %[output:92681fae] %[output:7a2d280e] %[output:70bbfcff] %[output:93b67c32] %[output:2dec8d78] %[output:0d8c5cd4] %[output:7bdc133c] %[output:94750525] %[output:2dd658c6] %[output:6fdac0dc] %[output:35e389ea] %[output:110ca3c4] %[output:9e3936d8] %[output:4307bcbf] %[output:99b94b40] %[output:26cf6dba] %[output:33a96fe7] %[output:21755663] %[output:668e9f0b] %[output:6a390855] %[output:83bcd575] %[output:98396547] %[output:2d1a43e1] %[output:05b40d30] %[output:6ecbc0f2] %[output:86ea6d83] %[output:607561c7] %[output:6c5f2fb8] %[output:60fe99d3] %[output:85424fe6] %[output:7521d792] %[output:3e54d8ea] %[output:6109bb29] %[output:82f262ee] %[output:2e4116df] %[output:94e5de37] %[output:5c7f2e21] %[output:9feb69f3] %[output:0e6f94f1] %[output:229b7917] %[output:3dc2c875] %[output:481171a5] %[output:4ae0dbf1] %[output:74efeec7] %[output:0788f0d9] %[output:51abb557] %[output:509c1a54] %[output:4b7b542e] %[output:6fe07aca] %[output:330f20ca] %[output:271414ba] %[output:4750c29a] %[output:0351c7f8] %[output:01b8c683] %[output:5c5d2b50] %[output:0f203f7d] %[output:97197048] %[output:7a4740ca] %[output:52be3320] %[output:3662f806] %[output:6afe91db] %[output:9341266c] %[output:0bb60c94] %[output:1e34a5da] %[output:5d52eeb6] %[output:1c80130e] %[output:0b161bc7] %[output:829b2e8c] %[output:11ebabf7] %[output:4e9063a7] %[output:5b6d8b24] %[output:3d3a006e] %[output:86c52c5d] %[output:4d941863] %[output:27a519e5] %[output:8d278810] %[output:631fed44]
 % make only one time series with homo1 and AE33 data (abs, expA and SSA)
 % not sure it is necessary
 
 writetable(MLO_result_MK22,'MLO_res_MK_present_10y.txt'); %, 'delimiter',',' )
 writetable(MLO_result_LMSlog22,'MLO_res_LMSlog.txt'); 
 writetable(MLO_result_LMSlin22,'MLO_res_LMSlin.txt'); 
-plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7]
+plot_10y_in_two(MLO_result_MK22, MLO_st,'y'); %[output:80e03785] %[output:08c5cb29]
 %%
- timetable_to_netcdf(MLO_tr,'MLO_tr_def.nc'); %[output:4525a005]
+ timetable_to_netcdf(MLO_tr22,'MLO_tr_def.nc'); %[output:52c70a11] %[output:4525a005]
 
 %[appendix]{"version":"1.0"}
 %---
@@ -867,37 +880,37 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %[output:8e498ed9]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: The assignment added rows to the table, but did not assign values to all of the table's existing variables. Those variables are extended with rows containing default values."}}
 %---
-%[output:7e02fb23]
+%[output:0672f02d]
 %   data: {"dataType":"matrix","outputData":{"columns":1,"header":"18993×1 logical array","name":"indclap","rows":18993,"type":"logical","value":[["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"]]}}
 %---
-%[output:5ed40e7d]
+%[output:9b98c0be]
 %   data: {"dataType":"matrix","outputData":{"columns":1,"header":"18993×1 logical array","name":"indclap","rows":18993,"type":"logical","value":[["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"]]}}
 %---
-%[output:664f69b0]
+%[output:0cf26833]
 %   data: {"dataType":"matrix","outputData":{"columns":1,"header":"18993×1 logical array","name":"indclap","rows":18993,"type":"logical","value":[["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"]]}}
 %---
-%[output:95c1242a]
+%[output:29fe5339]
 %   data: {"dataType":"matrix","outputData":{"columns":1,"header":"18993×1 logical array","name":"indclap","rows":18993,"type":"logical","value":[["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"]]}}
 %---
-%[output:0790e93a]
+%[output:2d24b43d]
 %   data: {"dataType":"matrix","outputData":{"columns":1,"header":"18993×1 logical array","name":"indclap","rows":18993,"type":"logical","value":[["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"]]}}
 %---
-%[output:4591500e]
+%[output:2a25b478]
 %   data: {"dataType":"matrix","outputData":{"columns":1,"header":"18993×1 logical array","name":"indclap","rows":18993,"type":"logical","value":[["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"]]}}
 %---
-%[output:8031940b]
+%[output:23f31243]
 %   data: {"dataType":"matrix","outputData":{"columns":1,"header":"18993×1 logical array","name":"indclap","rows":18993,"type":"logical","value":[["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"]]}}
 %---
-%[output:2d4fa781]
+%[output:796a0dce]
 %   data: {"dataType":"matrix","outputData":{"columns":1,"header":"18993×1 logical array","name":"indclap","rows":18993,"type":"logical","value":[["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"]]}}
 %---
-%[output:51d6c39c]
+%[output:36043b29]
 %   data: {"dataType":"matrix","outputData":{"columns":1,"header":"18993×1 logical array","name":"indclap","rows":18993,"type":"logical","value":[["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"]]}}
 %---
-%[output:13ea656f]
+%[output:512521ae]
 %   data: {"dataType":"matrix","outputData":{"columns":1,"header":"18993×1 logical array","name":"indclap","rows":18993,"type":"logical","value":[["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"]]}}
 %---
-%[output:1544e39f]
+%[output:639aefa0]
 %   data: {"dataType":"matrix","outputData":{"columns":1,"header":"18993×1 logical array","name":"indclap","rows":18993,"type":"logical","value":[["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"],["0"]]}}
 %---
 %[output:7daedd72]
@@ -1569,53 +1582,50 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %[output:9c95ff84]
 %   data: {"dataType":"error","outputData":{"errorType":"runtime","text":"Output argument \"ak_ss\" (and possibly others) not assigned a value in the execution with \"nanprewhite_AR\" function.\n\nError in <a href=\"matlab:matlab.lang.internal.introspective.errorDocCallback('prewhite', 'C:\\github_trend\\Matlab\\prewhite.m', 66)\" style=\"font-weight:bold\">prewhite<\/a> (<a href=\"matlab: opentoline('C:\\github_trend\\Matlab\\prewhite.m',66,0)\">line 66<\/a>)\n[c.PW, dataARremoved, c.ss]= nanprewhite_AR(data,'alpha_ak',alpha_ak);\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nError in <a href=\"matlab:matlab.lang.internal.introspective.errorDocCallback('MK_tempAggr', 'C:\\github_trend\\Matlab\\MK_tempAggr.m', 132)\" style=\"font-weight:bold\">MK_tempAggr<\/a> (<a href=\"matlab: opentoline('C:\\github_trend\\Matlab\\MK_tempAggr.m',132,0)\">line 132<\/a>)\n    dataPW=prewhite(data, (obs{1}), resolution,'alpha_ak',alpha_ak);\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nError in <a href=\"matlab:matlab.lang.internal.introspective.errorDocCallback('seasonalKendall_main_D', 'C:\\github_trend\\aerosol_trend_analysis\\seasonalKendall_main_D.m', 149)\" style=\"font-weight:bold\">seasonalKendall_main_D<\/a> (<a href=\"matlab: opentoline('C:\\github_trend\\aerosol_trend_analysis\\seasonalKendall_main_D.m',149,0)\">line 149<\/a>)\n    result_y=struct2table(MK_tempAggr(dataGTT_deseason(:,1),resolution));\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nError in <a href=\"matlab:matlab.lang.internal.introspective.errorDocCallback('all3_trend', 'C:\\github_trend\\aerosol_trend_analysis\\all3_trend.m', 8)\" style=\"font-weight:bold\">all3_trend<\/a> (<a href=\"matlab: opentoline('C:\\github_trend\\aerosol_trend_analysis\\all3_trend.m',8,0)\">line 8<\/a>)\nTresult_MK=seasonalKendall_main_D(data,param, inst, station, resolution,varargin{:});\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nError in <a href=\"matlab:matlab.lang.internal.introspective.errorDocCallback('all_trend_STN', 'C:\\github_trend\\aerosol_trend_analysis\\all_trend_STN.m', 70)\" style=\"font-weight:bold\">all_trend_STN<\/a> (<a href=\"matlab: opentoline('C:\\github_trend\\aerosol_trend_analysis\\all_trend_STN.m',70,0)\">line 70<\/a>)\n        [Tresult_MK_25,Tresult_LMSlogi,Tresult_LMSlini]=all3_trend(data_trok,{names{i}}, inst, data_st.name, resolution,'end_year',max(data_trok.y), 'fig',1);\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"}}
 %---
-%[output:3d619543]
-%   data: {"dataType":"error","outputData":{"errorType":"runtime","text":"Error using <a href=\"matlab:matlab.lang.internal.introspective.errorDocCallback('tabular\/parenAssign', 'C:\\Program Files\\MATLAB\\R2025b\\toolbox\\matlab\\datatypes\\tabular\\@tabular\\parenAssign.m', 115)\" style=\"font-weight:bold\"> () <\/a> (<a href=\"matlab: opentoline('C:\\Program Files\\MATLAB\\R2025b\\toolbox\\matlab\\datatypes\\tabular\\@tabular\\parenAssign.m',115,0)\">line 115<\/a>)\nRight hand side of an assignment into a table must be another table or a cell array."}}
-%---
 %[output:59e5c07c]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:98f1737e]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:6a259ee5]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:30107ed0]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:86913e46]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:86ae1794]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:0d65490a]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:1fb13ebd]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:17813802]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:62813a08]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:57d58dda]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:7dbfbb5b]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:281b8db5]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:9703e02a]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:75e1381e]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:433c385b]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
@@ -1633,7 +1643,7 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:3d068893]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:89132f54]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
@@ -1681,73 +1691,73 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:44b6fe82]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:8c1b98ab]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:0dceedde]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:9dafe738]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:4d5d3991]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:0b49fca7]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:57e28deb]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:229a40b4]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:9f66856c]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:9b56944a]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:98c72be3]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:8b70f32f]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:22372109]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:97dfb77a]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:93ed799a]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:9a30654e]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:5ad853e2]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:94afcfa6]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:3cb0572b]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:10869dee]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:511a9ba0]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:11c2cc34]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:28efcf19]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:8c9fc4d7]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
@@ -1759,10 +1769,10 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:771ddec4]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:48187208]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:5b471001]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
@@ -1774,10 +1784,10 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:9adc4cad]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:355379ca]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:3a82d0c1]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
@@ -1789,10 +1799,10 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:67ac51ca]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:9cfe8fa2]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:22d5e231]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
@@ -1804,10 +1814,10 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:372051f5]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
 %[output:083af83f]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:860b4267]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
@@ -1816,67 +1826,67 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:2d88d7fc]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:515cd56f]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:37f4ed21]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:4b21e9b5]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:1b7fe61b]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:310232db]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:6487bf70]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:3f4d62cd]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:66532130]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:4c5523b3]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:06d28da8]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:00135a40]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:9a07706f]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:858bea75]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:628d544e]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:00aecbf3]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:9610ba5f]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:82fac96f]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:12419720]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:0e3b2499]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:87bf7e4b]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:3a16d8ca]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
@@ -1951,49 +1961,49 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:4f465fd1]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:394eb751]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:18a11ff6]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:5ae7b219]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:6dee4860]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:6f88328c]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:5a2be3a6]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:094299d1]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:68ff7093]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:94f290f7]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:892e4778]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:8ed20ad6]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:6ac1ba10]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:1f3cd523]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:4d1772be]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:583b9292]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
@@ -2017,76 +2027,76 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:3358b62c]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:0ae26367]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:51c88e2c]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:04b6eb43]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:4d249b88]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:85986063]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:3f90aed5]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:346d758c]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:80b93dc6]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:26b2ce6c]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:67d1ee70]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:5055efa3]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:8633091b]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:28754ac1]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:66b79876]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:71e84bf7]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:463028d2]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:8a02e87f]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:71f84cf7]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:12724ccc]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:214e3706]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:3c89837d]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:3d516f1d]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:5f772d61]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:130f004f]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
@@ -2095,10 +2105,10 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:400a7d65]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:4f965591]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
 %[output:148c6383]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
@@ -2107,7 +2117,7 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:77849cf2]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
 %[output:757a5e2f]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
@@ -2196,659 +2206,602 @@ plot_10y_in_two(MLO_result_MK, MLO_st,'y'); %[output:90727ef7] %[output:7f0e93e7
 %[output:8c694714]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:855e2d48]
+%[output:85a590a7]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:824a3d00]
+%[output:60b0f289]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:83d45c79]
+%[output:503f5d19]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:96a1fc1e]
+%[output:70fe4240]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:9db438f5]
+%[output:58b44000]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:98fa302a]
+%[output:3612415c]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:48031cf5]
+%[output:10051d48]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:2261c2dd]
+%[output:2a0e132a]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:95723cc6]
+%[output:43549cd5]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:295e44d9]
+%[output:70fcd1de]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:42f76616]
+%[output:38e7b637]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:90e4dc8e]
+%[output:028ac8d0]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:67858de1]
+%[output:4d55d409]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:32b5fb61]
+%[output:06f986f8]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:3eaa9cc1]
+%[output:1cad91b9]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:635de8f2]
+%[output:4d87fdf7]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:0857736b]
+%[output:3b9f92c4]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:9293f623]
+%[output:48641887]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:12f37b2a]
+%[output:0774a269]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:829ac9f7]
+%[output:7830527c]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:71cf94ce]
+%[output:83c6de11]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:4703aac0]
+%[output:9532f5a7]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:20edc517]
+%[output:4d66b9ff]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:36a2bd34]
+%[output:5fd6bb6f]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:370831e2]
+%[output:982d48d9]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:19f3464a]
+%[output:59dcce31]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:2c29ba4b]
+%[output:4af9a7b4]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:1929e0bb]
+%[output:967af17e]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:8c906ac7]
+%[output:15724007]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:43a60f55]
+%[output:22c13ba5]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:39c35e9d]
+%[output:2df6301e]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:47cea7b7]
+%[output:7864844a]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:7ca87854]
+%[output:38e2c52c]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:2668f26a]
+%[output:65319a76]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:7edeab23]
+%[output:126eb586]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:0140b7a6]
+%[output:30522512]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:13fffbdc]
+%[output:73b40c8a]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:01c2ea91]
+%[output:34c5f883]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:81f8a675]
+%[output:9a235fbf]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:3fcd517c]
+%[output:02f37b91]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:41702c92]
+%[output:5ec726c5]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:3292f211]
+%[output:87427a11]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:1168d03b]
+%[output:3819845b]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:72016153]
+%[output:469d2744]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:530ae009]
+%[output:01072365]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:03355161]
+%[output:7c470203]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:45adebb6]
+%[output:4136521d]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:2104104e]
+%[output:4217a766]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:5fa3211b]
+%[output:206f03a0]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:6b15c5ea]
+%[output:6f51b028]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:2d16e8a1]
+%[output:43fb74a1]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:02e090a3]
+%[output:11ea5f3a]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:456c9889]
+%[output:27b3790a]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:96d5c9d8]
+%[output:2074a873]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:0d93a46b]
+%[output:2b31c707]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:6aa4ba47]
+%[output:296ae6fe]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:2dfe4951]
+%[output:3b1122e7]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:2e506fda]
+%[output:4ca22345]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:033dfb7d]
+%[output:8fa549c6]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:929df44a]
+%[output:270270bb]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:0e38ca1a]
+%[output:6b0dea36]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:84a60982]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:7bab4326]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:19a9c18d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:5f9e7e9a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:1b8f679a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:7e30aa1b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:5c0988bc]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:1a669744]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:870f19ba]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:74a2b67f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:4f24da61]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:8746e3ac]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:1b470b8c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:189cb041]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
-%[output:85d6be29]
+%[output:3ddaae66]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
-%[output:12249d04]
+%[output:940760cd]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
-%[output:6b9ff3a1]
+%[output:17e16dea]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:2c9e9183]
+%[output:08a1dd9c]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
-%[output:3885dcb7]
+%[output:89374d2f]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
-%[output:73abecde]
+%[output:9864a6ef]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
-%[output:3f45b41b]
+%[output:19d3ece8]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:69e60037]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:9e8543d6]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:6f6eb02f]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:25ce1c9c]
+%[output:392bda5a]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:8b5febd5]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:5033a840]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:3187f9a7]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:7708404f]
+%[output:95aa21cd]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:710924d6]
+%[output:1ec7502d]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:79e4fc6f]
+%[output:5aaf4789]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:98dbb739]
+%[output:92aec487]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:51447b7c]
+%[output:01e1317e]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:9655d290]
+%[output:5d5c4cc6]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:135f7590]
+%[output:246d4f05]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:84d006e3]
+%[output:2fd0260e]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:1c7575f9]
+%[output:19dd7096]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:04f69dfb]
+%[output:8a63d2eb]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:1f2ebffe]
+%[output:7954b69c]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:34eb889f]
+%[output:7a948f60]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:252917bf]
+%[output:183b6578]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:9a7635e6]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:0721f5a4]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:345642f3]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:32a01465]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:0fc3f6c8]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:99312fe7]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:6c78418b]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:52d68318]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:0acd2952]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:7ee41ed6]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:62789c26]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:15501e2e]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:6949bef0]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:5f75a1eb]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:103734d1]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:147192cb]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:8dffcf54]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:56e3d87e]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:4b660e78]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:7df7f2ad]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:1da6e4a6]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:3bc478d1]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:8d00033c]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:884fc1cd]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:3627716b]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:8c5ffa0c]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:96e7b1b0]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:97fff6f7]
+%[output:48d9c3dc]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:4629151d]
+%[output:8590693e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:0c3f3635]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:6a9d4ae3]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:060eef26]
+%[output:8f6dd043]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:87210ed5]
+%[output:0a36af8c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:9b1513aa]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:4b014e8f]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:11524587]
+%[output:75d8077a]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:2cd24c98]
+%[output:9b521442]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:68520171]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:0d156e82]
+%[output:78d92ec7]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:328b7726]
+%[output:9c46fee3]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:1da066bd]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:87f7d9b4]
+%[output:13bd061c]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:383cfe7c]
+%[output:03c9cd76]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:4fe25557]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:6c2778f5]
+%[output:7b4ffff6]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:186116fe]
+%[output:437f2da5]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:24aa8ffb]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:9a0ecb32]
+%[output:5285cadd]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:5fda4f5e]
+%[output:19bb67ce]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:637c5cc4]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:22fbca55]
+%[output:3b5580cc]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:60595b92]
+%[output:5e202617]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:5921b86b]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:87e484a8]
+%[output:41ee94cf]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:236ed6c2]
+%[output:92681fae]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:7a2d280e]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:8dafb288]
+%[output:70bbfcff]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:8b934d7d]
+%[output:93b67c32]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:51e6f097]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:5d60b099]
+%[output:2dec8d78]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
-%[output:229611ec]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:54f1c4b7]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:4d07ab76]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:1fd01ed7]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:2d60b6cc]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:419ff267]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:2b07e8b6]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:24acbd94]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:2f07897e]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:104a27a1]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:08595ca8]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:0a7d86dc]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:4e7f48be]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:98e67a13]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:162edff5]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:7111247d]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:3f52226f]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:0cd432ee]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:3dd51346]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:792e1ccf]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:0291b4f0]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:665930fa]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:8e9e22bb]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:0aa4eb7c]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:10d457b6]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:9be7d1ca]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:2bd576fb]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:4bf0237d]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:266a4e2a]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:59768bd8]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:21d1bb56]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:3cc784db]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:9e7aa3d7]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:071e8ea0]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:8eb9d1ec]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:57b48c07]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:33fe7673]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:1a5f3c19]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:9ab16a12]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:17559201]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:97a9ea44]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:30ffd511]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:37ab7f95]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:38122745]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:131aff81]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:9b8c9542]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:2079614f]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:8cbf4444]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:682df635]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:2b62cd3e]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:74ea0433]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:450fa3e5]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:054a135e]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:8c7f84d9]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:05aa815e]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:1f8c873b]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:62cf130a]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:8dbac247]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:2c5c8e72]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:889e801b]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:73e99599]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:25befab1]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:70dab343]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:2076871c]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:94f630f5]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
-%---
-%[output:3cfdb78e]
+%[output:0d8c5cd4]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:59bcc8e3]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
-%---
-%[output:236fa145]
-%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
-%---
-%[output:395f53f9]
+%[output:7bdc133c]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:31ba1dda]
+%[output:94750525]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
-%[output:22917fba]
+%[output:2dd658c6]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
 %---
-%[output:1528eb93]
+%[output:6fdac0dc]
 %   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:55a00260]
-%   data: {"dataType":"tabular","outputData":{"columnNames":["station","end_time","length_period","granularity","parameter","instrument","MK_seasonality","method","ss","slope","UCL","LCL"],"columns":12,"dataTypes":["cellstr","double","double","cellstr","cellstr","cellstr","cellstr","cellstr","cell","cell","cell","cell"],"header":"2562×12 table","name":"MLO_result_MK","rows":2562,"type":"table","value":[["'MLO'","2025","10","'daily'","'Ba3_A82_ae33'","'abs'","'y'","'MK'","0","-6.2725e-04","0.0028","-0.0042"],["'MLO'","2025","10","'daily'","'Ba3_A82_ae33'","'abs'","'MetSea'","'MK'","[0;-1;0;0;-1]","[0.0205;-0.0071;0.0009;-0.0010;NaN]","[0.0464;0.0032;0.0077;0.0060;NaN]","[-0.0059;-0.0182;-0.0063;-0.0084;NaN]"],["'MLO'","2025","10","'daily'","'Ba3_A82_ae33'","'abs'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'MLO'","2024","10","'daily'","'Ba3_A82_ae33'","'abs'","'y'","'MK'","95","-0.0069","-0.0034","-0.0104"],["'MLO'","2024","10","'daily'","'Ba3_A82_ae33'","'abs'","'MetSea'","'MK'","[0;-1;-1;-1;95]","[-0.0032;-0.0075;-0.0008;-0.0053;NaN]","[0.0252;0.0028;0.0063;0.0014;NaN]","[-0.0278;-0.0186;-0.0083;-0.0122;NaN]"],["'MLO'","2024","10","'daily'","'Ba3_A82_ae33'","'abs'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'MLO'","2025","10","'daily'","'BsG_S2S20'","'neph'","'y'","'MK'","95","-0.0100","-0.0040","-0.0160"],["'MLO'","2025","10","'daily'","'BsG_S2S20'","'neph'","'MetSea'","'MK'","[0;0;-1;-1;-1]","[-0.0253;-0.0047;-0.0078;-0.0041;NaN]","[0.0106;0.0095;0.0001;0.0039;NaN]","[-0.0629;-0.0192;-0.0159;-0.0122;NaN]"],["'MLO'","2025","10","'daily'","'BsG_S2S20'","'neph'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'MLO'","2025","20","'daily'","'BsG_S2S20'","'neph'","'y'","'MK'","95","-0.0110","-0.0083","-0.0138"],["'MLO'","2025","20","'daily'","'BsG_S2S20'","'neph'","'MetSea'","'MK'","[95;-1;95;95;95]","[-0.0429;-0.0034;-0.0042;-0.0055;NaN]","[-0.0249;0.0025;-0.0006;-0.0014;NaN]","[-0.0622;-0.0093;-0.0078;-0.0097;NaN]"],["'MLO'","2025","20","'daily'","'BsG_S2S20'","'neph'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'MLO'","2025","30","'daily'","'BsG_S2S20'","'neph'","'y'","'MK'","95","-0.0058","-0.0048","-0.0068"],["'MLO'","2025","30","'daily'","'BsG_S2S20'","'neph'","'MetSea'","'MK'","[95;0;95;-1;95]","[-0.0218;-0.0030;-0.0041;-0.0017;NaN]","[-0.0132;-0.0004;-0.0024;-0.0003;NaN]","[-0.0307;-0.0056;-0.0059;-0.0032;NaN]"]]}}
+%[output:35e389ea]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
-%[output:3afcb33e]
-%   data: {"dataType":"tabular","outputData":{"columnNames":["station","end_time","length_period","granularity","parameter","instrument","MK_seasonality","method","significance","ss","slope","UCL","LCL","slopeP","UCLP","LCLP","slopeR","UCLR","LCLR"],"columns":19,"dataTypes":["cellstr","double","double","cellstr","cellstr","cellstr","cellstr","cellstr","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell"],"header":"20×19 table","name":"MLO_result_LMSlog","rows":20,"type":"table","value":[["'MLO'","2025","10","'month'","'Ba3_A82_ae33'","'abs'","'log'","'LMS'","0.9108","0","-0.0244","0.0292","-0.0780","-1.8775","2.2451","-6.0002","-0.2165","-0.2154","-0.2177"],["'MLO'","2025","10","'month'","'BsG_S2S20'","'neph'","'log'","'LMS'","3.0107","95","-0.0308","-0.0103","-0.0513","-23.0500","-7.7377","-38.3624","-0.2652","-0.2648","-0.2656"],["'MLO'","2025","20","'month'","'BsG_S2S20'","'neph'","'log'","'LMS'","4.6898","95","-0.0215","-0.0123","-0.0306","-41.8731","-24.0161","-59.7301","-0.3493","-0.3490","-0.3496"],["'MLO'","2025","30","'month'","'BsG_S2S20'","'neph'","'log'","'LMS'","1.7511","90","-0.0053","7.4676e-04","-0.0113","-13.7433","1.9538","-29.4405","-0.1458","-0.1454","-0.1462"],["'MLO'","2025","10","'month'","'BbsG_S2S20'","'neph'","'log'","'LMS'","1.3816","0","0.0241","0.0590","-0.0108","1.3875","3.3960","-0.6211","0.2723","0.2735","0.2711"],["'MLO'","2025","20","'month'","'BbsG_S2S20'","'neph'","'log'","'LMS'","0.0498","0","2.7696e-04","0.0114","-0.0108","0.0156","0.6432","-0.6120","0.0056","0.0062","0.0049"],["'MLO'","2022","10","'month'","'BaG_ae_psap_clap'","'abs'","'log'","'LMS'","4.0392","95","-0.0816","-0.0412","-0.1220","-3.1496","-1.5901","-4.7092","-0.5577","-0.5572","-0.5582"],["'MLO'","2022","20","'month'","'BaG_ae_psap_clap'","'abs'","'log'","'LMS'","0.7769","0","-0.0082","0.0130","-0.0295","-0.3266","0.5142","-1.1674","-0.1521","-0.1511","-0.1531"],["'MLO'","2022","30","'month'","'BaG_ae_psap_clap'","'abs'","'log'","'LMS'","3.3067","95","0.0214","0.0343","0.0085","0.8048","1.2915","0.3180","0.9003","0.9023","0.8983"],["'MLO'","2025","10","'month'","'expS_bg'","'neph'","'log'","'LMS'","1.0393","0","0.0082","0.0239","-0.0075","3.0093","8.8001","-2.7815","0.0851","0.0855","0.0846"],["'MLO'","2025","20","'month'","'expS_bg'","'neph'","'log'","'LMS'","0.2803","0","7.4523e-04","0.0061","-0.0046","0.2931","2.3845","-1.7983","0.0150","0.0153","0.0147"],["'MLO'","2025","30","'month'","'expS_bg'","'neph'","'log'","'LMS'","0.8703","0","-0.0016","0.0021","-0.0054","-0.5913","0.7674","-1.9500","-0.0479","-0.0476","-0.0482"],["'MLO'","2022","10","'month'","'BbsFg'","'neph'","'log'","'LMS'","0.6502","0","0.0034","0.0138","-0.0070","0.1774","0.7231","-0.3683","0.0344","0.0347","0.0341"],["'MLO'","2022","20","'month'","'BbsFg'","'neph'","'log'","'LMS'","2.9489","95","0.0058","0.0097","0.0019","0.2950","0.4950","0.0949","0.1229","0.1232","0.1227"]]}}
+%[output:110ca3c4]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
-%[output:435725cb]
-%   data: {"dataType":"tabular","outputData":{"columnNames":["station","end_time","length_period","granularity","parameter","instrument","MK_seasonality","method","significance","ss","slope","UCL","LCL","slopeP","UCLP","LCLP","slopeR","UCLR","LCLR"],"columns":19,"dataTypes":["cellstr","double","double","cellstr","cellstr","cellstr","cellstr","cellstr","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell"],"header":"20×19 table","name":"MLO_resultLMSlin","rows":20,"type":"table","value":[["'MLO'","2025","10","'month'","'Ba3_A82_ae33'","'abs'","'lin'","'LMS'","1.3566","0","-0.0155","0.0074","-0.0384","-5.6923","2.6995","-14.0840","-1.1552","-1.1546","-1.1558"],["'MLO'","2025","10","'month'","'BsG_S2S20'","'neph'","'lin'","'LMS'","2.3666","95","-0.0476","-0.0074","-0.0879","-5.4437","-0.8433","-10.0441","-1.4763","-1.4752","-1.4774"],["'MLO'","2025","20","'month'","'BsG_S2S20'","'neph'","'lin'","'LMS'","3.0538","95","-0.0362","-0.0125","-0.0600","-3.8150","-1.3164","-6.3135","-1.7248","-1.7235","-1.7261"],["'MLO'","2025","30","'month'","'BsG_S2S20'","'neph'","'lin'","'LMS'","2.5301","95","-0.0171","-0.0036","-0.0307","-1.7794","-0.3728","-3.1859","-1.5138","-1.5127","-1.5149"],["'MLO'","2025","10","'month'","'BbsG_S2S20'","'neph'","'lin'","'LMS'","0.9401","0","0.0030","0.0094","-0.0034","1.7128","5.3568","-1.9312","-0.9698","-0.9696","-0.9700"],["'MLO'","2025","20","'month'","'BbsG_S2S20'","'neph'","'lin'","'LMS'","0.4421","0","-6.3480e-04","0.0022","-0.0035","-0.3734","1.3158","-2.0627","-1.0127","-1.0125","-1.0129"],["'MLO'","2022","10","'month'","'BaG_ae_psap_clap'","'abs'","'lin'","'LMS'","3.7931","95","-0.0094","-0.0044","-0.0144","-12.5341","-5.9251","-19.1431","-1.0940","-1.0939","-1.0941"],["'MLO'","2022","20","'month'","'BaG_ae_psap_clap'","'abs'","'lin'","'LMS'","0.5939","0","-0.0010","0.0025","-0.0045","-1.2974","3.0716","-5.6664","-1.0208","-1.0206","-1.0209"],["'MLO'","2022","30","'month'","'BaG_ae_psap_clap'","'abs'","'lin'","'LMS'","2.5140","95","0.0023","0.0041","4.6647e-04","3.2593","5.8523","0.6664","-0.9316","-0.9314","-0.9317"],["'MLO'","2025","10","'month'","'expS_bg'","'neph'","'lin'","'LMS'","0.9657","0","0.0100","0.0307","-0.0107","0.7623","2.3410","-0.8164","-0.9000","-0.8994","-0.9006"],["'MLO'","2025","20","'month'","'expS_bg'","'neph'","'lin'","'LMS'","0.1657","0","5.7723e-04","0.0075","-0.0064","0.0448","0.5850","-0.4955","-0.9885","-0.9881","-0.9888"],["'MLO'","2025","30","'month'","'expS_bg'","'neph'","'lin'","'LMS'","0.7544","0","-0.0019","0.0032","-0.0070","-0.1456","0.2403","-0.5315","-1.0575","-1.0570","-1.0579"],["'MLO'","2022","10","'month'","'BbsFg'","'neph'","'lin'","'LMS'","0.2492","0","2.0047e-04","0.0018","-0.0014","0.1350","1.2182","-0.9483","-0.9980","-0.9980","-0.9980"],["'MLO'","2022","20","'month'","'BbsFg'","'neph'","'lin'","'LMS'","2.8764","95","8.3264e-04","0.0014","2.5370e-04","0.5942","1.0073","0.1810","-0.9833","-0.9833","-0.9834"]]}}
+%[output:9e3936d8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
 %---
-%[output:90727ef7]
-%   data: {"dataType":"image","outputData":{"dataUri":"data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUoAAADHCAYAAAB\/cBq3AAAAAXNSR0IArs4c6QAAIABJREFUeF7tXQmUFcXVvhAEIiAggYCMMsQlaCQGERGBwxLUoIkRIWFTGYKCC2YQBSOLbAIGghHEKIsOg0aRBImiRgQFDaK4RIxGUIzjMixGDcjiP8IoP18N9ajp6e6qfr2+926dwwFeV1ff+qr661v33rpV7eDBgweJCyPACDACjIAjAtWYKHl2MAKMACPgjgATJc8QRoARYAQ0CDBR8hRhBBgBRoCJkucAI8AIMAL+EGCN0h9+fDcjwAjkAAJMlDkwyHF28eWXX6YBAwZUEmHhwoXUvXv3Sr+9\/fbbNHjwYPriiy9Svw8bNoxuvvlm8X+1nenTp1Pfvn09dau0tJQeeughWrlyJZWUlIh7mzdvTh06dKCBAwdS69atqXr16p7a5Mq5gwATZe6MdSw9tSPKq6++mkaNGkXVqlVLyfTII4\/QLbfcUknGIIiyvLyciouLacaMGXTgwAFHDHr16kXjxo2jhg0bxoITPzTZCDBRJnt8Ml46O6Ls1KkTzZ07l4455hjRv\/3799Ott95KS5cuDZQoESL817\/+lcaOHUsgTF0BWU6aNInq1q2rq8rXcwwBJsocG\/Cou6sSZbNmzejYY4+lHTt2UFFREZ1++ulCnO3bt9OQIUPos88+E+Qpl8Z+NcotW7aI5fy2bdvEcy655BIaPnw45efni2X2zp076cknn6SZM2fSnj17RJ10lvVRY8rPix4BJsroMc+pJ6pEecYZZwhb4IMPPliJkFDniiuuoHPOOUcsx\/\/xj38IjPwSJbTWO+64Q7SF5f7IkSOpRo0aVfB\/\/vnnBYHu27ePrNpuTg0Wd9YRASZKnhyhImAlyn79+glb5K9\/\/WuaPHky1axZUyzDQWhXXnkl7d69O7UE90OUIL3f\/e53QmNs3LgxLVq0iE499VTbvu7du5duuukmeuaZZwhaL7TdU045JVRcuPHMQoCJMrPGK+OktRIlnDj4U79+fbrvvvuoXr16QtNbvXo1wRv+6quv0rx583xrlP\/73\/\/Ecv7NN9800hJnzZpFd999t3guvOPQbrkwAhIBJkqeC6EioBLlRRddJLRJaHr4ffHixdSoUSNhR4TjBZrc8uXLAyfKX\/ziF3T77bfTd7\/7Xce+ql53JspQp0RGNs5EmZHDljlCq0QJwpo6dapwnjzwwANCkzzttNPEklvaBu+5557AibJt27Y0f\/5819Cf3\/\/+96nnMlFmzvyKSlImyqiQztHnWIkSmt1jjz1GY8aMEUHnTZo0oSVLltDll19O48ePp3vvvTflgPFjo4TdUS7pTWyUsi7bKHN0omq6zUTJ8yJUBOyIcvPmzcLL\/fXXX9N3vvMd8fe0adMIjh51CeyHKLGUh5Poj3\/8o+ifU4ykNdaSvd6hToeMbZyJMmOHLjMEV4lSEp+MmwRhotSpU0fYK9u0aRMYUaLdTZs2UUFBgYjPROnRoweNGDFCeLRB0NguCW32rrvuSu3a4TjKzJhXUUvJRBk14jn2PDuiVEN3AEerVq2EBxzLXhON0g3C4447TjiFTj75ZOEg4p05OTbhQuouE2VIwHKzFQjYESV+V4PB4Q2H7RKaJeIer7\/+enGv09LblChRD1sXQb6I2eS93jwr00WAiTJd5Pg+IwSciPK5554T3m4UOFKwM8aNWO32jNsJoGqU6nVkD4J2+eyzz9K7774rCFRmD+rduze1a9eOswcZjWhuVmKizM1x514zAoyABwSYKD2AxVUZAUYgNxFgoszNcedeMwKMgAcEmCg9gMVVGQFGIDcRyEii\/L\/\/+z+xX7h\/\/\/6cvCA35y33mhGIFIGMI0o1KwzvyY10rvDDGIGcRSCjiBKa5Jw5c6hPnz4ifyAOnlLTYSEEBH9Q8vLyxB8ujAAjwAj4RSCjiFJ2VmqVKlGCIJHncMOGDaJaYWGh+MOFEWAEGAG\/CGQNUcqAZKTwQiAxa5R+pwbfzwgwAhKBRBGlan90SraKvIFIxYWCpK8PP\/yw2NcriZLtljy5GQFGIGgEEkWUIEGckHfxxRfberWltxt7g5HgVV16M1EGPTW4PUaAEUicRmm1OyKRwYcffijIULVN3njjjXTdddeJTNlMlDyRGQFGIAoEEqNRgihBgsh8jaU0iHL9+vWVzjqxJkawyy4DB0779u3ZRhnF7OFnMAI5gkBGEaU6JnIZfu6551Lfvn0rpfNCPfZ658gM5m4yAhEgkCiixPGicjltt\/S24gGbJgruYa93BLOFH8EI5CgCiSFK4K9z5oAM4eVesWKFyF59\/PHH04wZM0TQOTtzcnQGc7cZgQgQSBRRquFB0v6I3yZNmkQTJkwQcOCQqE8++UT8G0SJc6CPPfbYrCFKBM4vW7aMkEw2U3cWcR8ieHMNH8FjYQiUplqiiFLXJWiN0DpxvgoOs1cTY2SLRpkN\/eA+6GZydNd5LILBOuOIEktvnK+CAqK0OnOk1zsYeKJvZevWrWIrZib3g\/sQ\/bxxemI2jUWcm0myhiite72TM1VZEkaAEfCLAEL+sD05LnNUxhGl09IbA6FmD\/I7MHw\/I8AIJAeBuHM3ZBRRqkHpGMJp06bRrFmzhDOHCyPACDACYSGQUUQJENTdOXHaLMIaEG6XEWAEkodAxhFl8iBkiRgBRiDbEcgaolQ1zenTp4ttjUkucgsmgufPOOMMEfJkNSGofTruuOOoqKhI7INPUjHph5TXLuFyEvpi2gfYx+fNmydETtpqxqQPapxyUueT03yI+5ysrCDKTLRdqls05Y4kldztkoQsWbLEllDjJBtdP1TZJNEkjWRM+qDW2bJlCxUXF9PYsWNFPG8Sikkf1C2\/dklnktAPOxmScE5WVhClWyB6EgffLqGHjA91evHwcibNeeWlHxijJ554gvbs2ZOo0zNN+oA6SOs3aNCgxGn0mN8mfUA9lUxNcikk4d3RnZMVlYxZQ5ROgehRAenlOdZlhEr0Th78JE5s037IbaijR48We\/OTdMywSR8kUcold9KW3iZ9kPMT8+iWW26hTDBPqe9U3GYbJkovDBdQXS8TG4+UyUCwIykpSz1Vk5HE50T4WPJ16dJF2GKTdh67yVjIl7Rfv36plH4ynjcJoWkmfbBqnZm09MZcY6IMgHyyeemdRE1SDpnJkk+1L6lDnRQ7pUkfrEQEM4jUjpPgXDPpg9XmnbQ+6GiAiVKHkMH1bHTmSJsS\/k6yB9\/EiWAl1iQtva22OzvHmrWOianEYNoGWkU3DnZkmiStWAcGE6UOIcPrmRaIroZzqCdOYsKjnHnmmTR48GDatm1bCgGnMCJDiEKppuuHSvJxh3g4AWDSB7VOEkNrTPqQyeFBTJShvL7cKCPACDACwSGQFc6c4ODglhgBRoARqIoAEyXPCkaAEWAENAgwUfIUYQQYAUaAiZLnACPACDAC\/hBgjdIffnw3I8AI5AACTJQ5MMjcRUaAEfCHABOlP\/z4bkaAEcgBBJgoc2CQuYuMACPgDwEmSn\/48d2MACOQAwgwUebAIHMXGQFGwB8CTJT+8OO7GQFGIAcQYKLMgUHmLjICjIA\/BNIiyoMHD4qsNiUlJdSgQQNq1aoV1ahRw58kfLc7Ah9+WHE9P5+RYgQYgYgR0BIl0jfhhECQ4m233SYybK9bt46uu+46cf4JSq9evWjSpElUt27diMXPgcetXUs0aRIR\/pYFZFlURNS165HfTIjUpE4UkOrk0F2HjJo6Hx6+nu\/yYTGpEwUc\/IzkI6AlyqeeeopGjBhBHTt2pNmzZ1P16tXppptuopdeeokKCwtFivb58+fTuHHj6Iorrkh+jxMooeMLC4KcONFZYpAliEBHpIZka0IcJnUcBdbJobuOhjV11q5dKz7a+PvIdyVfHPXb9fCHxaROBRdXaPFuZJvA6cQihYCAK1F+\/fXXNGbMGNq+fTvdfffd1LBhQ9q0aRMVFBRQt27daPLkyYRl+Pjx4wl1k3amSwh4Bdqk6wuLJ3Xr5u95INKPPtKS7dr8\/PDJRUf6BQVEixa5fxQ0fVmLeenSBsjyo0NtTHT5+KAOiFFHtlJQHZnqrvsbYL47KgRciVJmFT7nnHPo5ptvFjItX76cbrzxxkqnuCGlPDKMY4mehMOWogLP9Dl2q0S8iK4vbH4+FcgbTR+UZj3QsbKwr9RKIOQSBOkb9s2tL4ZNuFYDHlAUdFqp7rr6EBNLQxCy69oIQo6ktKHrq9frnoiyvLycpkyZQo8++igtXryY2rRpI54XJVGqRz4k\/chNp1ViQcFamjhRry2uOURgihXS69ga14ceN9i4tveKRRGSfth9Qe9BlItcNFfd9SNkq7eaeEfb+x0mFg+06kaCUbbhvYf+73Alyn379onjReHAAUHu3LmThg0bRnXq1EktxfEbHDvNmjWjadOmUa1atfxL5dCC7hCx0tJSWrZsGfXu3Zvy8vJCk0NtGB8POLXq1atXyfOvW2lWUJPLUhMvJBEVRdILomohPycq0kc3wu5LEFAVFKyhRYucP4OwmsAaoSMoKYtOk8P1vXv3UqtWtT3NUxMzuG6uB9WGxCMI\/L22oXXmQHOEt\/vSSy+l3bt309NPP0033HCDIMxXXnlFOHKg5d1555104YUXen2+p\/q6Y2lx\/eKLLxZE2b59e09tp1sZRLlr1y7h8a9du7ZoRmcWPPKsQ84aOhz24yBAVESplyRdhCruAyUM8teE8d1h98VYENeKekRgSoWmZg14AGG0aHGk8eJi9zpO19GCm6\/QpJ8603JwbeTTmjVdKwV6mLQdVB0tUeIrNGvWLCoG2kTUo0cPmjp1Kh199NFC21y5ciVde+21dM0114SqTeLZIMKHH35YOI1Q8Pxzzz03dZwrrnfo0CEobLgdRoARSAwCBVRQUCSi4uIoWqKEUPBsY3n5zTffUP369UWIEDSpF198kU466STC8Z3VqoW\/4GGijGOK8DMZgSQgUGGIOngwHlmMiDJo0dTzhdUzrdXn2NV58803heMI3vUnn3yS5s2bJ7TbLl26iFtBpDARYOndtm1batq0qa3o69bVoKlTq+4kGju2XNS3uxY0Bkfag63SfvndKS+PppSWpv3o8rw8qqG5H0+OaqkKO2W6JYi+wG4NO3Zyih9EktOLaCTBjrR8KimJZ3OaZ6KU2iU0SmxbhBPDqzYJskOsGuyJWD7379+fEIKkFrs6p5xyighNGjhwII0dO1ZUR7gSNFpJlAMGDBD\/HjRokG0A\/OzZDQ4Fzjd0HNu8vHIqLY1yO6a9Jo6XesaMGcK213D2bKq9YUNKZpDGzsJC8f\/Go0Y59gV1UNetDkjSJaRdOMWCIBeQ\/j9cSGpv795Ud9kyX315u3dvau3SBjZIoD+jXDCL5qXHUzCyTJRe8U6URvntt98StDe5tO7cubPwdH\/22WciEBe7dWQBwd1yyy3UunVroz5LTRFxmbj3kUceETsgZJwmGnGr8\/zzz9PgwRXBLLBHLly4UHjlVaKcOXOm0CjLyio0SrmLDUbxnj0rHC7JKIhetA8TQoylignkhXYI4lNLjXXrqMbUqVWt+RMmUFm\/fqKqW52F5eV01VVXOcIBOZo3b+5aR4clPooLFiwQ1OAmq9++oL\/YXotVhnVnzoQJE6jfYTzc6kABcMID\/cDuHrfQIB0WFdehHcHYFkXwl5lEmVALG6vWxPRtqaJRwnkDL\/fSpUtT2J199tnCgTJ37lwRQ9moUaOUpvHFF19Qy5Ythff7xBNP1OKthvicfPLJgijXr19faVePW53HH39cPKNFixYpx46VKC+6aCa9\/XbvKt5C3BdRDLcWB2iuAweuPiTjRNqgaIvQeKAtIxbPc0HnXPY2l5WV0eevvUaN2rZNfVzwDJAKCNFNDrc6aAPOPKcCwq8SXO8iq5OcVdrX9BcfYN32Q7s6OjxAlG797du3r5jXTqVv35vpkUcqHJJczBCwS29gdmcwtaoQ5YoVK8Qe7nbt2omXFZN2zpw5wnmDMBj8Nnz4cOHhxrbFhx56SMRYjhw5UvyuK36I8sorrxQTEEQCjVd6wFWi7NlzA+3aVbEsTXIpLNxJhYW7UiJieRt27CfGC6uCxo0bO0YomMhhVwf2YeQCsJIt5hJsxl6KiZxe2vNT1wkPXX9115ctq0ujRjX2I1og97qZmkzMUKjTvn0ZoT92JYg20C78B7fdFqVJrHJvKhGl3Nu9ceNG4TCRX+PXX39dEOTxxx8vfkdwuSyff\/45DR06VCzPoHViia4WZB+CHRIEDFsiXiZorOksvSEPlvlqgTMIbaJgae13e3Qgsw+Lqq4VgwvHkDUObsIEon79yoJ6lHE70J4Q5gX7rU7TMm7UpqIJ2bq1H5Wcfvoo74WssKdjPjth6oSHdCraxUnq4huhYfldHaGNBQuOODDt5mmFKcKZoCDnzTeXkVNfMNfd2oAMWDzp2rjssgqfSFylElFK2yA0G5X0oIVAm8NEsCa+kET48ccfG+\/1TteZozp81FAhqVGCJNXBjgtUfEUxAa1Z0OJOJfnaa68JB9f9999fxXkWF1Z2z80UOSF7ULJarQjYIXnNNc72dBAL5pNTHczBjh3LDy3x3duwErKdNQPvFOpt2HCkLbQPRcDOQuS3DWA6YMAYWrx4cmqegiQTR5QnnHBCFZvhkCFDyPo7Jko6RKmG\/mCHj3RagEAR6gNCdKojXywrUWJwWrYM5nWvUaOUysudt0CedNI6ev\/9To4P69p1baVldTBS+W9lx44dwpMOsvzJT37iv8GQWsgUOdH9MGV9+eXahCiNsrIjESGYm337bqY+ffYK9HV1dNe9DiEiQkCSfoquDTtMkRwcf+Iqthpl2EQZRmeDIkpMxMaNK0Judu4srDJJGzacTXXrLqOysvau18PoI7eZuwjgw4256VZ0dXTXk4wubN34E1fJGqIEgEFsDsIS44ILXq40HroJprse1+DycxmBbEEA5sCwnZ1uWGUVUZraKGHbwR8743U6UTnZMhm5H4wAI2CPgC1RIvTGaznjjDOMnTle2zatb+L1tsZjaULxTB\/N9RgBRiCLEcgqosQ4wVt4eOOO7bBhaY2QBS6MACPACJgi4Hmvt2nDcdZzyrYMgvSytEZwu4zbVDVmpyzrXn8PCqOg5ETUARKNoCDmFZm4sXsqyOJVVjxbRlaoOQHCznQflJxJw1SNawa2atRJkjB1kzMKTK1zPiuJUu1kukvrLVu2iIztyMWJc4AwODjLfPTo0eLESRy6hiLr4N9I2GH6e1BnCwUlJ2JRnRKUBEWUXmUFRmqYGHaBydAxO6zjwtRJTjuCDwpL2Y5XTFetWpXKrSCxxR748847z3b+xoWpk5xuiXSCxlZtL+uJMijwZNwm0rghmzt2KKnkgufIFHAmv1uzJcUtp8zMBKIPWot06psOU2jx2D7bp08fcUSy3M2ly3QfFJaynXTltG7XDVouu\/Z0sjpl6ULuBLv5G9c8dZJTJfSo5ilwZqI0nL1yN5GajAO3yizrXn9H4oQwih85ZYo665IsDDnlhwW7vZywkxhZs0npEjgHLa8OUzc5k4opMFKJHMlt3E4PiAtTOzmjxpSJ0nD01VRwTi9pEojSj5wqccslo3rMhiFUxtVMZE0CUfqRUwUjaZhazQJRfny8YOpmvogCUzmGrFFqXm2pTciX1mnZF\/fS26+cdksd9MmaE9OYCV0qmsoqZbLTKKNYJvqV0woB2ksCpnYmgajMGV4wNTFdhImpOn5MlJoXWu49l9WcjszF9TicOZKg\/cr53nvvEZIigxitxBQEOco21P38OkylI8Eqj+7Y4iDkDUJOkE\/SMAU2SL6NRMaqoyZpmDrJGRWm1jnEROnwVqmhErKKPN8HAfnSTiI9saij3mPyexAvdJByqmEXathIEHJa8THFFPXsiNsJ6yBkTQdTJzmThqkqj8Rq+vTp4iTTJGHqJmfYmNrNISbKIN4sboMRYASyGgEmyqweXu4cI8AIBIEAE2UQKHIbjAAjkNUIMFFm9fBy5xgBRiAIBJgog0CR22AEGIGsRoCJ0nB4cdb56tWrRbhHz549qWPHjlQtiEzBhs\/naowAIxAfAkyUhth\/8MEHhNMpL7nkErr33nsJoUI4lZILI8AIZD8CkRPlwYMHRRaekpISatCggTgwKI7T1exOcVRTa6lxkHIa4NhNHN37yiuv0ODBg6luXfuzjLN\/2nAPGYHcQiBUosReTGTZASniLG9k1Vm3bh1dd911tGfPHoF0r169xE6BKElHEqIMIIdcaroq7FJBgoDJkycT\/o3zzkHo2MmA5AG4H8vvE088MbdmC\/eWEchRBEIlyqeeeopGjBgh7HmzZ8+m6tWri3RZL730kjhRDTsu5s+fL\/I74gjVoIq6HQsHEskMP3L3wUcffSQetX79+tSxvCA\/+X8QPLYj4r4mTZoQtGCcbX7gwAE6\/fTTBdl\/9dVXdP755wclMrfDCDACCUYgNKKEFobchtu3b6e7776bGjZsSJs2baKCggLq1q2b0NZAQOPHjxca2+233y40zqAKNEQsj7HMt1tGq8SI56oZTey2zO3du1fYJtEPEC0+AEElNQ2qz9wOI8AIhINAaEQpyQYZYGQGmuXLlwtNTe4tRZewbxP2QizRgyYemZXcjoS9EqWEf\/\/+\/VSzZs1wRoNbZQQYgUQiEBlRwhEyZcoUevTRR2nx4sXUpk0bAUhYRAkiXLJkCV111VX01ltvVUkXZkeU1qV3lNm+Ezk7WChGgBEQCIRGlPv27RM2PixrQZA7d+4UBxnVqVMntRTHb3DsNGvWTJw9U6tWrUCGBdrsihUraNCgQaI9kCKKmpzWSpR2zpygzQGBdI4bYQQYgcgRCI0o0RNojvB245yZ3bt309NPP0033HCDIEyE2MCRg2U3zqC58MILI+28lSgloeLUxbBOIIy0g\/wwRiBTEcCJgCj5+YnpQahECQcITjEsLi4WHe7RowdNnTqVjj76aKFtrly5kq699lq65pprPGmTcRxXmZgRY0EYgWxFwOmc6aIioq5dY+11qESJnsGzjZjJb775hurXry9ChGCvfPHFF+mkk04S2puXrYBRHAEa64jww7MLgQRqR4kEeNIkookTnUUDWRYUxCZ66EQZdM9MztEI+pncXnYi8OFhEsNJkIGXBGtHgffVb4PAqls3fStr1sSmWUZClAipgecZgeYI2sYunLPPPpt+9KMfed6+aE3Tbz2yoLS0lPCnadOm4g+X3EQAcwAFGw6sBRsGYAJaixf0cAFZLliwgDp16pT6za0NWcmuTm0cIuaiHZUvWEDll13m6TnZMoq2ePXsSaSMhWNfoVFCs4yhhEqUWHa\/8MILh+bMRBGkbS1Yes+cOZNw0H06xXpcJQZh1KhRtGHDBuHxDnK3j5N8MCNglw7srnHsWfeCW6bIaiKnE4nhQ4pdYJgDsoAsZ8yYQYjpxTX8cSqYj82bN3dtA\/c6Peeu3r3pEpf25XO3P\/QQgabdZPUytrq6Jpjq2vBz3QmvPxYWUp9Ro8ybPnjQvG6ANUMlyjfeeEPsxEGANoirc+fOwiaJSQ4bJZw8xxxzDN1zzz10yimnpNUt9bhKqW1isrdt2zYSjRJk\/emnn4pn1a5dO60+RHVTpsj6\/vvv044dO+iss86qgim0QHx4rUQIbRDX5HywwxThYTJULF3MMVexZHd7DnQenTVtdV4enXdY67WTBc\/Bu4MShIkgqrG3M8livPzilcKopCQWb3hoRInl9q233kqvvvqqIxG+8847NHToUJFgArt3TDQymfUHcZLQWJHqTGoLkijttiym+2Lo7isrKxPbNBELmnSiTLqsIDokSLEuiYuKiqhr167iGl66TChriEjnp62m6Qj6Ciyc8PCCQ9hj72SSLSjAh01vfzTBS\/Q32zRKuYWxXbt2hNhEO8+23K0DwkRMJfZR6wraRcahTz75RFQFUWJrJLY\/MlG6oxf2y6IbO7frOhKEdrVo0SI\/j4j0XuiCOmtaS2iLaUqFj4fUOE2aMBn7dB30Ooc10eBDQZHuY2eClwgRgkMnhhKaRoldN9AWsXySe73t+ud1CyPIEPdgbzh2\/SAes3\/\/\/sL+hGvQTvv06WNrxA8DXzinEC8KB9VRRx0VxiMCazOpsmJpmUkkaDogOt1Xd133HC\/atW7soRGq\/hQEAphE44Bczb5f+t661WiRn08FMcZThkaU0BZBaP\/+979TWxatA4\/4SiTJaNGiheelN7YXolhTqHXo0EE3v\/g6I8AIZBgCBV27UlFM2iSgCo0o0fh\/\/\/tfkX8SgeZjx46t5FxBfkdsXfzPf\/5Dc+bMEXkfTYqamZyJ0gQxrsMIZD4CMDPA3BBXCYwopU3yzTffdOxLo0aNxJIYXm9kCkdp2bIlnXbaaSI\/pYmNUrf0xr5yOHfs4ufCABm2H5gZGjdubOSMCkMG0zaTKCuW3cgbmm0FjpwJDp0qzs+nRdIg6LvjII8QAuZ9y2XXAMbZ3ioLZ92ECRWI2c1TxLmGsjHAsJ+BESXIAl5uGd9m+HxRDaRmSpQgZBzwJZ05yDj04IMPClsoO3PcUTcx6HsZt6DqetnC6ueZeNHwQvqxh6INGa7jJAvqFBUUUFc7w9+ECbQ2P18krw6mxBNXmJ7s9n5+gdfhyAZJlEmLJAmMKNMDzvtdiAe78sorxS4fFDUUKA6ixEuDeFDEicb5xTNBMqmygjTUEBiTvtjV0ZEYnB\/QWpzCkKRG46Thon0sAWFTd9OC5XNSMkJ7tGyTBFn716Sht8bjBfY+Rgivr\/pxkJhK7NFuEudpxhGl215vSZQ4j6d9+\/bexzKNO7Zu3Sp2A0X5zDTEFLckVVaclQ6nnFtBjC12cm3evNmx2s9+9jOhMYKooD3LgnvxcZX5SdUGsGMMxKcWyKNrw6SObpyc2kCWLaQkdC9YbmPZrYvW1EkR\/vUaNUqpR48\/H\/Kqm42L3TzFqjOirhwMAAAVvklEQVQqc5odIpESpcwkBI84Jm+9evU8ZQ5CB9z2eqtbGMMffn5CkAggxAoOPqeCo41hw5b2KysR4pr1JE85z\/zIadKGSR2dDNY2dHgc2kzuYgXVPS266yDJunWXHRq7I9tG08ELigj+xFUCJ8pvv\/2W4NCRadSwbRFZzfESIKgYJzPKgthHBKO3bt06rf5b93qjEZkUI60G+aZYEcDWRcTHWneiYFmG44KtJZ0XLtYOeny4Gx7FxQVGeSQ8PjKt6ogDHzKklO67L69KLCb8M61avZxWu+pNWaVR4iuIjOZLly5N9RFZghDzOHfuXHFejtXzDa83duU4nZGtnqaonsMtH6Du9fY9GtxAYhCAnSrpNt8owbLiYZqZzE1GmE1Bck4B47iuc86jjjUO3MYkGyVUoTwrUI0S+6+hHmPbIozeWB4hRhJf\/l27donfhg8fLrKZ44haOGJwns7IkSPF7yYFS2\/YdrDbx+5YWZM2uA4jkA0IgOCcIqt0JIj+Y9s8ND6nfdqHo3Ucn6G2kQ14uvUhMKKU53hv3LhRLJ+kNvD6668LgsSebPyO5BGyfP7552KbI9JaQevEEt2kqEdBWPNRmtzPdRiBbEHAjeSwBVF33YqDnTbotY1swVbtR2BEKbU72BJU0oNtEh5HEKf1VENpY\/z4449DOdc7GweM+8QIOCGgW\/LqrpsgG0QbJs9JWp3AifKEE06oRIiSQK2\/A4ikEyVyF8LZhILkwtCI1SxF+H369OmpY3BVj7zJ70FNhqDkjOLQNq+yqvNEJj\/Bb05Yx4Wpk5xJw1S+czCToagrsiRh6iZnFJha5xETpcObpZ7zDXLE4Gzbto1Gjx5N48aNozFjxog7cR45TppEQYIP09\/RZhAlKDmtmZiCkM3ahldZgZG6NVZuLlBjadUxiAtTJzmjOAjPK6arVq0SAd2qjb9fv3503nnn2c7fuDB1kvPiiy+ulDEsjHlq1yYTpSHSMhkH9pIjmYc1zRuasUv\/5vQ7QqPCKOnKiQzzkuhPPvnkMESr0qZOVmjxcAYibR6Sq+Dllun0nFLthSF4unLGcRCeTlbrvAOOMIsh6D5JmDrJqRJ6VPMUc4qJ0vDNUifUww8\/LMwLKDLNGyaal99xLEEYxY+cAwYMSIkUhZNMJ6vEyBrd4JZBKg5M3eRMKqbASSVyJKmxm79xzVP1uVY5o8Y0FKJ0yx7kNIlV+18YE91vm7CryeWK00uaBKL0I6c6Me0C+f1iaL3fRNYkEKUfOdU+Jw1Tq1kgyo+PF0zdzBdRYCrHMHCNMtuIUmo98qV1SvMW99Lbr5x2Sx30yS07fbrkaSqrlMlOo4ximehXTis+YW6O8CKrnUnALX1huuNsd59fOaPEVH1WYEQZJJhJaQuD2qVLF2EXk8XJkYDrcThzJEH7lfO9996LJJDfC6bSkWAlyrCdOV4xdZIzqs0RXjBF37CVGNtCVUdN0jB1kjMqTK0cxETpwMrW5BuoJrdQQmuWdhK7NG+oa\/J7EB+EIOUMO5A\/HVmlLW3IkCEpZw5+U9sK+tTNIOVMGqaqPHL+yVC2JGHqJmfYmNq9l0yUQbAVt8EIMAJZjQATZVYPL3eOEWAEgkCAiTIIFLkNRoARyGoEmCizeni5c4wAIxAEAkyUQaDIbTACjEBWI8BEaTi8yNy+evVqEULTs2dP6tixo+djLAwfxdUYAUYgYQgwURoOyAcffEDItYmjcu+9914RKoQcm1wYAUYg+xHIWaJUt2whcw6KmgLMLjYPmdqRiPiVV14RR41aD7PK\/unCPWQEchOBnCRKSYjqGTxquirsUkGCgMmTJxP+jeztONwKOxmQPAD3Y\/ntdM5Pbk4l7jUjkL0IZCVRqtuxkHFdZvjBfm1okjjLGWX9+vWpJMMgP\/l\/bLbHdkTc16RJE8Ixu8jUfuDAATr99NNp3bp19NVXX9H555+fvTODe8YIMAIpBLKSKNE79fRGu2W0SoxYeqsZTewOLcMJk7BN4vxoEO2IESMq7ZXlOcUIMALZi0DWEiWGTGYlt57VI+2RVo3SmvlZJopVh3\/\/\/v1Us2bN7J0R3DNGgBGogkDWEiU0xCVLltBVV11Fb731VpV0YXYapXXpjWMdosyizPOTEWAEkolAYEQJTWvTpk20Z88e255u375dENYNN9wglq9hFiydcXjSoEGDxGNAiihqclorUdo5c+w00TDl5rYZAUYgmQgEQpQlJSU0cuRI0iXtTVImcytRSkLFqYvHHXccFRUVsTaZzDnLUjECkSPgmyjhEZ45cyYtXLiQcEJa9+7dacGCBQRvc69evYSHeNmyZeKUNyQLrVevXuSd5AfmCALduhHh4Gmnkp9fcUVXZ82aHAGMu2mKgG+ihDcY2mT16tXpD3\/4A9WpU0ecdQ3HyB133CGCskGWCLW56667qE2bNqaycb1cQiAIknMjQGBpSpQlJbmEPPfVAAHfRClDaXBcgjxfBcva4uJicaRrs2bNRMD2+PHjCWE4+LtGjRoGonGVrEJAR4RBkJwOMBOiVAnVrj20wRqnDmlf16FkVQzD4RWAr9aCuTkUokRQNwK2YefDedEoCNV57bXXaP78+aE6c0pLSwl\/mjZtKv7EVWr37Om+xNMIVp6XV\/FB0RGISzsmbaBO+apVvmDS9VXIUVoael90nTDBw6SN8i1bdNX4ehoIYOU5depUWrt2bepukCVMeV27do1VwfJNlNAWEUazb98+sfTGUhvb\/rAXesqUKcJmKYkSBAotUz3UKA08K52XIs\/7QDsgyFGjRtGGDRuEx\/uKK65Ip3ntPf3796etW7c61mvevDmt27q1ghzSLHipUcJuA9\/uzoefZScq+oLi1t+TSkvJzaoXVV90UAclR6fmzbXjjy2wSSrIU4DdZEcffXSshOOEyezZswl\/nMo999xDV199dWyQ+iZKSI5QHGiQIJChQ4eKgOxhw4ZRy5YtxYlvX375pdjJgrAgabdMt8dup8XJw5HgXGrbtm1oGuWpp54qbLBOBV9BYeXyoQ0a2dN0IBosNdGLli7tyOWPa3+JKvrrDEjFlQzAQwcpxgV4ueFBlE95ec5aJ4Zl1apy7aOCrIBtuZ9++ql4J2rXrh1k077bggaJ3Am6smbNGqFZxlECIUo4dG677TZaunQpderUSXwZHn\/8cUGSapk4caJvLc\/t\/GFJlEGfymcdGHwAmCiPoAJLEhOlOkvcEQFR4k+UzveysjJCLDN8Bl6IUmdaDsJk261bt0rLbSciLCgoEOa8OEogRAnBkdj21VdfFQSCnI34\/6JFi8T+aBSozeioTGmWbmfV9Ghow5rwonPnziI0Kczirk1UPDk5Zmg9Ei4BNfqbD9fIpP4ad8qhohle\/hEJ2peB5bdXR6rJIsCvnCbvkxwKhCPGUQIjyqiE1xFlhw4dohKFnxMjAnjhvb70MYrLj3ZBAASOPyYFm1vi8IZnJFHCgw6nELRTaJSwjSI8CSQKNR7\/DrOoXjm752Ag800+xW5C6tZmJh00aAPakZuGhL7ovvjQnVz1JwM5UjZZotRL40SEcNrta9zY0xLSBC6uEw8CMAsgjaEJWWakRonlNRw1CDKXGXXw24svvkj3338\/7dq1ixo0aEADBw4kLIlr1arleyRMnDlso5TrYf1OlMicOSZkeTjQW2dPU5120ivve2JxA7EggAgV+DS2b69FZWWbXWWAIwcOnThKWholWP2FF14gOGeQm\/Goo46i0aNH0+WXX06PPfYYjR07tsrXAdsZ4dwJ4vgE+aIAMJUU5e+FhYX0y1\/+MjavN2ykJSbEoBvxgNuQX2xVU4N25ub1Rl9Q302rFP3V9MVL7CGIcseOHfT973\/f1qaNeFyEfoX9QdQND1\/3j4B8Z7dvv4DKyir8GU6rNDhyMsrr\/cYbbwjHDEIOcBwCMgd98skn4rdnn32WjjnmGBEudNppp9E777wjti7C0YMvB45f8FrUpLq4VyVKNY5S\/T2qOEo78oGM+JAkrSDmFUucxo0bp7R7XUwo+gCtzS2OMuj+2smpYonkK9g2GwZR4oOAXWX4G2YHzKM4bGJJmzthyXOEKB+isjJn\/wKUL0TWxFU8a5QgBtgIketxzpw5guGhYSLAFtsT8RLCfogjE2SR2cYROoRzaLwkvsWz5s2bJ+IysUXSZOkddhylOljyxcqEFypTZNXJiZfrN7\/5TaBEKZ+JVZK14DckdAm6qFn4Zds68lcPwFOVBKtsatvy3YFiA5s+4p5RdM9S21TvVbNrqcqJfI4XnFSivOuuvfTnP1fdmQPsL7vsslidd56Jcvfu3TR8+HCBxdy5c4X2iAKNErtxfvCDH1QJKseuHQwQllNetjBiUrRo0UKcpY0CojSJo8TSu3379l7GK+260LSwGyjKZ6YrbKbIqpNTXvfyouswg1nIjiTlfWHE8IHMVq5cmXqf8H9os9Ce7MLooCRgO99vf\/tbsZqDzCAR6043XMNWQHy8kXgaykaXLl1SZ0UhLyvacrrfDit51pQ8dwrvJOSAsoTk2JBXfaYOb3ldJUppfsT4Im8tVqXyPYZ5J+ywPzeZPROlTIJxwgknpA7mwgOcfsc1+TX6+OOP09rCiIFWiRLaK5LqoqhxlOoWRtOB4nqZi0BQRAltEpsIdCXonSF2RInfLrzwwkpnPtlpfzqigxJzwQUXCKJU\/y37iHdSkpyVaHVaIq6DKGUSHPmO+yHKnTsLD+3cc97CCEUEf+IqWUWUAFEmxYgLUH5u+AhIT6lKlCA7XRiTk2TQ4rA5QlegVcqs+bq61usiZMwSmW239JbLV9hhkVAGmpqVmOTyW116P\/nkk7R582ZBJnC+qUtl6wdFXpNhdaqsVgJWTweQ9+FsezWxtSRWP0tvmMvcIhhYozw8SuqkUc\/bxmWrRukUR+l18nL9zETAbquqbukcd0\/t7JxWjVJdMstjlqU90Y6EpGkKJwc8+uijwvaPMDz8jWWrPPMJ7wtIWi651WvwOTz33HMisxfij48\/\/nhhQtu2bVsKMuuznbRRdXluindU245N5XGql3EapZszxy8YfH9mIGD3cmWqRqnaKFUCghYol85So7z00ksr2TCl7bF+\/fqpfdzwFZx11lmV7I9SKzzzzDNp2rRpNGvWrJRdE3kaEO8MX8MzzzxD2Nk2Y8aMKrZPVbOUWuf1118vIlqkndTubCrdjMp6ooSDpkePHiKGUtooEEOJQVN\/x7UDBw7Q6tWrRWB6OmnWVI0S7TnFUeoGha9nBwJBv1zYaYUdXboSho3Sqr3JZbLq3cYKC55mOE+QbAbnOqFA00P88gMPPCCiTZBC7V\/\/+pfQCN9++20aMGCAqCdXaLBJIoJEFmiiCLn5+9\/\/LjRRfGxwnAuW\/fJe1MUSH7\/beczVd9G6EtThqb7LQdmbTZ6ZTp20NUrdQWJ2wiTpcLF0wOJ7koFA0ESJXuky2ITh9Q4CzZ07d4pwHxAbbJOwVSKVGtIMmhTY9P\/2t78JZxaW4OPGjQs1sbZVpjDG0qTfXut4JkoEA+Orhb+9Fmxh\/PGPfxzIVkavz06nvvpVV0neJODdKRDeLfYtHRlxT1ByyphVtBnWSZReZYUsVudDWC+Xk50zrDjKdMc7m+5T3yWpvcKWao35VO2kUcxTK8aeiTKbBsmtL+o53wifwODAwI2lDr66MJSjSJsP\/i2N5Ca\/+83yLmUPSk5rgpEwxtmrrMBIhp1hBSOXZ6tWrRLLzjCWa9adOYg\/jGvbXBhjkLQ21X37UKLk+4QxxljITSZDhgyhfv36pUwAdh77MPvGRGmILgYU8ZswqN95551VshehGTtvvNPvYWU4SldOhKKo3lBDWHxV08kKLR52tT59+tBNN90kXhrghoQrsK2FQZS+OsQ3e0ZAEiVsp9i5p2YDUxuTnnscex31PIUcTJSGQysHCjuF7ALevf6O5UUYxY+cqgE\/nZg4r\/3RySoxklolE6VXhJNfXxIl4ljbtWtXaQOJlF6NdPniiy8qOZqimKdMlIbzSE3KIbUg686gJBClHzlV4pb2oXPPPVfE3oVRTGRlogwD+WS1qSNKt+D4KOapRIs1Ss28UYN1UdVpr3ncS2+\/clpNAdaQrCBfL1NZpUxRaJQ4IfVwSgHbrnbpQhT0uVbpJMWAcKpDDP8Pw0GY7nh7DTp3W3qrmiS2YtqVMOep+jwmSpcZIQN6VRJxCnhHM3E4cyRBw+ngR04cMSz371qJKd2Xxmlim8oqHV5WecJw5uAcPJvEQaku4FrQCYS8JsWQJCmdHPi\/m8YV5LiZtpUuUWILo+rMwfPsknao2znDnKfW\/jJROswAa9gCqsmAWjUg1y5xMOqa\/G46+dzqBSmnGnYRhu0nHVnRd+sLEUZ4UFKI0i0pBhxuXjL+OKVGs84nu3G3C+PCx\/SJJ54QJyYiAsROk1WJUm1XvjsImAfRy8B3RJCoeSble6PeK+WVzwt7ntq9b0yUQbAVtxEpAvZbGP0dG15cTOSWF6OggGjQoPS7KY+oVVvwmhTDuoVRl5vSbtuhNS2bmrpNpnYDwYIUEXWgrljwb+nIdErzJokS3mkEwyOxt7qH\/Z\/\/\/Gcq7Af9x3ZJJPtOegQDE2X6c5\/vjAkBO6LUaYQxieq6dPeaFAN5H52WoziSBeE1SI5RrVo14YRDGJW6ZRGbCP70pz+JbPU4eQD7uvFn6dKllbZFIrrASuIgMhQ8RzrZZPo27C\/HmFx00UWCFGUddQUhNzCAKOH4hJnILcNR3OPFS++kjQDL4xmBbNIovSTFAIFZj0WRGh+yAyHJLey67777rsjBgL9R1MgFaJCw8f7qV7+iv\/zlL\/TTn\/6Uvve974l6UvPD+VbIzYC95dAypa3eTqNEIDiIEgk8QK7QIvF\/JOCQfWON0vMU5xsYAf8IZJON0mtSDBCXk9f7wQcfFIkxkAkI5PfDH\/6wUiILLKXhNIGNEIlrsC8cadWwHJe5G2CbBkGqCTDwG4gYmqBqo4SW2ahRI5EDFnvlcfoBNFVolFh6g0TRLrRJ7G76+c9\/Lq5JGyV+RyZznBDAS2\/\/7wW3wAhUQiBbiDLoYcU5VrVr1xaaJA72szvIDxolDvnDmVbffPON2PXkdH66VT47jza0RZm9aM+ePankHE59kzk0ZYRGGGMZNK5oj22UYaDKbYaKQBgvVxxxlKGC5NA4iHLjxo3UvXt3z4\/3Gvpj9wAmSs+w8w2MQHoIhEGU6UmSeXch69eXX35JTZo0SYTwmTKWrFEmYrqwEF4QyJSXy0ufcrVupowlE2WuztAM7rd8uTLhiOAMhjkS0cM4ejgMwZkow0CV2wwVAT6WOFR4I28cYU3wxsd5breu00yUOoT4eiIR4GOJEzksaQkV91G0JkIzUZqgxHUYAUYgpxFgoszp4efOMwKMgAkCTJQmKHEdRoARyGkE\/h9gSb9PdkM2FgAAAABJRU5ErkJggg==","height":199,"width":330}}
+%[output:4307bcbf]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
 %---
-%[output:7f0e93e7]
-%   data: {"dataType":"image","outputData":{"dataUri":"data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUoAAADHCAYAAAB\/cBq3AAAAAXNSR0IArs4c6QAAIABJREFUeF7tnQm8FlX5x496LTL9h4nmAoLmgmsumKKy5QKKaYmKu2juuZFLkZSkQYlakpkEJrjlhlqEmqKCgPuS+4pAcl2xRSujvOaf77k+r+fOnZlz5p31vfecz4fP1XfOnHnmOTO\/efZnuY8\/\/vhjlcP461\/\/qr71rW+pHXbYQX33u9\/VV7jhhhvUlVdeqX7zm9+otdZaS\/3nP\/9RP\/jBD9TnPvc5\/bepqSkHSvySngOeA54D6TiwXJFA+dBDD6nTTz9dTZkyRW200Uaa8vPPP1899thjatKkSWrVVVdNdzf+bM8BzwHPgRw4kBtQIi1+\/\/vfV\/\/617\/UhRdeqFZeeWX18ssvqyOPPFKdd9556mtf+1oNKAFQpMwvfvGLOdyiX9JzwHPAcyAdB3IDSsj6wx\/+oCXIgw46SB177LHqM5\/5jDruuOPUeuutp370ox+p9957T5122mlakvzZz36mwdQPzwHPAc+BqnEgV6D85z\/\/qX784x+rG2+8Ue28885qwoQJavr06RokzTFmzBh1+OGHV403nh7PAc8BzwHNgVyBkgv873\/\/U48++qhatGiR+sY3vqH\/f+rUqWrixImagOOPP16NGDFCO3T88BzwHPAcqCIHcgXK119\/XXXt2lV9\/vOfr+K9e5oK4AD254MPPrjNlS6\/\/PKajVoOPPvss9p+\/Ze\/\/KU2FzONREyY6\/zkJz9Rw4cPT0R9c3Oz+u1vf6vuvPNOtXDhQn3uOuuso\/r27asOOeQQtcUWW6jll18+0Zp+cufhQG5Aidp9xhlnaJAcN26c+uxnP9t5uOrvtMaBMKBEizjzzDPVcsstV5tH6NioUaPacC4LoGxpadEhaePHj1cffvhh5M5885vfVKNHj\/aRF\/7ZDeVAbkAZFkfp96DzcSAMKLFX\/\/KXv1T\/93\/\/pxny3\/\/+V\/3whz\/UtmxzpAVKQoSnTZumzj77bAVg2gZgif3cOxVtnOp8x3MDSh5MYiT\/\/Oc\/qwsuuEB94Qtf6Hzc9XesTKAkyYAQsLfeekvH0m6++eaaQ2+++aZOTliyZIkGT1GN0wLlK6+8otX5N954Q18HG\/lJJ52kevXqpdXsv\/3tb+q2227Tz+c\/\/vEPPacetd5vc8fnQCxQoj7zlV977bXVkCFDIrlx6623qtmzZyu81xI0jtOGBxSwnD9\/vho8eLDacsstdYhQcKCWc8yr5x3vgTOB8itf+Yq2BV5zzTVtAIk5RD2QxYU6PnfuXM2ItECJ1ErYGQN1\/zvf+U5o9td9992nAZSY36C02\/F2xN9RPRyIBUoX9Rn1hq8wnm0zaFzOfeqpp6x08QL5gHMrmxpyQhAoDzzwQG2LPOCAA9S5556rP5wCaEcffbR6\/\/33ayp4GqAE9L73ve9piXH11VfXkRabbLJJKA\/Fnn7XXXfp1Fozc6whme6JzpwDbYCSbBpiHR988EF9IWxHSIOoQ927dw+9uMwZMGBAm6Bx1nr66ad1PrdteInSxqHGPR4ESpw4\/MMUw8dxlVVW0ZLe3XffrfCG88H99a9\/nVqiND\/ULlLiRRddpC699FJ9XbzjSLd+eA4IB9pJlC+99JK2F4ldx4VVfIUJLAdUe\/ToEaumu6zn53QcDphAOXToUC1NIunx+1VXXaVWW201bUdEM0GSw4yTNVB+\/etfVz\/96U9jY3VNr7sHyo7z\/GV1J6lVbyEkqKa7qO1Z3YRfp7ocMIESwBo7dqx2nlx99dVaktx0000VKrdIfZdddlnmQLnttttai65gSxeA9kBZ3eepLMpigVLUZ1TvjTfeOJZGAUaM9YR6YGsKllkr6yazuC7OKdRDDP977LGH2mmnndrEAWZxjY64RhAokex+\/\/vf64IpFEZZY4011PXXX68OO+wwXWqPjC1xwKSxUWJ3FJXexUYpc72NsiM+henvKbPwIGyVqN94NMl4AFxt9k0hH\/snhv0ql1lbsGCBevLJJ3WICS8z0hFmBj\/iORAGlC+++KL2cvMhXmGFFfRfkhJw9JgqcBqgRJXHSfTzn\/9cExgVIxmMtXSxZ\/o973wccAJKpEXCf4iJjBoY53HoXHzxxTpNzCXAV9Yqw+vNC3zddde1sV3Z7FTc0+OPP64eeeQRbVfzgcn2F8YESgE+iZsEMBlkb2Gv3HrrrTMDStZ94YUXdB0B4jMZu+66q65WRS1UAJp0SaTZSy65pJa14+Mo7XvaGWdYgZIakieccEItCDiKSUGwq7KNUgDRNPITnIxUg\/eTewZEkXL5bySe3r1762BpXi7OR\/3+8pe\/3BmfmUT3HAaUZugOi8FbqXrvIlHGEUDML06hDTfcUDuIfGZOou3ykyM4EAuUkl1Driz1JPfbb79a2llwPQKFkSqlsIBrsHoeOwNIUwcTOxhqPV7WHXfcURdS4MUVyfiBBx6oSZS8oPL\/\/\/73v\/X5nIcNjRcOqYRcYbJJ5s2bpz744AO1++6750F+h1ozDCi5QTMYHG84tkskS+IeTz75ZM2DKNXbFSiZxzPM3vLR87neHerRKvRmYoGSFC8AkkK7VCVvpMwZM30tzItpAiMl3vh\/SsFRrUakYf5b4ukAfmyT2FEBWlQ4X5Hd\/qxGAeW9996rvd0MHClkxjCi5ofljIdd3ZQozeNUD0K6vOeeexQhcACoVA8aNmyY2m677Xz1IPt2dtoZmYUHVZGDhHwQDxoWQ5cUKOX+cFqFpWFW8f49TZ4DngPZcCAWKKWqC6ExjSZRAoQY6o855hj1zDPP1OoaCtvCgDKoeqO6Y+vyw3PAc6Bzc8DqzEHloa4kgcL9+\/dviNhBVGf69RxxxBF6dwFFhlnsNQiUYc4cWzZH5350\/N17DnQeDlgDzokdJDQIrySOjO233z5U9cSRQ6GDRgmZCQKlACopdlF2rs7zWPg7LZQDixa1Xq5Xr\/DL2o4XSmznvJiTjbJqFYDMdDMPap3zwa3MXdtALO74stKEikZ7\/JUBWE6ZotTAga2\/xx2vDBM6PiGxQIltkpayhMfYRjA8yDa\/3uOE7hC2QwtcX+GlXi7681JzwAZituMA4Jgx0WSMGKHU1KnRxwFT5siwAXbqG+7cC1htlHmyR4CYa5gxmHHXNGMkwxwthIHwb80119T\/\/PAcyJoDXc4\/Px3I2UDQkeCWmTP1zKaxY9tJpS2TJ6uWnXeurdTU3Kz\/uyWiXCLHeG8YUSUVHcnKZVpTU1No0eVcLhayaCKgRLKkZP5HH32kA88BuhVXXLFuWiVekQVcC\/cG4+nMoGQ2mlqHDz\/8sHbkFNErnHg8gs9XWmmlUjfSZRMahdaq0BkGHF0eekitFegq6cL7POYAegKAYesvueAC1bLOOmrVCRNUl4cfrk3hvCXjx6uln9Tc5J2iDi3vjQzAkoZsptZWFJCG7T\/dXMusBeEElKi7pPQBZuTpkq4omRVIgmRS1HMTBLRTaYhRT1EMUcPNrBtao1LGi9JaRUiU0PD222\/ra3Xp0iWP9yGzNRuF1qLoJMGAQQ8dc0hbkyBwTJ48We06dqxqmjcvsz0pc6Gll12mxixapNu1RA3K3sEf2ryE8WMgttSMR9j+V16iJCPlnHPO0QVVyWRYunSpFs0phUVZLGIPv\/rVr6pf\/OIXOt2viGFKlYQsUeKfLBr5vch6gvCDjwfluaoOlI1CaxZ0xvtQZutuiwCiDMCAHHHK6AEKUWOKUsqwDBbxuOd6jUFKKcOVlPha8IzCI1mOLPY\/S3pYyypRUtWF8mkEnO+\/\/\/5aWgOQkC7JzSXMhuPEWpLumPegrwkxnbQNwNFEzUtoIu\/aA2U896v4AIZRnIZOuw\/lR7FA6PL8zloGLtnLUS5Xzn4O7qIjUy47a9YslaVkmWb\/U95K5OmxQClVXsiFlswcxHQBSnKdqayDZPn3v\/+9Tc8cUas322wz3QEvalDiCkYDfC6501z71FNPrZXOooIPtGFL8UDZeYAyTGK0O5Jnq6lTkaHSDeQnJMuOMpZLeSNIlEiWWY2GA8qwUmlBoIQ5Yb+5lFnDaIttkhTDJM4cqSPJtYOVgfr27ZvVfvl1PAc8ByrCgazBOOltOVUPoqAqGSvESgZBUdrVPvHEE7pnMyXZkg6X5k+ypllw1wNlUk77+Z4DjcmBSgMlEh9qLe1rJ02apL1fQaCUwr6U0KdsFvOp3ejS6pYtwzFEmS1KubkMgBIakEAxCZjB5xwbNGhQoYHo8Ig6h9BS9VFlWs3klPz5mMZ90UpdrI1SsmqibiToKQ5m5gRTGaOOZ8A0\/P6fJFCmYnuWNsqw55T1cSqXNazOnD\/96U\/aq7X++uvrYrbU8yP\/G683df0ALdRsGswjecpwUb3ruWnWpW\/N4sWL9enUyKRPT58+fbyN0sLQKtp+IJn3fVB602GCx4mPcv3wwEs7i5c2LL2Q3\/ECR3mV5HiQWoyuUbnezA07TubOkRGuGNYSQ24UZ3r1UoMWLUrl9dYfDfgxCxdXNqOKz6kVKFGtZ8yYoUaPHq2DzYODgHP6jNC8CdVchmTdcDzLQhnEWCG5IuUyzFCgMpw5xOJhbiDAPRiPl81jk90qVaUVkMxAOErAqPrdFxJGJBIUPL127Fh1yNlnR++\/DQQTUN5uahwgMzkKSDk2Zoya2rOn7v8UNrhXiTWNxtrWsKosJcoqPqdWoBQGoU4DmITngPjEDPbr10\/tvffeqVOeAFVA1gTaqI2JS2EsAyjLuGa971UVaQVDHK0u9d524DzU7mjxNQ4cOIZ2ZaqAleJpGCA7SLbEk4bFlcp9RgFpK9aOyVwlrhRPP3l6nIGy3qf09ddf1+o6TbnCBmlRZLYQsO4aHkT2jYywviqED1EOrojB\/ZE2WeQ1672vKtLa0tJd9evXvd5bSnReU1Oz2mCDserFFydGnjdkyBAtHQEACAQyyAxBk5Eap\/J7FXkadnPQOWHkSDXs9NNj3w3anPTs2bPNEhKE78KPRBsSMTmMp\/gyysxBzxUosW8ShB4FksInHEHkmiZNgwymMJq53llsmF+jGA4sXLigkAt17cozNkEDIHG+wRef5y9oJsKxAEj60cqBsviBIMK\/soYVKGHM9OnT1aWXXhrbsjbYrlY85r\/73e+0xLXTTjvpDB6+CrS\/pT82a1IBKK6SuNkkLCyMSPJUSWFkSPWgshjqr5ucA6NG7ZCJjRL\/hfhRgo5ifCi9ez\/UjriyXvzkXOrcZ1Reorz99tt1x0EeKEJ4qBoUNrgRs7DF+++\/rzvrUSxCsnromU0RYApqsA5ecyRObCFf+9rXnJ4E7BeoAlHdEp0W8ZMqxQEXrzcgSFRNXIlGUrTNCJI8fSiVYqAnJncOxEqUoto+++yzGtwoPuE6wsKDKKyBFImXrEePHhp8AVHSIAFZ1+6GZoVz00bpSpufVz0OxEW6QK2AoINvono35ylqeA44tYKg57Fk5rjesfQEJ75R1GKkQUqyAZT032GEpT+6XsPP61gcSAqCXmLsWPtf5buJBUpRnylsIWDnejPS6va1117TUiSGcrE3ArpDhw7VLSaIwXz00Uedc71dr5\/FPCojQSvDtMGaZd6gX7o7Jv09CxpZIys6i+hF5Err9tsPr8Vfh7X\/iOJ1WTzlumF0VomnPKdCI11KGWFRI\/xuPtdl8DSOziJ4GrznWKAEyFC5Ce4WsEvCNGyJ9NUmYwd7Jao76YqAKBtBbCZAhHRZtdawZvtawpbYnDfeeEOdddZZOvient+McePGKWyvDDKXXH93CYVy4XVWdAbTQV2unXROUlrhkZhwsG1LcoEZS2vuQVk8jaKziP5OSXk6c+ZMHURu2vgPPPBAtdtuu4U+v2XxNIpO4rbL6Jll9Xq\/8847utYkNsUTTzxRF6hdfvnlnd4RbJBkrVBSfsCAATrtcc6cOTXnEIsQenHxxRerPffc02nNsiZJMY59991X0xvMNYeusBz0qN\/zaoxWL50bbbRR7UUJ60WUB99ttCLFE1+733776WeQl1vK6UXl+1eJTlt\/pzJoDT538JFAemInq8TTKDpNQC\/qOWWfrNWDaNXw\/PPPx4YGBVXT4AOA5EjYDio8wHj\/\/ferK664Qk876qijdOiQK\/jm8XC5rGk+UGFl3njQkvwu6rrLtZPMSUNnVCB\/kusnmWujVXgkUqUJlFGl9pJc33VuGjqrylPu3QRyYp2ryNMwOovmqTNQSlOhuAcrGB4UNxdJk7xx186Lrg90XvOwq4m6ElXmrQpAmYZOE7iDgfx58NWF1ioAZRo6Tb5VjadBs0Bc+cKs9z8JT+PMF0XwVO7dqnqnZRLOHOyPVPnBnoctTCqnz58\/X4cF4VWv6hBpwnTYJFGxi1K909IZpupAe1Innss+utIqNIVJlEWoiWnpDPIimBzhwivXOUloDTMJxJUvdKXBZV5aOovkqXmtXIFSalVSEg0vN4n3BJrTsGzixInq6quvVt26dVN0esNGVrXBpmJbNUEkypEA7WU4cwSI09LJXhURyJ+Ep+JICAJl3s6cpDyNorOo5IgkPOXeeA9J8jAdNVXjaRSdRfE0iEXOQImqjG0R7yPeXwzAeLGxL66yyirtMA71mg0k\/ZE8bopUBKsDCZCSlYPkUqWc2mD\/cG5QUijhgdhJwsq8Mdfl9yw+DFnSmXcgfz20wqMgUPKbuVbWXTezpLNqPDXpkedPQoGqxNM4OvPmadh76QSU8+bNUyNHjgwtbrHaaqvpUJ9ddtmlDRBKwLnZRiJIgMRRUjyDCupJi2JkATR+Dc8BzwHPARsHrEApUh\/B5xSzQPpbYYUVdJAz9kdiLLE\/Ei6z8cYb166HFEAoDYV7b7zxxkgQ9Jk5ti3yxz0HPAfK5kAsUIr6fMcdd7QBQjOPm7YM9NbeY4892qjPH3zwgS7q++6772r1e9111213r9gqiY8DTHH40CfcD88BzwHPgapxwCmFEZCjTt\/DDz+s6Tcbh62zzjraZklhC0JkkDZlDtWBqF5+yimn6FQpswEXrn367Pz85z\/XmS6HH3541Xjj6fEc8BzwHNAccCqKgddXJEdA0XVQYu3LX\/6ydgLh8MEBRGA54ElcIg4ieu3ghcuyr44rfX6e54DngOeACwdigRLVmNzsrl271mpKsqipelOr8gc\/+IH6+9\/\/rlMUg4BHzOT111+vM3HefPPNGk2kQpKVQ56pV7ldtsrP8RzwHCiLA05FMS6\/\/HKdc9u\/f3\/t2UbNfvrpp7WUSL8bVGv6iVD4Iq5BGMCL2k7dSS9BlrXl\/rqeA54DSTlg9XrT6Icq5FQpGTx4sNp99921B5vwHzoy3nnnnVqlJryn6u1akzLHz\/cc8BzwHLDaKIVFCxYs0OXQqBtpDuIg119\/fR10HhUDiQOHFEUqwRBQjlRJ4d5777231j9n00039bvhOeA54DlQWQ5YJUqhHAcM0iXtLBkUyiD1kPTEuCH9v7FfrrTSSjp18YILLqidQh+eqqYwVnbXPGGeA54DhXLAGShNqiS+klqTqOXUCww2HUPaJAidfG7SE\/fff3\/t5WY+IUTUdJQK6qj0dGqMs28WyhV\/Mc8BzwHPAYMDTkAJ6CE5zpgxQ82dO1cDHlk5hP5QAZ1YyuAI85iTS0q8JI4fgJFB+uOLL75Y68zod8dzwHPAc6BqHLACJdIjNkXUZf6bAXDKQJKkX\/dee+3VRiIM68JIiBBz8aJLe1qfwli1R8LT4zngORDkgBUopa83xS3ooLjttttq1RnnDumJxE8SPP7rX\/+6TTmyYBdGKbL5+OOPa+CljLu0q124cKGXKP2z6TngOVBZDjj19SYb55JLLlFk2shAjSZPm4B0bJFbbLFFm97c0oXx1Vdf1ecCquSEk+UjjcSoGgT4BvPEK8stT5jngOdAp+SAcwqjWemagPMnn3xSzZ49W4OkhAbts88+bfK58YwjkS5dulSr5dJIbOedd9aFQ2+77Ta1xhpraE+49PnulLvgctM0sWb06hU+23acs1zmuNDi53gOdDIOOBXF6N27t1a1xSttthC18WuDDTZQq6++us7vxpGDh\/utt97SNk3U9n79+mmgNAtmsKZ5DSmYy5wyevra7jH18TgAmz2bktRK8VcGYDllilIDB7b+Hnecc1zmeCBNvY1+gY7LAWsKIyA2bdq0NrGOgN57772nnTq0s6XPLoA3YsSIdiE+gGuwiRhgRzMy6lVG9eiV3hpmH1+C1svo6Zvb9tsADAAcMyb68iNGKDV1avRxwJS417g1mAPw2sBWrmKTSm3Hc2OmX9hzID8OWJ05hPlQCg01m5AeWjpQJINiF6jf2B\/xfKNKE1Au46OPPtL\/Hyx4ESzrf+211+rqQgCjtJQIzpGubcccc4y19zTqPv+wp5o21fxYaF+5qblZT2rp3r02ucv556cDQftlM5nRMnmyajn0UNU0b55qGju2nWSrj++8s\/V4JsR00kXCnp8gK2xzpJMqAkrUsK1RFPvD6MBsV2arGCcbJT1iXAYSJhIkf7E59unTR7eQMIPRzSZGVEY\/\/vjjdVUh7JVrr722vkywSxxA+cADD2gJ9Mgjj6yRQo1L03bKwwCYUzfziCOOKKTGJZ57ihTzUQhuZJeHHlKrTpigunxSx1PA8h\/DhunfG2X8c9gwtfLNN0eSazu+5IILFHNcRxxPXdcoap6NVheAipoT9fwsGT9eLd1hB32Ltjk4XelZJbVkOQewHD9+fC1KxbaG8DLNvbisEUdHlyFDSm0VYy2zRhsH1Oyw8eGHH6rnnntO4b1G8vzSl76khgwZohs\/ARyEBNGAzKw3CQgCnuR\/k9mzZMkS1aNHD3XLLbdoW2YcUIq3nDlhPX2lORIxn4QxFSFRzp\/fom2uffp0U6Rr1saYMUpLjX5oDiy9445Wm6rDYG+pSsX+teGpw7lFT4miFQ1szJgx7QBq8uTJauAnfIidM3t27POz9LLLtHMu7hn74\/Dhao8bbohkCanDIyxrcJ3Zy0wzqe5l4ECtkcauYXlf0Fyajj666O2tXc+qekdRBjCibt966606MwfPNl8qcrqpT4kESMEMMnhwxghYUp4Npw7gS7UhHhokS2yPMqJUb6RHs1McZd8AYpEq5VjWXfnCeBBrXlSzlRo0qLRNreSFsadiD3VwvvMsoWVQs7TqQMmHElq32271Gq0864BC1CCOmJoJsXOW8WlEBhvJU2i4AdutOGvZcdvnK24Nl3vBd0E3g0h+jBihRsTZ2uXEWbOcP7YZsK7NElZnDmo0VcmD46qrrtJZNuedd57O4z733HO1ZAnjsEuiLnMcCZNSbJRnQxUn5REgxNaJXfLCCy9UBx10UJtgda4V5swhN3zs2LE6swegJS4T6ZG1GUmB0sXvEDbH5mOZ0utHasSiGCdM1rvYIOvNnvWxk8+oKKB02f8o1kZ9KEeMQHLK5iPpAmK2rQeePjVWtZ8NGLd+vqKHbQ0bDS7Hne7V+Ni6rJnlHKuNElsGtkCq\/MjAkYMESLgOUiWxkhS5oKE66jR\/ibWUyue77babBk1yxAkXOvvss\/V8bJ+mndFs5G6GB8kcgPDUU0\/V6jqDXHOAmiD2MKCMehFszmbWin4R4n0wtY+fGqQGxn7Ls9zGxlhrPbVQLVLhcaAIm7wHjDApLXiHNpBLE3El14paw\/ahbIWmmGgEx+1yATGXpZazTPo0ITl6om0NFzri5jjfq5E+nfaaSc63AiVSG0ZcwI1QHaRLATGycfhvgBI1yQRKiJA8biRAUhdxtOy6665198gBKK+77jqd2cMArHfccUc1fPjwGlASpiSePXnQOWjGaZu\/B5kl8+LmuDC4l\/okQNxlcieZEwWScvthvLfF1wf3NghyYcdd9p\/z6nl+Pt3KbPY\/Ir0g0RNjo8TlGrY1EhEUMTmODswDWvJduDA66SILIiLWsKrehABhAySf+9BDD1X0yMGJQ68b6lPi9UN15rc5c+aoPffcU0uaqOyE\/eDoGDp0qLZDzps3T0uRqOPkessgzvKAAw6wtodwAcq+ffvmyC6\/tOeA50AZHKhJnFWUKIUhFLhAVUaaQ3WmfS1tIAiHwUaIpImNEg85oTISIsRfgtP5G1drkkByUiGRSOMGQImUylzAOBh8jro8qEJOlFSqd9BDHMzMCYpatuMwNmqO+XtwAyT7J8XbgSRpkyZTLF\/hU+PcKG5k2xwttlWQBOOkQaQ4m0RpW8NGg+vxuHvl2Dk8izh0ShjOXm8ADyD8\/ve\/r8kkvOeFF17QdsLTTz9d3X333Vq9xmY4f\/583YyMFEUC0lHRzQHwIpkSWkRK4w9\/+EMdWmQ6jcJSGAnFoG2uVFVHSr3mmmu0k4gBRsa980Xz92MVY9kB6DDKQXAQwM4551ODnUk0umCULso8y3GcJEsefVStvt12bb3JUQZZoQOPpBG\/2o6PlgyhZT5gNUadUzT7K3A97Pr1K62AQyQs8BxY7ENcGWtpFFwTdTJl0aJYr7dtjayYHHuvXMRM283qognWcQJKnDd4swE9wjUIB6LYLuE\/qNZIkcGx4oor6qK89O0OSpP8Towc6jbA6+r1RvKk6O+DDz6oL2eGAfHMGP6mBCzIZ+rAXovUrEWfOsDaXYXwEYBIhg0EMyAT8wnONoLxIxvBRdFhA9OY48sdmUWgSwYMKHyJ8A8lvGcv4oYVxHh+evaM\/oBxjYED1XoxYTeEJ51jWeNHy+iMi99wuRcb2\/W9Lou1HBgXIhR8X2yLZnzcaqMk7nHcuHG6sRhSJBJjz5491e9+9zv9O1Ie1YAAU0qrSY8c1HGcKsRR4nxB+pP5ZNcQkI7EOWDAAA2kZoZNPSmMVQLK2sePb3lYDnWUxJjx5gaXSxo+FUmODdQDx6sm6efM5k+WR44LDxMCoHiHzCyzIE0axAYMsD8\/lg8Ygd7EdfJXBsBEtArxjXrErKFDg2K0Cdu9SKx0VBwlx6EDeuLoqIVEFLN57a7i5PV+\/vnndd1IPODRGuNwAAAgAElEQVRmlZ+XX35ZhwABonizL7roolq+Nlfi+AknnKBVZRw6bBjOH9RuQJS0RXp8o5pfeumltbXrTWFcLu8YBsdNGjLkoTbCoj6N4hR8vUscON+IPCDEijjWosZ99xGh0BrC1RlGU1Oz2nXXa5e992N0IoYMbPpoREj0jPuWMQagiZtTO9nl+YmZw96TEYeZLHbvQ9ZwodM2x3bcfC6gdcLIkWqYQSt4EZennvdzZQVKyquRj73VVluFOmSQKHGuwAiqnItDRhqQTZ8+XeeasjlIjiYI4hk\/5JBDdHUhMnzMohhsKGo53nHJ9balMGYhufCQt7REFw5gQ5iz8so3q6VLt1dLl34KAPy+6qoT9DE\/2nLgn\/8cppYs+bT7ZiPzx\/aMdO06QT8HMngXbAUdXOZUgWcudNrm2I6H3Scfd\/6VNWKBEgcO\/8I2mZsFBJEEaeUQNbp166a22WYb7SWn6AWgSfA5qjbgydf1lVde0bGYUgA4LoXRvA4ecIao7a1e73hW2mzgmEJ4EUaPjgZL5gwe\/JDxInTX5\/gRz4H587ur3\/ymezvfFRpgXCU4VrXtmwvvWQPHqUu2XNR6rHHeea17HXYvaJC9e3\/6bLjQ5efYOVBpiTJIPhIg2TWUUCNGkjYQACZZO8F2tfwOgOK0uemmm9pU\/jDTE7Flsi4edTM8KCyFEXqQXAHGIJgKrTYHLS9kBqYf+876GbEcCJo5XfYtzu\/AxWzlOcUfEGfWY50ok5wEKpg+OObbTLb+UWh8Djh5vVGviaFExaYAADZFWjhQuoluihhiRRoUlkh1H\/4GbZdm6A\/G3M0220w7fMgDx7lDSmJYCiNrmxXOg2XW5No2B625bS4Pucucxn8Uyr8Dl32zzbEdD95l2N4mXaN8znkK8uaAFSjDqgQhJSJVUpgC4PzqV7+q4yYBT3NI4QyMyHi2TEcQAIonjKLAo0ePzq12pAe5vB+hfNZ32TfbHNtxF8qzWMPlOn5OtTlgBcpglSAycVC7qRCEZIntAJsjHRmPPfbYNndrgiyOGqRHgsqxexJHhhpPnKVZr7JK7MKJhDOLYWYPmaXeiAk1c80PPvhgPd\/l96zuNSs6i+hHlJRWeCTaiRlvG7UHZfE0is6q8VR4+Yc\/\/EGzytTKqsTTODqL4GnwOYoFSrNKEPGTxEJKoQtyqskDp\/4k\/4iJ5O\/KK6\/c5hqscf3116srrrhCS58yKKJx1FFH6ZzxYLuIrB72NOvgYCLuE7MBtlPum7a9Z511lpaAJUNJ5nAt8dTz37bfbemarrRnRWdYSqgrDa7zktIKj0wTjCQYmJETJq\/L4mkUnWEA78or13lJeTpz5kwtpJh2ft5BKnyFPb9l8TSKTrOHllQNc+VVmnnW8CDpxS2eZQFK\/iJJUp2csJ9nn31Wg2EcY5EwCUondjIIqGluoohzpSAH7SjIew\/mm0NDWB561O95bXK9dG600UbWfkRZ89lGK1I8Jp399ttPayw8g\/DNlvNfFTqD8cBZ0xW2no2nwedOnKYEwMfVUcia9nrpNAHdLKyTNX2JJEpyslGnt95661q7Wpg5d+5cncZITndcaBAXcy14kfeNpl3ffKDCSr3xoCX5XdT1tHQFz09Dp5gNWDPKUZYlvTZahUfBCAdbFaksaZQPHWajqD2Oo7OqPOW+TCD\/y1\/+ElvCsCyehtFZNE+hIVaiJMQHlZvc6kmTJmkbowmUtKolqwBRHhskcZLBvG5smEgCZodGk+nvvvuuroxOeTYJOM96U9KuJ10gpRVFEkC0vVxpaTPPT0OnCdxh\/YiypJO1XGitAlCmodPkWdV4GjQLFPnxScLTOPNFETyVPbQ6cwAxPNYUwMCGcc8999Rsky+99JIGTr5MeLCRPM2BRIp6TtZN3Kiy1ClSj+mwSaJii0QSVRouKwBKS2eYSgZtZg5+0bQKTWESZRFqoitPo+gMk\/arwNMwk0BR5owkPHUxXQSTTrJ6RoPrWIGSYPAZM2ZoBwZe6uCIqxKEFEp85MYbb6xw\/pCdQzk1woko4kuZNSTJU045Rde5DOvNk9eNu6xrtqaQ+VGOBI6X4cwRIJb403rpJC\/fFszvwjPbnCQ8FXt3ECjzduYk5WkUnYBP1XjKvRFlQuyz6U+oGk+j6CyKp4mBUk6gTw2ACdihbkuVoF122UXbKalcjlcY9ZzOiEiXSJPYPkhzRK1Gjcc7Dnhy\/rRp03SQOa0iijTM2l5mjpuhEjKfbpLQzr2KncQs9Wae4\/K7Cx22OVnS6RLMb6Mn7ng9tLJeWBZWFK\/T0CfnZkln1Xhq0iP3K6FsVeJpHJ158zTsGbJKlHEPHlIhweSAYXCQqUOxCzokSitawoSw7wGM9PDGC443E7WeqjZxVdCzeAH8Gp4DngOeA\/VwoG6glBJqtJCllBqpjOR78\/9InhT6BQipSC52BIAV0OSYSJAcQwVHsgzmi9dzQ\/4czwHPAc+BrDlQF1BKCbU77rhDxxNigwwOgtFRT4mzvOWWW3RQObGWFAElbZFivwyJy3TpmZP1zfv1PAc8BzwHXDhQF1AiNZ500km6ahCFe6PKsFFr8oknntCtbkk\/E1vTwIEDdeUh3Ps4QLB5eonSZbv8HM8Bz4EyOFAXUArgERYRFz6CZw1pEhWc2pOAIT1bKPBLUzJ+l8rLAK+3UZbxCPhreg54Dtg4UBdQAnBIhF27dtWebHLAg+M\/\/\/mPljZx9Gy77bb6L44bziU8gUK9DMKDAFScO354DngOeA5UkQN1ASWxlRLWQy5u\/\/7920iDHJ8zZ46Oj6RHSFBalALAMISwIS9JVvHR8DR5DngOCAdigZLMGnpuU1iXvjnmQGUmD5zqJYT3YGdEDcfRQ6zlnXfeqWMqJfXRs9xzwHPAc6BROZC4epB5owsWLNDhPo899li7+6e1LYGsgKiM5uZmhacc9ZvqQYMHD65VH2pUBnq6PQc8Bzo+B9oAJdIgNSUnTpyY+M5x7FCSjarntKElZpLSXdglUc0p9vvtb3+7TRok3nJ+45+tS11igvwJngOeA54DGXGgnURJcV2cK6QsUjuSUmoEgsf11OUYzh0ql6OOm6XXsEFS5JaUPlIc6bpI61viLPGAA6yTJ0\/WvXL88BzwHPAcqCIHUqneOGUWL16sM3GoUfnnP\/9ZVzHfY489dOwkXnHa05KySMC5NA8TRkhlIrJ3ouIxq8g0T5PngOdA5+KAta83Eh8VgoIVyVHTSUWkhw7\/HRxIkhTFIGuHlg\/YKoNB5RJm5APOO9dD5+\/Wc6DROFBXeBA3SRzkaaedpqsEoW5TIo0WCVQ+HzZsmAZFnD0A6WWXXabWXXddXXkn2IkRZ9Brr72mUyGz6s\/RaJvg6fUc8ByoNgesQEng+LXXXqvBzqwShNpN\/KP8JYSIgeQIIJK9A4Di0AEwCRXyQFnth8FT5zngORDOAStQSntR1G9AENBDDSdPG2cPDhykShpAUUbNBEQKXuD9NgHUS5T+UWx4DgwapBQNv+sdvXq1npl2jVmz6qXAn5eQA7FAiTSJx\/rFF1\/U+dlrrLGGDkD\/8MMP1dtvv62lRXrhzJo1S40fP15XQTdVbKkMxHxyu71EmXB3\/PRqcmC99dKDXBZAuXBhNfnTAaly8noTPD5q1CitatOSlubplEnDTgkYEntJewfK3lO5\/JhjjtFB5VQ2p9r5M888o0GW32lVKwOJlNAgnDneRtkBn66OektVAUok0ziplOMNKHXSrJCBdlqV4QSUZpWge++9V0uVgOD06dPV7Nmzdb8b+ukAjoAidkuz\/w3\/b45gbneVm4tVZaM8HRXiQFWA0iaVAjQVkzoF18MwECyhYA5\/ZQCWRNdQmrHMEQuUEr6z1lpr1eIciX08\/PDDFb8RjJ500FyM3jOmrZKWEQcccEC7EKSka5MiefPNN+vgeCoWrbnmmkmXSDyf0ChJyax6dlGj0Fp1Ortsskkq1bule\/fWTLQUNkqXNZjT8sor+pkum6fz5jWpsWOblIGBCrCcPLlF7bxzi9ZMx4wZE\/n+AZZ0gy1rxAKlVAnCoUNV8j59+ijAiOwapEjU6o8++kjbKGkattdee2nVO26kBUWzAZI0RZLrmcegEUDPe2DHJYuJMnFh5ebyvn6S9RuF1qrT2aN\/f9XU3JyE9W3mAmCMvNdAge33ybUELM2POaF89LDKe0yYQOLJqpGXGTZshrr55q9byQBnypIsrV7vV199VYf5kIFDEQvUbuIlycYho4YwICoFAUxUD8pTqrK11BSgJHazKIkS7z+OLaRX20fC+iTkPKFRaK06nWklSi1KMVJIlC5rAJTrxTxTqLUvvPBCrk8dEuQee8QLT60EDFJKfapyhxGFRIlkWcawAiVEERCOxxqJady4cfr\/qTEJiDKQLgkwxwseHO+++66uOZmFtGVr0s7xQYMGadU7Ljc9a0bzYhM+ledHIiuaG4XWStNp6o9ZbUxO68RDDw4Tu+0vjU+Fb4Hb9wBYt4dcBf0dObGt3bJOQClnETOJI4Y6lai9iMFrr7226t27dxubo4j5t956q7YZ\/upXv8ok6wYgRFUAtBlk9ey4445q+PDh+v853rdv36J456\/ToBzgg9YIH7UGZW9isrGfhqVBhy1EwZ0yvOGJgFIIRwUmfxt1nNjJffbZp42X+6233tJ53oQPETZEVg99vtMOF6Ds169fodKkbHAjvHiNQmuedGJjx55cdTNJ2nelkc4nPHDJks+rlha7c7jSEmVQ9eYhe\/DBB9Vxxx2n\/vWvf+lqQUiYZOzcfffdunIQxTTovIiKnlU\/HBfVmxa5lHQjpKmIwSZTMYkogKq\/fI1Ca550mnZsnBl+lMuBhx9+WFcYe\/PN36qlS+O1QTRYHDplDKtE+fLLL6sTTjhBS49Dhw7VcU7UpyQkBqfO1VdfrTN1aF1LpSCAkgcQdz+B6ln2w3F15px66qlayi0iPIiXGgmasCcz5KmMzbRds1FozZNOqvETDVHkx9S2L535uHy43nzzuGWJJ9+LZEXZ8ZSxQIkKBOARWA7q03I2CHykNx522GG1ghm77rqrPqceVVva4D711FM61jKY8ih2SKRGBmo\/JgAZPjwo\/pWretiNUJ8nnTxbFJnOAyjJKKEYNX95sYkEKcOe1kjAK+8svgaK70QNtFTMeWUNa3MxQoMoeiEpjCahqN2kNCJZAqDkc9NsDEmSNrZhXvC4GwVgebD23ntv7ahBdQ+q0CaYBh\/2MsKD5OVohJeiUWjNk06eET6uWQKl0BsWMM1vdAyo4jBt\/kFtiNjpnj17KrLmUHdpK53HkHf2qquu0qnMY8eObZeZA\/8OPfTQUh1wiVMYYRYG1aefflqHCj366KPaPoc6DmjSppbfuemTTz5Z99FxUUkFAInFBBzZKB5A\/l8GISO0x6VSEb14ZG5QokT1RvotYtCN8swzz1RFXrPe+2oUWvOkU9bOEigxR8VllZQZ\/xf3rBDSh9mIRJEomz6CD3HS+BryGAKU5vvDHo0cOVKdfvrptfe46JC\/4L3GAiXAhGTH34suukjHQzIE1J5\/\/nnt0OEvYIiqTMsH7Jq0dgBEUcXNc6OYbdofN9xwQw2UDzzwQKj6HQRVWROPJqCFgdgPz4E4DmQFlHzMsc\/bRpZZJfJeUpyG8DwJwkZA4V1jADKYGIg8oVcVc82aCgKAJJGEASHvHzb+W265RZ8bzIKz3a\/rcdNcFncOQMq\/sobVmYNIjG0AhOfLCCACVKjiRx55pHriiSe06o290EwZZDOpCERFIUq02aqXZwGUMBGw5J8fngNhHBAvqwmUgJ1UrEnKNWySU6dOtZ7Gu4N5pp6BOcq0dQJiDOKHeW+QaFFPKawNsFGghmshhZkmLPM8Ua2RJJEsAUwEFIAVbZB\/1J9dbbXVCpEoyaaLi0KotETJZuDdZhMIHkeiZMOwRxJ8TjMxNuWb3\/ym3qxgXx1UdB5AvkxB9Tv4VcRZBCDHqd7ykEVJlPU8hP6czsUBkWBMoLSpzmVzKGjnxJaP8CFDpErRxARExVRFeUMEFZEicYZiEsOxJQOJcZdddlGTJk1Sm2++uX7viwTKrCT8vPbKKlFyYZw2VC\/HBknMoAxskxjG+bIBnBTIwFbJf5PSl3S4OHNY0wNlUs76+cKBMKBsZInS3FnuDQ0O8xcSYpREKedIRpspldJGmnbSM2fO1M6coiTKDgGU5mbwpaHgLgV4V1hhBZ1SiIoNgGIDQYynkC9VgnDmJAkTMj3a2D6RLs1NFPXdA6UHvno5EAaU9a7FedROpL6AbeRlo+S6vHfEOpMBx7vICLNREnJHURsqgaGaI4HKELWc5JAgUGJi41zTsWq7X9fjWe+H63WTznOSKMMWNVVybAvYNPiCAZI4cnDEkL6Il5rq5n54DlSBA3m8mAClWWw2eJ9leb2DqrcL\/ynMDVDafAoua7nMyWM\/XK6bdE4kUKI+f\/DBB1qMN4PMUcMRy5EkH3\/8cR2mQ6wlxlhumi8a5\/CFwuYox5MSVoX50lhNvtrSriKqJmbS37O6x6zoNG1fpt0rKzpZJymtnCP2bDOuNq4uaRy9eb2YUXbOMuMo6wHKLPfaZa2g11u866YPg3VEw+S\/i3hOg7SHAiXtHAA5SqOhSmN3ZLzzzjvqlFNOaRN+gy2SsCAMxQKUfI3IrkCypKAvUmbQ0ePCxDLncD8SbsH9sDmEWZx11lnaw0\/TNUYwJMP196y+2FnRibMtKsg\/q31ISis8CkswsKWylgGUXDOYmTNgwIDSCs1mtWd5r2MmiWy55Za19wlhTOKo5Rk48MADY5NR8qS1HVBCHBIif8mQ4YsIyJHOiGeaXjkQjMcMr9hLL72kC2DwUPAimE3CpAtjR2gcJlkM++67rw6H4p5McJEvnevveRXtqJdOsqiwawH0pu0qz4fPRiu2t7AEA1txlLKAMk9eddS1BSjx4tOwMOpjLY7e3XbbrfDnFN63A0qJmySViAwYUbtx1hBSgB0SSZFgVlIbKWt24okn6rYQFMcQUCQ0CDGaHjuEHCRx6lTxoZCNwhMYVhMz6e\/iccz6XtPQKTn0QVUnaxplPRutpleWZ09Cx8zUO9YK1iX1QJnXjmW\/rgAlsaikPoftpalBECta9HPaDiiljzfFMQG3bt261TjDDRFQzo3wl1xuSq2hVtPTm+pCxFlyw6hMUnWIrwTA2gj1GqMeAzOdMuolrQJQpqHTBG6xD5lFkbN+RVxo9UCZNdert54NKMPs03IXRTyncq02EqXYAtZdd912qYPYKhGPkTiRJJEU8eYRgL7SSivpthCUGkNVQh1HWmA9gJP5jTpE6jGrqPObq4odpZJnrXqnpTNID+sx8ggJcaVVaAqGg1VN9aYzxH33RT\/hAwYoVXK31VDi4opimCeYWTxZv8dxqncwWy\/s2nk+p+b1nIBSJE0aEQEQBJqjWtNgjPJHhAoFB04eVG+ydrKsSZn1RsWtxyZgezVBJMqRwDpi4+O\/bU6erJw5AsRp6UQDIFhZYldNVTdLnifhaVTcbNWcOctqYiyz5UdziWNVLCDkUhSDuyoCKImaMZ05XFdSM813RYLq835Og7vZBijff\/99XSWESt2mp1rsk9zIueeeq4PNZSA98lIRSoT9ktAg7JY4gops8JXly8xaYcn6UiMTR5bYScyMAvMcl9+zoDlLOs2wCzMcIws66+Up54UlGETx2kZrHuFBRQNlnkUxzCgDKaIhWTo4\/MzURwQh3nO0yLDCG+ZemDTzHhF+RgSN+S4xX96bYJomxyR0KO\/nNOwZagOUeLaxPf7xj3\/UKjMOGgaSBvmiHAs6IebNm6ezAijeS+WeRpUebS+YP94xOBAGlO6dAsN5cOWVSsXVxRgxQqk662HoC9IF0eyEmGdRDNMsIteBBmzwZO3glJW8cQqCUCwH4UliXOWcbbbZRgtPgK1IpfwFP0yVX4Cy4VIYBfi22GILrYYBnsRUIm2idptVTKgbh7r53HPP6fQpHDd+eA5UmQNhQGmTCMu+n6DqnldRDEDMrCQk922q3ua1JSXy8ssv14KUWXiDXPO5c+cq2lUz75577qlVKEJqnTx5chuJsuGAEmC85JJL9D8ZeKzNcCFskqjmtKKlehA53fxrZM922S+Dv34xHOhoEqXJNbHfpSmKAYCJvVvWQzhCoqRaGH+x2RMzbZMomY8Zbtq0abpQDia7DiNRwnhuiqK7jzzyiFalCfLEPiFqNUBJHCW1\/bAzUKadLB4\/PAeqzoGOZqOE31kWxeBdFztk0EbJtcQ2D5hS4wGz2zXXXFOzUYodn5qw4AR540iLlHDDxkgR4DAbZcNJlC4POh5vJEmcPqZjx+Vccw4GXsTzu+66S2eEZOkJTkqLn985ONARgNJ1p4rI9Y66BhIniRl0ZiUFGtOdaaOUCIs89sOVP0nm1V09KMlFgnOXLFmiQw4Q8wFcs0R9mnXzPBcpm1a8bDB9zHfaaSfvuMqT4TmtnceLWdU4yjKBMrh9pjfdLLiSx37k8egUBpTYPumpTPFfSlLx\/wzSljAE09y8yjbOBQsWKIqafuMb31ATJ07U6kOPHj3y2BO\/Zo4caJQXM0cWVGrpRtmP3IES6ZE2Ehh+pTo6qY7YOggpAGzKCCkKy0owS4CF2UwAd0rLYbulmGmjVUSq1BtSEjGN8mKWxJ7CL9so+5ELUKKmUqqNSsr333+\/bhGBtEgqI1WJqMCTR2qc6y4LIIrhmSpAZgkwslSwrxAfxn+TmdS7d29tQyUpn\/NRv+lj7kdjcUBezEZoL9xYnK2P2jzaB9dHSfxZmQIl9kaC1VGvydhh4PAh1pIIflpH4FEjvCBPoDRT3KRviBR44EUhbIFhtsM12+Ni24FmCoBQnR3nFZIx1ZFovESsKcG0u+++ex574tfMkQO+pXGOzK1z6e23314X\/q5yJl9mQGkaa2lItM8+++iQIaQwYqdQU2VO3kDJfiEhoh6TWhWmRgf7hpvVbMJS5gh1wDZJZgJAe9ppp3kvfZ0vRtmn+ZbGZe9A2+uX3YrWhRuZAyVhAMOGDdMNlygAazpoigRKbl6qklOBPdguNylQCjOlsZoLc\/0czwHPgY7BgcyAEkcH3mxCfghWZ1BliGB01G5CAv72t78VonpzbYCQFrt41LGXBlX9MKAUVVxU7yKrfXeMx8nfhedAx+RAKqAMNiADLOfMmaP\/vfbaa4qybG+\/\/bbm3Gabbab23HNPnc6EbS9vGyUZALTkFNDkr1nQIwiUYc6cMEm0Yz4G\/q48BwriABVIGGaVj4IuneYydQMlajQ9gnHQCKDccsst2gFixkhS3JfwIDN2kja22PioMJImsyfNjQeBUgB11KhRWvqdMmVKYb1j0tyHP9dzoCE4QFQ+1Uf4KwOwnDKlmlWNA0ytGyiltw6NxuhMiHRJLUvc\/eR04iVGdUX15Xf+nwoixFOKR1ziKQ844ACdbL\/88ss3xJ57Ij0HKsGBQYNo\/Vg\/KSLVxa3BnFmz6r8GZ9rKMwGW1KKr8KgLKOntjeRIuMyFF16oPdq0hqCXDjGS9MhhUL+SIHOzCDCAClACmEiarNEIKYwV3kNPWiNyIAuQS1tI0xUoFy6sn8NIkNyrbQDGVeyX8QnddQFlmPcaxwkSJOXZhg4dqpe3tav1RTFsT48\/3pAcsIEgAFUEyNmY5wKUrBFnT7RJnPDCVLejaEKiRLKs6MgEKAmZwV6Jao1tj6DsjtautqL758mqIgfWWy9eJXYFqLh7q9IaURInHwN44To+\/ljPJHuvFZ97uZ6Z+7y6gFKajZGJc9FFF+m0PjJuSOlDzQYkyYmmja3ZZwdPOEHbFMcgdOjoo4\/WVXiS2ibNfinSRwNOEUhMMWECWLfddlu15ppr5s5AHFcEo2N+qHJRDxgRRiupmPJghjELXjY1zY01hXXv3qJmzmwtcpLFaHSedqGFSozdr0XztCmVfbFKa7S88krotjc1N6umDTd0fiTunjxZjb32Wu34lQFYEnJYdtGcuoCSm7j99tu155qiFkiUOHHOOeccDRhIlzzsPAy0uKVFhPT5pme4OZJWR4\/rwGcCKKFB2EzzGAcdtJZ6\/fWm2tJyr\/LDOuu0goY5J0gHc6677s1U5AXpCLtGkI4grc3N85Z1RYq2IbWmlS1Uzc2f3m84oEYDZdJ75UOM848eLVUsCG3b\/w2a56lZMTwF5BgASb2jSmssnjMn8jbWW39951tcLmYmrWaOP\/5457Wynlg3UPLC3XjjjdoOuXTpUnXsscfqKsb8fe+99xTtaikqQbtagJT\/vummm\/Tf\/fbbT8dX0o7ywQcf1I3MkABdRlxPZ45RoZmXG2mSPuN5jBtu+Fwmy3bv\/mGqdZqbV0x1\/qcnT7Wsk94j6XKvO+30KdjiMKROAOFnVRsu+z9C2Xhatbuqn55\/Dx8eefLnbrjBeWEbx2bNmqUlyzJG3UAZRiyNiZAgAcC99tqrFiO5ePFinXdN3CSecJESnn32Wa2yk7lDALqL6mqWR4MGvO9mwYu+ffuWwUd\/Tc8Bz4GcOUBMNj6QMkZmQCkhQ0iTACbl32Xce++92h5p2hM5Jr13kEiD50QxwwNlGY9J57wmH26Xj3fn5E52d412KkkqtlXxf5QxUgMltklKq91xxx06ZREbJeo3UiI2JgYOH8KHxCMuNypN0XHy0ArXpWeOqXrfdtttWoKlQyTNjsxag1QvysuZs8kmXazODV6wNLHAOEiKWQMPY7RnstWZs7gS97LBBvE8zcKpJHvb1NSsVl\/9TNWly8NlvJed6poIStikXcASH0cZ3vC6gZKbImgczzZB4ybSU7GcrBv6gVNFiLRAAHXSpEmqW7dutYegHqAUZ84hhxyizj77bL0WgeukHRblzOnfv0esc4MXlmFzgMS9DcWtYQdKF2dOFe4Fns2ZszgWZGwOMNmzLl0eUr8r4fgAAAsqSURBVGutdbCuk0i3QT\/y4QCdXCdMmKATUwBM22g4iRJ1Gi8UVcvxXFNSjYwc1GlsCXip6DODTfIXv\/iFDgPiuKnKwBwJKyJfnH7ELoMGX9g8GdgkacBOGTUBSsq8EfROxk8eY5ttVvUSZQLGFicdKyUfmDDy8L6\/\/Xa8NiDnCVBWvY1qgm2o5FR5Z12AEkcODp0yRl0SpUiCFMUlEwcVF6Tn63v11VdrLza\/oYJ\/4Qtf0ABmZuzIjUqIEb3ByQd3HRS0YJAfTssGKcrhJcq2HHSRSlvnxAcFr7POK7GhTjbJ2YUO294XvUbeQEnsKhoZf1ElCWcrQ6W08T3v465ACW8w3TWU1zuqAK94sQkNOu6443SsJcHlG220kbZBis0QUH3iiSd0MQ0kUI6RzeMyKIfGA4ba\/dRTT4UCZd4S5d57r1KTKN966y1NdtAeKllqUffkAi42G2Wc9CTXNemIovXpp\/\/hwvrIOSY\/oibZ7sVGQJFSKbTkBZQCkGPGjGl3y\/xGLHKWg\/A97PgMsyqW2QGAY7yvZulDs+K\/0BOV6CGCE80C6V7ACK7Pb2E1HWRNfAwIWFGD9x1TXlmjLomSKuZIgDTcwv4oXRQBQOyF\/IbdkkEcHKo3GSAMivfS2Im+M7w8OGKIq4zqxGgynGZgffr0afcw8Tt2DnMjBw8erPiX9wB8sNMS3L7VVls5X27kyK2sNkzAwQaoN930mPM166XV+QIxE23329LSGoQdDbTN+mNk40dWa+QFlITOhYGk0J1lCAzvA2YqAUARMkaOHKkb\/yHFYjJjAKiAFUAn\/cDJvJM5CEfQDpBj5uK9lWOyLn4JtENp1nfnnXdaNUV5Z3l\/sFHyHpu2SjCCOrKjR4\/WeFPWqAsoAURSEWfMmKG\/VsGmQHiwMNKibgOQAKMAoYQRvfPOO9q2ie2y3na1wZazvnFUWY9R+usuXjxHxYElXmiGDVBtQGlbQ67DX5w5WdookSbXc8h9ziqw2tS+gq1QTGAM8kwa8GHaoj8UQMVaJvAhcXIcYCW0D6GE4\/wFfIPzo\/bFFG7MOcEMMjCEf2UNJ6CkNBrxkabHiS6E2CQJ7aFjIdIUoUGo0pRRQ8rioeBLkFf\/67De3L5xVFmPUrrrjhq1g1MIUpqQK5c6Esy57rqH9Ice6SYIlIBdXG58HBcwGcWpl6ZUKdX5k3IVW55p6zQ1smBBalMtN1VvAT4EILRBaspSzyEIlNBGJhy52EiSvHsyJ0z1Dqr3nC9AaYsuKLsBmRNQmh0Wk26crzWZlGN+fhQHbNXLbCDqCpSUI5AXOAiUNtW57N2Ls3Oa6nMwZlkcpGTPSfdSuRd4QGfVMIkSiRNTmwx534PAapMos5Tc89gDJ6BESiSvG6nSZSB5YqPEqdO1a1dFBXOkStTumTNn6iK\/VA8izbHKvXxd7tXPqQ4HXKqb2Zxs3E0cUDaSRCngJ72ixPaIsxOzGPZGAUxRt7k\/sVXCC1HfTzjhBK0lmjZK6jjQ6cBcxwTcJDbKDgGUSV4FOh7inSKf20xLxCaJeP7II4\/UlgNISWuE4fXaKZPQ5ud2bA7YJE4BQRcuREmULudGzaF8GAkYtpGVjZLrmOo1\/y+AFFSNcYgShSJgaEqcYs\/k\/IMPPliTz3uLjdJ0FvG7SK04Z7ApEkIoI6wXVR58tvG3nuNOEqXrwnyNiJ3kLymM5HfTApZN4Mtz6aWX6mB0gswlGB0pFbvNJtTw88NzoCIcyOsFBijNeovB283S610RVsaSkRefs773TIFSGo7xNUGypL83Notx48Zphw9qNnnfhBEwCBFCpAdcCTeqmlSJGiH2F9PWGhVPlvT3rDYzKzqjYu6yopN1ktLKOWFxelG8zopWJCacFHmohFF2zjziKLPiR17rBL3eUjhH9py20wzTEVTEcxq838yAklxuUhrxeFN\/kqrlACJSJVXO8ZxREu2oo46q0SDxmNQdNBuQ5bUpSdY1+3yjhrA5qBGoJ3jy6Q\/E4CMA+DP4GLj+7lIAxIXerOgkfIT9MYOGXa6fZE5SWuGR6UgU0Ior3pyEnqi50Mk+k9CQB1By3WBmDnbBsrJOsuBZvWuYXm9wQt4nfBnwiBhQeQbo+IqmmvdzGnYvqYCSWCcyb6644gqdgynVPwgKBxj79eung0+lTiUSJ7nhMuopilHvhqQ9T0KR6DJ58cUX62wiE1xYHzB1\/V0yGNLSFTy\/XjrJnhKglyDkrGlLSitSPOEpJCScccYZ+qWBb2YFqbwAvlFUwrz3KO\/1hc\/SCSEKBHm3CHsiHKno5xQe1AWUROxPnz5d\/epXv9JVPxgUtMCrvf766+tjK620kv5d+utQgg0QwdvdiEApG2Xml3MfUjg46e\/iicz6QUxDpxjqoSks5q1oWoVHIlGYQCk5\/uYeZMnTvICSdjD33RfNyQEDsu3aWkQKY1B9TvLsyLn4Kbbbbrs2hbiFS6YGQdhR0c9pIqAM68eN1xpHDV\/8NdZYQ3uvUZewK0iQuVQIMpuMCQPeffddbZ+k9FrVVG\/zUTbzXs0g96oBZRo6TZARSV8qx2cNkKznQmtHBMplGYzLUhijOcqxrNK9i0hhBLjMwjSiWSH9uXy4bEAZZp8OClp5PqdyLSeJ0szP5kSQH4dN\/\/79a44Zwn\/23HNPbXifNm1azYtN+ABqOOXWgowTZ85hhx2mzjzzzMo5c8I2PUrtk7llqd4iSQqPk9IZNAWwHsMslJAVYLrSKjSFSZRhZo4szRl5SZRFAmXeKYzk3mNLNHPGkz4jcaq3KUlGmYPyfE7Ne3ECSnlQUaPpvAiCB9MSmbP\/\/vvrNCYahfGCYbMkphKnDQBiplbh\/MHW8Nxzz+nalXRqrNoIy4eNciRAexnOHAFoM0iY35LSSZdMiYkLAlOW+5KEp+LwCtKTtzOH+yUGEM2ofQpjqi6z6sorlYopkqNGjFDqiCPq5zgB9WY77DxTGDG14fCSgHNTBXdVv6OcOXBAinCYjk9TSs7zOQ3ugBNQIiVSHJd\/2Cep6IGHDg82KU+f+cxn9IvJ\/3OMEmoyghWCyPJBzab\/NmslbVdb\/yOU7MywZH3MDNS+5OEQO4n5IpnnuPyejKLw2VnSGZX7mwWdrFEPrQL6xN6KjTK4Vtae6ah9bH1541XnrHhV7zpxqnvWKYxREqVrQYywZ0L2Mhgoz1wJHcr7OQ3jvRNQyokA5ty5c3UBzccff1xLjIQAkRJFIC1R\/VQD4r\/JwCEuEi8VHlWJkZSGYhQdIFPn0EMPrWTv5nofVH9ex+BAlOpNPrktpzyOA0VKlHmnMKJyh9kow2pZRvEkLxNH1k9hIqA0L04pNWpPUhFFPN8cp6kXsYTSWCxIMHngSJLETiKJ+uE5UEUO5PUC2yTSLJ058DXPFEbTHl6vJzovPmf9TNUNlEKIxFLiwMGmIwV7cfigLkksZdaE+\/U8B\/LkQF4vcNFAmSePslg7Lz5nQZu5RmqgNBdDUqR1LQHoZOgwfJm1rLfMr1cEB\/J6gYuOoyyCV2mukRef09AUdm6mQCkXIOaSOnWUZqOkGoHpWaXsZc0Av57nQBgHGuUFbvTdaxQ+5wKU5uahmpP3zT8\/PAcahQPyAhMmtP322zcK2Q1HJ2GCxFBnHbmQNSNyB8qsCfbreQ4UwQHff6kILrdegw8RrSCqXMTbA2Vxz4O\/UoNxwPdfKmbDyu6H43KXHihduOTneA54DnRqDnig7NTb72\/ec8BzwIUDHihduOTneA54DnRqDnig7NTb72\/ec8BzwIUDHihduOTneA54DnRqDnig7NTb72\/ec8BzwIUD\/w8E88g\/CVY3pwAAAABJRU5ErkJggg==","height":199,"width":330}}
+%[output:99b94b40]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:26cf6dba]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:33a96fe7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:21755663]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:668e9f0b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6a390855]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:83bcd575]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:98396547]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:2d1a43e1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:05b40d30]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6ecbc0f2]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:86ea6d83]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:607561c7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6c5f2fb8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:60fe99d3]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:85424fe6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:7521d792]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3e54d8ea]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6109bb29]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:82f262ee]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:2e4116df]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:94e5de37]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5c7f2e21]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9feb69f3]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:0e6f94f1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:229b7917]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3dc2c875]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:481171a5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:4ae0dbf1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:74efeec7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0788f0d9]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:51abb557]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:509c1a54]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4b7b542e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6fe07aca]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:330f20ca]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:271414ba]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4750c29a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0351c7f8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:01b8c683]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:5c5d2b50]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0f203f7d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:97197048]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7a4740ca]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:52be3320]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3662f806]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6afe91db]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9341266c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:0bb60c94]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1e34a5da]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5d52eeb6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1c80130e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:0b161bc7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:829b2e8c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:11ebabf7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4e9063a7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:5b6d8b24]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3d3a006e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:86c52c5d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4d941863]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:27a519e5]
+%   data: {"dataType":"tabular","outputData":{"columnNames":["station","end_time","length_period","granularity","parameter","instrument","MK_seasonality","method","ss","slope","UCL","LCL"],"columns":12,"dataTypes":["cellstr","double","double","cellstr","cellstr","cellstr","cellstr","cellstr","cell","cell","cell","cell"],"header":"426×12 table","name":"MLO_result_MK","rows":426,"type":"table","value":[["'MLO'","2022","10","'daily'","'BsG_S2S20'","'neph'","'y'","'MK'","95","-0.0201","-0.0131","-0.0271"],["'MLO'","2022","10","'daily'","'BsG_S2S20'","'neph'","'MetSea'","'MK'","[95;0;-1;-1;95]","[-0.1141;-0.0079;-0.0045;-0.0054;NaN]","[-0.0613;0.0066;0.0043;0.0047;NaN]","[-0.1694;-0.0228;-0.0137;-0.0159;NaN]"],["'MLO'","2022","10","'daily'","'BsG_S2S20'","'neph'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'MLO'","2022","20","'daily'","'BsG_S2S20'","'neph'","'y'","'MK'","95","-0.0080","-0.0051","-0.0109"],["'MLO'","2022","20","'daily'","'BsG_S2S20'","'neph'","'MetSea'","'MK'","[95;-1;-1;-1;95]","[-0.0236;-0.0069;-0.0017;-0.0033;NaN]","[-0.0047;-0.0006;0.0021;0.0009;NaN]","[-0.0432;-0.0133;-0.0056;-0.0075;NaN]"],["'MLO'","2022","20","'daily'","'BsG_S2S20'","'neph'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'MLO'","2022","30","'daily'","'BsG_S2S20'","'neph'","'y'","'MK'","95","-0.0029","-0.0018","-0.0040"],["'MLO'","2022","30","'daily'","'BsG_S2S20'","'neph'","'MetSea'","'MK'","[0;0;95;0;95]","[-0.0039;-0.0028;-0.0028;-0.0004;NaN]","[0.0049;-0.0001;-0.0009;0.0012;NaN]","[-0.0127;-0.0057;-0.0046;-0.0020;NaN]"],["'MLO'","2022","30","'daily'","'BsG_S2S20'","'neph'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'MLO'","2021","10","'daily'","'BsG_S2S20'","'neph'","'y'","'MK'","95","-0.0152","-0.0083","-0.0222"],["'MLO'","2021","10","'daily'","'BsG_S2S20'","'neph'","'MetSea'","'MK'","[95;-1;-1;-1;95]","[-0.0764;-0.0186;-0.0031;-0.0039;NaN]","[-0.0216;-0.0028;0.0064;0.0056;NaN]","[-0.1311;-0.0351;-0.0125;-0.0138;NaN]"],["'MLO'","2021","10","'daily'","'BsG_S2S20'","'neph'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'MLO'","2020","10","'daily'","'BsG_S2S20'","'neph'","'y'","'MK'","95","-0.0238","-0.0165","-0.0313"],["'MLO'","2020","10","'daily'","'BsG_S2S20'","'neph'","'MetSea'","'MK'","[95;-1;-1;-1;95]","[-0.0851;-0.0250;-0.0096;-0.0049;NaN]","[-0.0330;-0.0084;0.0001;0.0047;NaN]","[-0.1357;-0.0421;-0.0195;-0.0147;NaN]"]]}}
+%---
+%[output:8d278810]
+%   data: {"dataType":"tabular","outputData":{"columnNames":["station","end_time","length_period","granularity","parameter","instrument","MK_seasonality","method","significance","ss","slope","UCL","LCL","slopeP","UCLP","LCLP","slopeR","UCLR","LCLR"],"columns":19,"dataTypes":["cellstr","double","double","cellstr","cellstr","cellstr","cellstr","cellstr","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell"],"header":"17×19 table","name":"MLO_result_LMSlog","rows":17,"type":"table","value":[["'MLO'","2022","10","'month'","'BsG_S2S20'","'neph'","'log'","'LMS'","2.9502","95","-0.0320","-0.0103","-0.0538","-19.0289","-6.1287","-31.9292","-0.2742","-0.2738","-0.2746"],["'MLO'","2022","20","'month'","'BsG_S2S20'","'neph'","'log'","'LMS'","2.1284","95","-0.0102","-6.1654e-04","-0.0198","-36.6426","-2.2110","-71.0742","-0.1848","-0.1844","-0.1853"],["'MLO'","2022","30","'month'","'BsG_S2S20'","'neph'","'log'","'LMS'","0.3950","0","-0.0012","0.0047","-0.0070","-4.5565","18.5123","-27.6253","-0.0340","-0.0336","-0.0345"],["'MLO'","2022","10","'month'","'BbsG_S2S20'","'neph'","'log'","'LMS'","3.4307","95","-0.0401","-0.0167","-0.0635","-2.1145","-0.8818","-3.3472","-0.3304","-0.3300","-0.3309"],["'MLO'","2022","20","'month'","'BbsG_S2S20'","'neph'","'log'","'LMS'","1.6890","90","-0.0082","0.0015","-0.0179","-0.4474","0.0824","-0.9772","-0.1512","-0.1508","-0.1517"],["'MLO'","2022","10","'month'","'BaG_ae_psap_clap'","'abs'","'log'","'LMS'","4.0875","95","-0.0746","-0.0381","-0.1111","-2.9542","-1.5087","-4.3997","-0.5258","-0.5253","-0.5263"],["'MLO'","2022","20","'month'","'BaG_ae_psap_clap'","'abs'","'log'","'LMS'","0.4466","0","-0.0044","0.0153","-0.0241","-0.1742","0.6060","-0.9545","-0.0842","-0.0833","-0.0852"],["'MLO'","2022","30","'month'","'BaG_ae_psap_clap'","'abs'","'log'","'LMS'","3.6160","95","0.0215","0.0333","0.0096","0.8068","1.2530","0.3605","0.9034","0.9052","0.9015"],["'MLO'","2022","10","'month'","'expS_bg_MLO_cal_tr'","'neph'","'log'","'LMS'","0.3798","0","0.0026","0.0162","-0.0110","1.0434","6.5388","-4.4519","0.0261","0.0265","0.0257"],["'MLO'","2022","20","'month'","'expS_bg_MLO_cal_tr'","'neph'","'log'","'LMS'","2.9418","95","-0.0075","-0.0024","-0.0125","-2.7661","-0.8855","-4.6466","-0.1387","-0.1384","-0.1389"],["'MLO'","2022","30","'month'","'expS_bg_MLO_cal_tr'","'neph'","'log'","'LMS'","0.3437","0","-6.5718e-04","0.0032","-0.0045","-0.2513","1.2110","-1.7136","-0.0195","-0.0192","-0.0198"],["'MLO'","2022","10","'month'","'BbsFg'","'neph'","'log'","'LMS'","0.6502","0","0.0034","0.0138","-0.0070","0.1774","0.7231","-0.3683","0.0344","0.0347","0.0341"],["'MLO'","2022","20","'month'","'BbsFg'","'neph'","'log'","'LMS'","2.9489","95","0.0058","0.0097","0.0019","0.2950","0.4950","0.0949","0.1229","0.1232","0.1227"],["'MLO'","2022","10","'month'","'expAclap_bg'","'abs'","'log'","'LMS'","3.6705","95","-0.0564","-0.0257","-0.0872","-15.7958","-7.1888","-24.4027","-0.4312","-0.4307","-0.4316"]]}}
+%---
+%[output:631fed44]
+%   data: {"dataType":"tabular","outputData":{"columnNames":["station","end_time","length_period","granularity","parameter","instrument","MK_seasonality","method","significance","ss","slope","UCL","LCL","slopeP","UCLP","LCLP","slopeR","UCLR","LCLR"],"columns":19,"dataTypes":["cellstr","double","double","cellstr","cellstr","cellstr","cellstr","cellstr","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell"],"header":"17×19 table","name":"MLO_resultLMSlin","rows":17,"type":"table","value":[["'MLO'","2022","10","'month'","'BsG_S2S20'","'neph'","'lin'","'LMS'","2.7451","95","-0.0845","-0.0229","-0.1460","-9.9985","-2.7139","-17.2830","-1.8449","-1.8432","-1.8466"],["'MLO'","2022","20","'month'","'BsG_S2S20'","'neph'","'lin'","'LMS'","1.6276","0","-0.0187","0.0043","-0.0417","-1.9255","0.4406","-4.2916","-1.3745","-1.3733","-1.3758"],["'MLO'","2022","30","'month'","'BsG_S2S20'","'neph'","'lin'","'LMS'","0.9429","0","-0.0062","0.0070","-0.0194","-0.6383","0.7156","-1.9921","-1.1867","-1.1856","-1.1878"],["'MLO'","2022","10","'month'","'BbsG_S2S20'","'neph'","'lin'","'LMS'","3.3594","95","-0.0110","-0.0045","-0.0176","-7.3417","-2.9709","-11.7125","-1.1101","-1.1099","-1.1103"],["'MLO'","2022","20","'month'","'BbsG_S2S20'","'neph'","'lin'","'LMS'","1.3941","0","-0.0019","8.3882e-04","-0.0047","-1.2064","0.5243","-2.9370","-1.0386","-1.0385","-1.0388"],["'MLO'","2022","10","'month'","'BaG_ae_psap_clap'","'abs'","'lin'","'LMS'","3.7632","95","-0.0093","-0.0044","-0.0143","-11.6453","-5.4563","-17.8342","-1.0932","-1.0930","-1.0933"],["'MLO'","2022","20","'month'","'BaG_ae_psap_clap'","'abs'","'lin'","'LMS'","0.5500","0","-9.5701e-04","0.0025","-0.0044","-1.1963","3.1536","-5.5461","-1.0191","-1.0189","-1.0193"],["'MLO'","2022","30","'month'","'BaG_ae_psap_clap'","'abs'","'lin'","'LMS'","2.5277","95","0.0023","0.0041","4.7824e-04","3.2724","5.8617","0.6832","-0.9313","-0.9311","-0.9314"],["'MLO'","2022","10","'month'","'expS_bg_MLO_cal_tr'","'neph'","'lin'","'LMS'","0.1778","0","0.0015","0.0185","-0.0154","0.1177","1.4418","-1.2063","-0.9849","-0.9845","-0.9854"],["'MLO'","2022","20","'month'","'expS_bg_MLO_cal_tr'","'neph'","'lin'","'LMS'","3.1473","95","-0.0104","-0.0038","-0.0170","-0.7938","-0.2894","-1.2983","-1.2079","-1.2076","-1.2083"],["'MLO'","2022","30","'month'","'expS_bg_MLO_cal_tr'","'neph'","'lin'","'LMS'","0.3501","0","-8.9233e-04","0.0042","-0.0060","-0.0687","0.3239","-0.4614","-1.0268","-1.0264","-1.0272"],["'MLO'","2022","10","'month'","'BbsFg'","'neph'","'lin'","'LMS'","0.2492","0","2.0047e-04","0.0018","-0.0014","0.1350","1.2182","-0.9483","-0.9980","-0.9980","-0.9980"],["'MLO'","2022","20","'month'","'BbsFg'","'neph'","'lin'","'LMS'","2.8764","95","8.3264e-04","0.0014","2.5370e-04","0.5942","1.0073","0.1810","-0.9833","-0.9833","-0.9834"],["'MLO'","2022","10","'month'","'expAclap_bg'","'abs'","'lin'","'LMS'","4.1620","95","-0.1054","-0.0548","-0.1561","-7.8903","-4.0988","-11.6819","-2.0542","-2.0528","-2.0556"]]}}
+%---
+%[output:80e03785]
+%   data: {"dataType":"image","outputData":{"dataUri":"data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOAAAACHCAYAAAAP3FUDAAAAAXNSR0IArs4c6QAAIABJREFUeF7tXQtwVcX5\/4JBiLyMPFNSHq1QxqodhiIPaUUKVq0ICAqCYqjQUgsFQUQeClIQEWWKqGjRBphWwRZRWrSd2gKiFIrFOv5FVKpREKS8VARCCdy\/v0022ZzsnrN7zp57T8juTCbJvbt7vv12v7O73+uXlUqlUuRKWjmwefNmGjp0KHvmT3\/6U5o8eTLt3buXbr31VtqxYwf7vF69erR8+XLq2LEjrVy5kqZMmVKpPv4R+5k7dy4NHjw4cBzvvPMOFRQU0P79+1nd3r170\/jx46l9+\/Z01lln0cGDB2nFihW0aNEiOnnyJKuj23fgw12FKhzIcgKY\/lUhE8CjR4\/SXXfdRWvXrmUEdejQgZ566inKy8vTEkC\/UXzta1+jwsJCateuHeF9+4c\/\/IGmTZtGJSUlgYMfMGAA3XvvvVS\/fv3Auq6COQecAJrzLHILmQCi00ceeYQWLFjA+v\/Rj35E999\/P9sJIZRjx4713QF1BRD1IHjYVWfNmlW+y8naQ\/imT59Oubm5kcfsOpBzwAlgBlaGSgD\/\/ve\/08iRIxlFEyZMoDFjxrC\/VfXFz00EkNfdvXs32w3\/9re\/0bvvvssEs2XLltStWzcaOHAgde7cmWrVqpUBDtWcRzoBrDlz7UaaQA44AUzgpDiSag4HnADWnLl2I00gB5wAJnBSHEk1hwNOAGvOXLuRJpADsQrg8ePHmW3rxhtvpK5duyZw+I4kx4HMciA2ATx06BDz7HjzzTfp6aefdgKY2Xl2T08oB2IRQOx8Dz\/8MA0aNIjuuOMO5mrldsCErgBHVkY5EIsA8hHxXdArgDAAo+Tn52d08O7hjgOZ5kDaBRDCN2nSJLYjjhs3LtPjd893HMgoB9IugNx9yt0LMzrv7uEJ4YATwIRMhCOjZnLACWDNnHc36oRwIFYBlI3RHUETMvOOjERwIJQAija+vn37sri1nJycSgOaN28ePfHEE+wzMSDUCWAi5t0RkRAOhBJACFebNm3o2muvlXq6+HnAOAFMyMw7MhLBAWMB9Nr2EFldVFTEjO28oM7EiRNp6tSpLA2CWJwAJmLeHREJ4UAoARSFCwK4adOmSsdQb6Q2TzyEMfPv5s+fz6KuXXEcqMkciEUARYby42j37t1Z1i4ugDDCO0N8TV56buzgQCgBhJM1dy+THUG9rMWdEQVt3BHULTzHgQoOGAsgmgYpYSBkGzZsYALnvTM6AXTLz3EgogCKZgh+v8NnyB85Y8YMOu+885iQcjOE7A7oXNHcMnQcCHEEjco0twNG5aBrfyZxINQRVIcBqrTpTgB1uOfq1BQOxCKAoh0QjLzvvvvooYceYkdTJ4A1ZWm5cepwIBYBhJDhDghsA7ioiXlhRDNEly5ddGh0dTQ5sGXLFhbkjOzWrtjlAHgLu7XtIPLYBPCZZ55hxnkUCCC3A\/KAXAzIFceB6sIBbBZwHqn2AgiGQwh5WorqMgGOzprNAQiebeEDR2PbAVVH0Jo9jW70jgOVORCLAPopYdwEOA44DlRwIBYBRPeiGcIZ3d2ScxyQcyA2AZQ9Lgykspu4qhzgDu5\/\/OMf6Tvf+Q7TNsPEI5b333+fRowYQXv27GEfi95IjqfmHIgry3vaBNAdS80nXdVCdIDnfrlefHi87Lgm2putwB4lNaOnOLO8p00A\/WyDiZ3GoqJS0tq0qUqi6ju\/NhYGKgvvkgmab5RKzDRaGGZiuog7y3taBVBlG0wMtzkh69cT3XsvEX7zAiEsLCz9T\/ZdQUFpfVmbnj1ZM2QOKJVniUBrMqHSUahFC3rjjTdo1vLllY6hqPPAbbcx6Ond2dkVOXk++UQ9rp49femzQbvmEBNZTZXlPSqxNV4AqywsCNfMmVH5Wql90cyZNGL9elovCCeEsLCwkHqWCafuAyFcT950E91SVEQNt20rb3a6VSuqtWyZ9AVxIi+PXqtdm3p9\/LHyMUt79mQ0VrxvSukrfd\/ca4V23TEmsd4ZIYBJsg1CGKQLq6iISvcru+VyIhL20\/LOscgLCgqUu4\/3BXFy+nSqPWeOXeLKelPRqHpYEO2xEJmhTqu9ACZJCQPBm+mzy+G9X2B5opcS0QhFn9gFvbsjhBKfVdk1Y3pBgDQ\/GlXskNHOd3a\/Y2t1O9JWOwGUmRwyaRvkeoeiovV0+eV41\/uXdV\/tWLZ3wqygh2p+H8cLgj\/aFo0qwdQ50iZRR1StBNBvt4MP6KpVq2LxLC8pKaEjR45QgwYNKDs7m60pmT6FCMoQ7EeyQ2HpUsQOWKZy0RSL4GptoYgJrqZVI44XBB5sk0atgQiVZs4spPXrsfNXfMh1X4ZX5UqPlq0LVEiCoMeihNEJR4rDO6a4uJj27t1LeXl5VLduXaas9NenQAhx8JKXlOkKCqhva3eJ6wWBfm3SGI598lcL9EFQNIcp3nXhp+Tmgp4u4YxNAFUmBwjn9773vVg8yzE5eNvx3Y8z0X\/S1HtSeGOB\/Im2dj\/eu2362K4QZoVbbaMeVQTrjfa64M8Q1w7\/7MMPP7Q6UvbCS6VStl\/0zA\/UTwC7detmfSCuQ8eBuDlQWJgKvQuraPMVQB0QFlmdf\/7zn3T77bfT4cOHKSsri775zW\/SL3\/5S4aKC+GEEiQsZnyQcwrfAfV2P86WqndBvIervIvxKjTrmO0oce0qtpREcdIYTihsjSzc09Wt1tG6dURR7qPevn0FMCj\/JzqT1dm+fTstXbqUeWd8\/vnn9OMf\/5jGjx\/PfofNCWPqnGLG+sqqB2Ykb9OGenq1ATNmlLqlGXjCFBUUUFvLhn2MDUsUt6VKxe8Fge+wcvAC8YxrRFGR9CYMPnBzgRk\/o9a2fiiLSlB5e9xDuUOUjU6VAqgLwqLKki2aHK655hq69NJLK6Wmnzt3LvXr109rDPPm1bXtnOJ5boXqAVHPw4YNq7ATYsGqLh+S73DhP\/D669S4U6dyyDbY8mB3FNNw4DlhswKg7ZKWLelKIa1HSX4+lUybVkrrzJlUV\/adqMUQaFfRN23aNOY2Z5P24AmXvlqCm6Wxhs1Lm68ABoGweFGQZEAt3jpcMG+55RYaPnx4INs2b65LQ4fmBdYLXwHHz1K7IBY28CqigMacOHGC9u\/fT02bNqU6depUIQtCx1MbwBwzadIkI9LRFvRxXI3s3bsJwuctoOPIW29Rg4suktKheqhIn7dOVNqDB4pDP4w\/ST2Clo4AupgoCiGRD74C+Itf\/IIOHDhA7733Hl188cVs4SAxDQ9vgXD51YHf4o033kj16tWjJ598krXjArh8+XL67ne\/q5wTftUaNSqbXn211KZnu4CJS5aUUJs2Rda0shjzvn37qEWLFswUElReffVVmjNnjrYnDDKPDxkyJKhbMqUjsENJBRXtqmOr\/5EWwgc7w4wwpKS1TSw7oBjkCUTbhQsX0m233caOiVCoQJBat27NPucFAnjVVVdJ6+C70aNH00cffcQULhxFN+gOKDec2+cvhA8nMlzrbBavzcmkbyxcWaSE6nO\/vqPQYUIzryvSqPKzxcsD45P54BYUzKCZM0Ma+sIQHLINrtFQxNgqvjsghKt\/\/\/5MgQIBbNWqFT388MNVBNBbB3eGe+65h+0A3\/72t+nf\/\/63lgAGG87tDBvCB8ELa9hN0sJX0ZJuAZTRARq2bt1KnTt3lp4GvC+WdL18w64iG1453mf7CuDYsWMZutG7775L3\/\/+96lRo0ZMkCCEl112GbVv355kdZo1a8Y0oGLBW+\/mm28uP4JCCdOpUylAZ35+CTtm9ukTz1ETzzh+vJgpAG2d3f0W\/qeffkrNmzcvP6qHnfAo7bD4M01HFBowV\/i56qrgY3wYPmHN7d5dsd7w\/7BhJQSFn6zEdWKK5Q6I\/CO\/\/vWvadu2bSwnCTI1r1mzpjw1\/XXXLfxKMTCXiori8OWoyr4uXYrpmWf2hpkn4zZBShjjDkM2SAIdNmhYtao+TZrUNCQX5M0gbAMHHqFx4z5jQoj\/eYHSb+HCXNqypUIQ8f20aSU0erT9l0G5ANq8AyJR0OzZsyuNHt4vv\/vd7zT8M63ymu14ULT06FHBZLtPqNxbOpQfOvQngQ5bNOB0NGdOdhUnbVwhVCZWH7Mnu34MGVIcyEZROOHeyF0cAxsaVIjlDjh06NBygE7RLW3LlhzSiAQyIL\/0SKlyTonr2OBHYBLuXqAvCXTEQYP3GqFy0BDv+KV30f3UuXNTLc200QKMWDmWO+B1111Hzz33HH388cdMAcOPoAMHnlfpLRaRdnZ0wNGgzPZMW7acTeec8zLl5GygunWvoGnTLqERI9Lr3x\/l3hOVH2L7JNCRbhpUd3wbdGRkBwxriId9DwIooiO1a9eHxo69JvIag81u4sT\/q3Ru550iFGnVqg3Ur9+lTHHUsWNHaty4ceRnmnQAX9RNmzYx\/9dMohQlgY4k0IC5s0FHhw4dCD+2i+8dEPc44LzDjidLc6dyV4OGVEyVB3\/Rw4cb0bx5o43or1NnMzVo8AwdPHg\/pVI5lJ29m5o1G0516pS6NyOQA87eYsFn+KlVqxadPn2a\/XbFcSAqB+B5xL2PovYlto\/FGRvmCb57wnuGw5MNGTJYm\/Z69VZSs2ZT6MiRvkwAW7fOoX793qePPrqTOQjs2rWLpd2Dgzf+PnnyJLNTNmzYkDmAr1u3jgApBacCVxwHonIgI+hIYqiRmNocOxp2OeyMqjqiMzZvCwUMd8SvVesQNWkykQ4dmkqnTuVT48Z30fHj3eno0cHUuvVmOnDgI8aznJxNVL\/+\/TRjRg7l5KxkxzvYIqFhg5BDuGF3xK4HH0wI4oUXXkhwkzp27BhdccUVUXnv2jsOxMYB6Q6IxQz7HSKAzz33XHb2taGChfCJWtDs7PepRYsRVLv2Htqz52k6caIrU6gg3AMuP48+upLee69U4OBHKh6DZUlyvvzyS3r88ccpNzeXucDBg8eLmRAbJ13HjgMhOJB17NixFJQlEDbc+bDQsXv8\/Oc\/ZwmOUAYMGMD89+rXrx\/iEZWbLF1KNELIz5ebO4\/OOmtP+TFT9M\/0RlcECSB\/0v\/+9z86++yzI9PqOnAciJsDWWvXrk1hp0C8HhytobS444476B\/\/+Ae7dGKngVfL9OnTtcKHdAjmtputW1dSw4Yr6IsvRlHTpm\/RjBmTK\/lncgGEVhWOvFCqYHdbu3Yts+cgFhFmDihi4NrGAUpUKExR0ZlAz5QpU9gQRVQi0+fhCP\/EE0+wfnBHRR7Ndu3a6bCOnQJMaECnMmSfdPNCRUe6eCE6moAW8UoVlRdaE6eolDVhwoQU1PePPvooW9zvvPMOy9SMtBGzZs1id6u7776b4FbEj4JRHsjbQrABr3XZZbewYycWFoqI8oPP\/vKXvzA18q9+9Ss6ePAgE7oLLriAEOSLNBcIc4Iw3nffffTQQw+xPrgCCH8Hfa57RAXcF+8LbbBwcEy\/88472ctp6tSp7NlBz8MJA\/dWOLebpuUwpQF0ypB9wiRJFhPpWqGjRQvmLDB58eK08OKvf\/0ri+6HVp\/zBGFdffr0ka4X3XURVRay+vfvn8JCAGEoq1evZgSJOwoWG94SMhy6qAT4tZcF+IKuJUuWsLtdkyZNCOkNxUWN\/mQp8FWfmwoBp5d7+MDpAC8H0eYJ4VI9T9QQ6+56Kh4F0YBdGo7zgwYNYqcablIyQapSpvAXcC1M6FhaUECTjh2rhGtxsmVLqv3b30ZKthJEg3eeeSoVhNhlEjKhkgBip8GuAiM6AmZhyOYLKRMCKFt4IuNkmdfAUJPPvbh6ui+UKHTAVY+XKMCZQTTwsXkVVn5Z68TxB6bwL8O10KXj+OTJlPPAA0oWv3j99XT1s8\/qTkGlero0oJF4AsCpKpOoXVljxoxJYQeB4CGLGRYEItj5kRSfQSGDZLc4XsnSLITiWIhGohJGtYjSIYBR6BAF3ov1Z8ISHRqiCCB2Pp0U\/oj7POecc9ju6p0T2Gs7depEY8aMKbU\/aTgCr7vnHmpbpqXThXEz4YX3Pqz7MjKZG5O6WcuWLUtB+4mj1BdffEF\/\/vOfWQQ8BBHpBaGAAZE4Zl199dUmfVut60WCVR2j4j6CRqVDdhQCzfwKoMM0XRr4s2Q7oOzYhTQaKFj4ED4RGEZFF+zByICHgvhD9AvnCKQu2bhxY3kz3WwvL+TmUv\/DhyvaBcC4mfDCm58IDzE5juvMjWmdrCNHjqSgvFhWhi3Xu3dvlqMEbzUoC6AEwZvsZz\/7WcZ2P9HwzweoUiTg+ziUMFywuQNCWDqQX2fDhg2VlAH8bqYzeSa84IoErwB6eYe8PjA5vfbaazok+NaBqQr2WFXRAZaRuc9zKDSxXxNeoB2O1NCmiwqWMAqpyEwSOmCGeGg6MQGnTp1iUe8wReA+iAk5\/\/zzmarc63MZloh0g7OEpTNsOxUQSNj+wrbzo0PUaAbd88I+369dELCMCiAG7oWmgKagIylzIuNJLKnp+dbOlQ0yG106wFniWDxBfcYRAxf0TNn3MjpkGs0wfUdtE4Q8pQogg3mMo\/aa0JCUOfEVQHiPvPXWW8wAD39KHCUuueQSllTJ1A3Nb1sPyopmwlhv3SQwOgk0gC87d+5kSFE8IVImdjq\/uVTlvq7I0ipvHQbKJClzIhXA06dPp1555RWW\/Rj+k96CIygu1LAp6ZYgeLIbbriB9YloBZsFRw0sOiTF1cnJafPZvK9M04DjpSztX2ZSzKs5jGOoLCOQP2ojUgKuk6Zu9JtLW3Oiq5U1WVdZ27ZtS2Frh+8kslUDOgx3PtzVcAeEcgYhPosXL2ZZ0HSKQ0fS4ZKrU904EGb3DRpj1uTJk1PI3agSMACt\/OQnP2EJeKGt0zmOOgEMYrv7vjpyIBYBhCsa7glw8JVpOrl3DAQRNkH4iwaVoCMohBnuURwjIag\/3e9xd4UKHPfX2rVr6zazWi9TNMAWF9cxE0cvnJJ4gTJHx0YoYyz6gibTe5zDFShsQX9+2lFbcwIThu2SNWjQoBSiDfwMwaa+oHBSRgjTf\/\/7X0bv17\/+dXr++efL84JCO+q0oPamEoLXti2U9\/YLg2oT\/D7xBF0vGS81XJBlCxkvkBFinJrBUIK0o4lWwsyePTv19ttvl7ueeccN+yAM23Dx0j2CwjUI98c\/\/elPrLtvfOMbNGrUqErwZE4ADVZYQNW4BDCswKAdfsRdEv9D8MSd1DusKGYSv+OhSgDThQPvN31Z+\/btS8FTHgZ44MFxdyQ0QooHuKD95z\/\/YV71SP0QpojuQtwMYYIPqPtMG+nndJ+lqpcpGjhiVVj6vXiF+B\/rIUhgZNiBvB148frrrzN\/UFP6EBSOUCHdgjA6lZbSOyeqRL9+CZxjS0vYtm3bSiYZpPHjkwFPcRQcbxCDh\/hAnTugyLSo+IC6E4B6NlKhmzxPVjdTNCAESgQANRmHiDnohw\/o16esXVRe4OSkWz744ANlVZGOxx9vzlLPq8r8+ftp4MAvy3EjeNp6pGYxXfs6tLNwJJ2KmCRTAfSLxA7CB9ShyVvHVir0MM\/mbTJFg86O4Xc01MEcNOVLVF5AWaej7IECZvHilxh5MvCdnTtLmKP4l182oQEDzg0cBrBEvNgQyFPUu7d98CArrmiIkMYFGsqXvn37VspahkhxMfDUecIEzn\/oCn6KDO99LgzmoClhUZUfesoe3DcLqaioAlWXJ\/YCvYC845n4TOn31ocQ2oa0syKAXkJx7OSe50gFwFMJigi5TgkTdTnI2\/uBY\/rd5+KgJqoAgiZ\/7Wj6UXUBzomMfbZKFQHkkRGw\/+Hi2aBBA+NICDHRDifUiw\/oBNDWFMr7CQLHjPfppb3bEED0I9eOQvhgl0svqi52QOyEtkrWSy+9lIL7GaLgofWEoLz44ovl\/SOoE0b6iy66yOiZOP8jrhAYCTKEXKcFNWKnceVMaWNFQuOggR+dAdxp62hpylyrGPHQgiLqARnPHnnkEZYPxqsJhRYUXjAQJt3Cs5yJKSLEI+gPf\/hDwo\/NAo8H0A\/hBx4hfFdtxTHq0mkDCET3WX71kkBHXDSUlLSk66\/vbINNofr48EN7SMtZzz33XAo2PjDrs88+Y3Yf5PBA7heob3FURL6YCRMmlOb20ChQysCJG\/agN998sxJQC9TVkyZNCq0yD3o8B2SRAbcEtXXfVw8OlJTk065dr2SMWKs7IMLh\/\/WvfzHBg8sY0ushARMvBw4cYM7YgNrCLomjqrd4taA8ka5YD9pRJP5FgRDiJ6jA\/xQALMhPwzNdIxwFaQlRkI8T9kmxIKofaR927NhBV155pbEBOIgm930yONCtW9eMEAIFDBQxtgpTwuDuN3LkSOZJ4E2+y215ANsMkxdUjIww8YbgGaC5WQNtxYSwEDKkk4NtEn9jtwaGBfJ9wIEA7WFHMjk222Kq6yd+DohAPzae5oe0zPsXcUtsPBN9MAHkSXsA75UuARQ9ZEQIM6TSg9Dy4GDRhCEm6nXoSLaWQPXsRzPLoXJwXJjwmxvvvbglYuO44M5jF0C\/6RWPrjKzhCk4i0NHqp7CFJbqIIHhztbe\/v2ESQdzPiy9snYZFUAQxDEWZLgTMnCW5s2b00svlbodYbdE7hMvOAvyUSK6H0UHtEWXoabAKCrQj3QBkvBxncngLLff\/vxXCaXHUXFxxZ0wL+\/EV0rF6QxROTd3IW3fXhFEwD+bOLFJeQieap5UmPO660WnXkYFEAt6xYoVLFQJCaG8MYlecBZ41QCM5Vvf+hbLUzp8+HAmwDB1BIGigBmyfKG6IBymgCSq51VXcBZxMZnyQgUSI3sx6Cxa1JHRsGNHMc2ePVIKlvP005vo6NG3kwfO4o2GUDFAhOPSZZJfPY6OxHcqFTqSeAcE04FGhF0QuBUA4wRUGbzUOeIQ31V1wVIcOIuA1lSWGVvq0ewzmUHAKCqQGFmm6rBrK4iGxIKzZEoAdRgtQ0eCuQRZ3OAsACjqxx57jHXFcejTgQ3BhRxaY9PnoX7SwFmevOkmGrxjBzXbvr1iWrwqP5\/oVV1gFFmK\/HTzAgNMFDgLS4tdTYoOCIepQIRBR4pCR7rAWfq0a8cwFLGbeRf+G6tX05o1a+jOxx6j7DlzqPacOeoVgFwt0EyIfl+CcOrwQgUSIz40XUA1iQNngQAiKS8iijkktXc2kGsTdzSAtsQRlKgj\/7ogHHEfQaPSETc4S72tW2nXrbfS+Z98Us7W061a0YxWrRgQ5gW\/\/721+BzAiR0ZOLASMrEf1p73ReCdd7RFiQuoJpHgLB988EEKbmZwGfMrpnfAKJo+2cREBUWJqoThgh2VDqvgLGXHwkMNGzIF04MNGlDjRYt03mf26gjxOUFAJ7IjaLqAajDgRIKzzJs3LwXN4rXXXku9evVibl4wjCOrGaKsV61axXJzIKEOQpN0ShTtlrd\/UUXMv+PeMXhp8DuEaEcU2+h8rjMmm3SILycTgE5OQ5fiYhp3+DB1LS4uJ\/1EXh7V2btXZyhW66yqX58W5ubSD37wA3akVc0Jv3sBYlxEg4rKC3EwfutCFiLHTVSq9WKVUYrOskaNGpUCGtKDDz7I\/DxBFEI+FixYwPJrQgih4Fi0aFE5Ym4QYX7aLY6OhEQ98Bm1WeBQzvOC6iQQDnp2dpm\/akl+flDV8u9t0+B9cF0c0yLk0NQeSNiKbdpQyZIlVNKjB3PwtzkfYUmyQUdsSZm8GPG4VCOSgTtlw8fy7rvvZk7N+K2zsL27hfiW59\/B\/AA7ns0SNQkQp6Xu5s2Uu3Ah1d2ypUKw8vNp\/wMPUHHXUoOvSjht0cAfLD4HdOUJ8NY2eWe7r\/3z59PBa65hMabA6sgksrKNOYk1KRMUA\/ziCwHBfQLJWDkWBLZvpJfTzYwtTqZXu8UFMI6kTPCKQfId7KxVwFlUanTv5zNnEttlFKV48mSmxPAKJ976yFVQUkZDExkNPqtcxOxj1aB1BC3CS8C2kMTd3+HVq2lfhw4s1WWmwHIwxqjJodgLNztba\/Mx5WnWhAkTUkePHmVHUBw5oSRAgiXEAOJOiGKaGdtLhKjdiiMpkyoPCsvoDGK8mXm4M6BMva5yINThLGJVFOp6NK8iZIp0CywbdVFRKe3VuBQPHkx7585l4W2ZFEBbqTHimIqsNWvWpLDjQUWNuD\/E3eHIiCh4aI0+\/\/xzGj9+PDM\/8HthECEQMpV2y7YABuHe6UAiB40n6vdFX0G\/jfDgKXCMBI6vLntGEmiPOvaNr7xSjlEYta+w7RMtgMCInz17Nj377LPUo0cPFjQLIy0WtliQAdnkzqbSbtkUQL20dURBkMhhJ9ak3eXY7UwalNVNG+3egDh+Soio8OFw0zKMiRDsCNUk0QIIQzzSOACiDEek\/v37E\/7Hmxm+liijR49mEfMmAbUqD3ObAnj55ZdrJW4NgkQONauGjZYSEcAnTYs12v0iTsX4HG8IgCw+x2AQXrhpXAuwlmTHcYNujaomXgCNRqNROR0Q1aaAJEnwt1Nhnwex1Ih2HmHqvYsCWgvfye7D+E4n4ywXTs1wdBXcNDJZe4FbRAQm26ApNU4A04UPaIIpFx59Lkg89L8PS4NRu7LdDBniinfsoLodOsixEqMEu3mVVwoWYNcv0mcPg0mX6cV03g1+j0k0PuCJEydSPOERjp6AFfvNb37DMqTB9jFs2DAGW21ix3EIuQarzlWtNhyII24hq3379inE2N188830wgsvsFSC8BwQC9zSoJSBmUKnOAHU4ZKrU904UFiY0jqpm4wrq1evXqldu3axizFSADYsc+xFuj+kBYQLGhQ00I7C106nBB1Bb7jhBpo\/fz516dJFpztlHdwDoYjxKzyBuZFNTXWPwlkohFYQxzDolE21oFLaucKkLOWGauy493AvlHTZ4Oyh9H6otS6QIp7jNPjdG4GOBF507JjL7JFcr2Ru8m3DUhJaxYY4depUCun94GYIgCdbAAADh0lEQVQGlyG4oCHQlReeOAkmCqQA5MdVPw6lQwnDnx+ICFRUxBAEtIs3Y4+OVtBHwwjhW\/bVw43ucQxmqw0VAFVWpkzRuBRlQvGgq5UOngsIIF4\/wcUvXBGtZTonc8GroMM6NgTMENgB4f0CQESvsR1eMnDGhouXiStaUESCTXAWX0QgleYPnJTd+HU1gpgTUTgV6bSKCgqorWLX5MZ47OS+cM4hFCaZEEBdu2ywWBnpfYO7s1zDZgh7bEmZVPGANu2AXr4GIgKpFnKIBe579Nu6lZp27lzufqULGWYTsy8TAgie+MOJ6UgCLgsWU0\/rPNKwjlVsiDgS8\/rFA8YtgIjez6TvYdDCtylkfusmiA7DNWdUXfXC4cZ3dWc4dsIBz+jGbkSbjcqJ3wH94gG5AI4bNy6yEsbLTGhvoUhCinrkhslESQINGHcS6AANCG3r3bs3mw\/8zb2rqs5N+sE2w6yPWLAhbKem94sHjBsdKQxTXZv0cQA78+HDhxl4Jy8I9alf\/0L67LM30kdIiCfFgg2xYMGCFI6MsAE2atSIva1q165dTh68CF5++WUWLR8GnEWW7UoXHSkEj1yTasQBjsLMSd65M5+eeio\/Y8CbfqyLDRvCRl5QLzyZN818mGxX1WgdOVJj4AD0YvgJMPNaf7KfK62G9ceYnqyNGzdq6XzhinbxxRdruaT5xQMaU+ga1GgO+AGw2GZMkAnY9vPQHzNDxNFx2GxXcdDi+qzeHFAhFvk5JgVFX+H7kD4OVpkZmwDapNIWKpEqRlGXVlt0RMmZakoDxnYmoSOJJlvwIio6Evr79NPN5ektRTQt3XURpV7iBdAUiQfMkKEgqT536EhUjiwVFy8cOpJaRBMvgF7Sg1BwUF+WHl31uUNHEtCRylIumr7Rg+bEoSOdQQIYhMSTDnAWLsxnCjoSR5YKA1SjwwsVOIufvdj0JRC0LsSxOXQkU+6W1ddB4kmHAEahI13oSN27dy8HTZFhMiACBuYilCgCqMMLh450BuyAUVGJbB1Bo9IRNzqSDIFXJoB+KEa670ddXvAxO3SkqpytFndATHRUVKKoShguwFHpsIqOVDafpqhEQfV1BNBkTrhyx6EjVUMBtIlKFAUFxyYdYW2kYWjAlMt2nnTzQkVHuniRWHSkuAzxOm9RV8dxoKZzoFocQWv6JLnxn7kccAJ45s6tG1k14MD\/A58IR0wZpOnBAAAAAElFTkSuQmCC","height":135,"width":224}}
+%---
+%[output:08c5cb29]
+%   data: {"dataType":"image","outputData":{"dataUri":"data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOAAAACHCAYAAAAP3FUDAAAAAXNSR0IArs4c6QAAIABJREFUeF7tXQl0FtXZfgejhkUECyg1laCssollRysoAQGVIBxZFAmLuIDgxiYKQaBlsSAqBaSRpf5AqdKjLXBqK8iiDbFVPFREihAxooIsgmCU1Pl9bnK\/3G8yy52ZO983iXPPyYFktnfee9+5977L82h5eXn6d999R07twgsvpJYtWxL+DWs7cOAA7dq1izIzM2nJkiV066230i9+8YvQiZubm0uDBw9mct177700ceJE+vzzz2nEiBG0d+9e9veqVavSqlWrqHXr1vTHP\/6RJk+eHHc+fhHv85vf\/IYGDBjg+K4ffvghZWVl0dGjR9m53bp1o4ceeogaNWpE5513Hh07dozWrl1Lzz33HJ07d46dI3tvx4dHJ5TRgKbruh5WvWCArVmzhmbPnk2VK1dmYoqDcfXq1dShQ4c48YuKiujf\/\/435eXl0bBhw6hatWqhez0zAzxz5gxNmjSJNmzYwORt0qQJ5eTkUN26daUM0O4lf\/7zn9Py5cupYcOGhO5++eWXacqUKQRdObW+ffvS9OnTQ6lHJ9nLw3EtMzNTxyDGVzhMjRsaZjFugP\/973\/p17\/+Nf32t7+lffv2MeN86qmn2P8xi2PQXnLJJewrjut79uxJV111VZhei8liZoD4+\/PPP0\/z589n5\/Tu3Zu9N2ZCGOWDDz5oOwPKGiDOg+FBP9Adn+XMrofxPfHEE1SzZs3Q6bCiCJQ0Azx+\/Dg9+uij9Pjjj1NaWhr7+nfq1IktozBAP\/nkE6bjt99+O2aAGDT892+\/\/ZZdj+vq1KnDvuxYVmFANW\/enHbs2EFnz56l7t27h66vrAxw8+bNNHLkSCbvI488QmPGjLE1WPE+bgyQn1tQUMBmwzfeeIM++ugjZpiXX345dezYkfr160dt27alSpUqhU5\/FUkgrVGjRnr16tWZEdg1HMcXU+XXEDMalomHDx8ms+WkaHBYguL3\/Px8NlvDgLFnwv\/5MvSbb75hez\/ICAPG3gYzYtQiDYRVA1r9+vWl9oCtWrViexLVA3rOnDnMAMV9HleWWwPk133\/\/fd0wQUXhFXnkVyRBmIaSNoSFBLAwOBxu+eee2j37t1l9qFmBmhcgmIJC+dC1CINlEcNaDk5OTq8ZDfffHNC5ccS8i9\/+QsNHTqUPRfGhia60o0GaOaEMZs5E\/oi0cMiDfjQQKjDEEYD5IaKmJjoWvfx\/tGlkQaSqoHADBB7u6VLl7KXi4wlqX0cPTzEGgjEABEiQHhg0KBBZQLlIdZFJFoiNZCfX\/y09PSyT7U6ZndNImVX+KxADFCM8UUOEoW9VRFu9eabRNOnE+Ff3mCEy5cX\/2Z2LCur+Hyza7p0KddaCcQAjQFinu\/INYUAMIK+l112WblWXiS8vQZSCgrYCUUlMebUOXOIsrOVqq1o2TIquusuMj5L6UOIKCUlhf2obtr69ev1N3\/8smRnZysNsnNB+XKUZ7nA+MaPH8\/Sxu6++26l7wOjRvZLlSpVAlGWjLBhkIEN+iTqIjU3l2ouXEipO3fGVAYj5EYio0c35xS2b1\/mWUfnzqXCkjxhFbqoUaNGIPahzZo1S3\/nnXcCCbJzJcIhg4asFT47ItO\/TZs2bvTseC6M\/csvv2Qza2pqquP5QZwQBhnwXkmTIzub2EwXgla4eDFRVhYV7d9PX3zxBdVq08bzuAhsBkQq2g033MCSgM0qB3744Qf6+uuvmTovvvhiqdxAGNnWrVtNU8a4AZqlnvnts8LCQlbWgwqCZBlgGGSAHhMpB9ID0dLxb9eufrtR7fXYI1rsHWNymziC7I6pFFDr1KmTPm\/ePJYIbdZ4ziWOuUlFE8MQ4h4wMkCV3Wd9r0QYILYuKFXCv7zBpwl3SthdIyu6dKFhotzp6axkC63MO5Uc6xKAw8fRCXPixAmaOnUqE0xFMnZkgOXTAI0zAgYp\/AZWDUM5KzGv6vkpmKsFX6zjfWCgKGZW2RwN0OvDrKq1IwP0qlF316maAU1nufR0VpXi1LaEfCZcQUTDnF7CcHzLli2kciYMxADFOCDk50W0qKSIDNBlj3s83YsBGuPcTrOck2iYK0qie06nJu245vLJmAH5UtXlpaanaxkZGfoVV1xBzzzzjCXsAPBBYPm\/\/\/3vpcqRYGTYA2LPiDo+MSsGx2677TZW8Nm+fXsV7xC7B9zNJ0+eZO+RLCdMGGSAQtzKsXJlWV9Ffv70HxeSzjOdXSeG3QC9vKFKFBdWD1i7dm3atGmTqXGhI7H3Q7mQrBNGxHJB5xir3VFxHbVIA+VVAwcPHqR0sxQ6Dy+kpaens4JcTbOfjEVsFqfnRAbopKHoeHnWgNIZUAaSAnAUwCipX7++lN5klqDjxo1j+CMqG\/Y9gKVA1kIQaUMysoZBBsi5f38R00Xz5tViuti6lWgFPA+u29Yfo3zuL0QoorjasyTpeto01092vADYQWZ5og5OIiAO4Y3cLrDhgMF2TFULpCI+csIkLxnAKtcZISxvxseHmjt3BZZoixcvpmZVq1Lttm0TsyeH0fGlIV52mLmPE0a38sfXcpuVineCA0apF\/T48eP6+eefrxz3UQxDiFkvkRdU1bez7H1QSKA411l4CFY\/cvMFBiq8hRxwOGmZSRZfo2H5+abzOeS2Cq\/wd5qmeBaXDkMgJQ37RKe9otPwigzQSUPejmOsBZsFVnYGxKDET1wmTHo6YZDCAL2EQry9vf1VkOPoO+\/EZmKr2CbkxvuYZcLwd1ItnzZ\/\/nzmhIHrHnsGs4YKBiQ5P\/vss1JhCNzDqiI+MkDVXVh8PxifmPKo9inIF4nP8TTOCJg5jJ7BMBmgVY6wmdxcd3bHVOmXhSHACYBwg93sdt1119HChQulSjLsKuIjA1TVdaX3wdZH0j\/m+uHYUqWnI9+zdMcEQ5OZEcqDAbpWiOILtAkTJugbN26kCRMmEIxs5syZDKT3\/vvvZxwLixYtYrB\/btDH7CriuQHCCxpEIB4oz6g1rFevnmJVyd0OH7JEy1BUlEbXX28PrCwnffxZKSkF1K1bAfFtD8CO3eg1Gbowe08VcsAmnMCrvehYGzJkiI76uRkzZjDmI\/AuvP\/++4ynAIjZgCwfNWoU++LdeOONUs+wq4jnBbk7hWJNqZtGJ9lq4ODBA0o1BOOrWXMhVav2itL7ltebYcLAj+pWJgzx5z\/\/mc16cLeC2gtfDxgnyE+QEeMWcdpYEY8XgBHiJ2rqNDB5cgdfe0AsNWfMKGBefBhf1OI1ENgMaGRHwuwFJh4YIEhO0OBQwd+tUtFEjgezjBmxIj7q2GA04McLCqNDlY1iD3swL1rB7qq1bduWJWMvW7aMOVi4MQH8FhRZSLsBQaMb2Aq7ivgKpr9QvY5N7JnNbAjGw2FjLBCH4SkucwuVXsIsjNagQQPG0fnLX\/6S0WE1bdqUpZ2B4ASGB8ovGCNmQzeOGKuK+DAroyLIZpUJYzQyMWmkIrx3eX0H7dFHH9VR6YAMb6TYABtm27ZtjNqLM6girxLlSr169UrKe4qsuCJLk1PRL4QV6ZW9UDqLL6xKDj+o4W5k4EZmFhZKtC6gRzM5EqUL\/mzwkaCZwaQYx0siBrs2e\/ZsHZ0xd+5cFohv1qwZS95966236MUXX2QyDB8+nDp37iwFyKRaaJGQBQW9nM4MYROwt4IdCY0X\/eL\/nPhT5u+ydGuq5DDWR7rRl1sZ8G4c0weebZ4SaJerKyOPKjn8IKi7leHvf\/97GW7JgQMHUkZGhul4kR0XMvqyO4fBEr733nv0wgsvxAXZMfudPn1aGgnNryCy1\/NSp9tvv53NysaiX9zHrBjY6u9Gjvmg5WjUqFGsw\/2ihjvpAqsFZC\/179+fHnvssRiZqV21iuz7i+d5lUMlgrqTDMZ+xhhBQgHimlbF41504fYa7cYbb9TRUQC0xdcZMwn+PXPmDCuk3b9\/Pws\/gK44DE1UHDjisS9F40W\/UKibv4t0aG7ez48cgwcPjj3KiBquUgb+bkY2Ybt6TTfP5+c66cJOjkTrAjKLhn\/s2DHT8eJ1XLjVn9asWTMd9XNHjhxhXk8koiIAj+XoggULaOXKlYREbOwPER+EcYpNXOKIIQg\/a3urlxApqq0GkVIDtCADgRwn3nuP7rvvPsr94gvPBm8WI5XtQBldJMIA\/cghvmuidGFc9qr+GMn2Hz9PGzp0qP7hhx+yPE+khon5oDAiGByC88gXhXFiLyg2\/vUDzgvHfsGMqpodiT+HDyqrZZSSJagNgQhm15t27KA6e\/bE1HCkShVKXbuWzu\/WjeY+8ADDvPmubl2ppY2XGKmsLviyy2wGVLHs8iuHcbAGrQuzJa\/q5bhrA+zfv7\/eunVrFmoQjY93GpwdqAB+\/fXXqWvXriwljTdjx\/KvISinuSPE7z6HGxTQu8V1vJUjAee7csKcOlX8OryQ00dR3bft2lHlvLyYfr6qVo0Aj\/5t+\/Zsab9g3DjmbX593z5T1HCZzsMgldUFdyQY+8mvE8Ztn1jJ4Tde7EYXkBkTCMav6GBRoQuZfrM6x7IiXhRs\/fr19Ne\/\/pXFAhGm4MtQ4xeFM9rCQTJMqEb2w46Ul5dXBgwV4RCkxyF8woFSV6xYQe3atWPvKV5j9fdXH36YWqxfbwYF5kefptcurFGDhl15JVV\/993Y8YKUFBpfuzY1Hz2afTBk2H286AIPRD8huR7PcdKRzMurlAO5x3CkoY0YMYLJKNPcyiA+h98fvg04qKzGiyhHYNwQY8eO1bEuhoAXXXRR3OwGZSAeCGiBw4cPs9zQp59+2tEAxYB9GNmRaqCsauFCmX4O\/JwT48ZR5dxcS3YfGcM0E1IFI5Dfl1ctg50u7I6pkCMwdiTUA0LRo0ePpgceeCDOuDCLXX311fTKK69Qz549GdU0YAaclqDiOXy5gn+Tyo7EHSr5+ZTas6ffsZWQ681ot8CHx3LKHFrS2JEEuZTJgD05WJcMdGdMF2hWx0r0BE8+2JHAxhWHF+uCcTewGfDWW2\/Vwf+A6gR4PxEbqVSpEvN87t27l1VBZGZm0rlz52jIkCFlKKfNnDDQSWjYkcwcKk6jN+zHQSLikLwZhmJYrzLE8VD42JPnZ2czAhYjZMbyrCzq4sC4mzB2pGPHjumoA1y7di3LfEHpPm916tRhWTFYfor7OHHzK4YhjOcsXbqU3Spp7Eg+Oi\/sNkiAxrOZCb0OfpXvbSeD2QAPgm3JioDFijzG0mgVo6FxPWunT5\/WRV5AxP+QiI26PzO+QL8dlDBIitzcoFGK\/KrC3\/WYATmvusmdwmqAVoBIiDPDYWbVvLIt2RGwWJHHWBptxI5kP2YBRosZvG3b2sX7vOBQivwZj6qrdbZ9N21hMMC4\/khNZWEAO0ozJ7V4ZVuyQjS1Io+xNdog2JGQdnbo0CGG\/YIlJ2ZBFORu3rw5hg8DZ4xsSzQwr2ncnPJpOQ2jLq4Y4BzeELFCCVouWT35PS9\/y0EWvzSjKUimAVrlMeTnu2Xki9eQV7YlO0RTq0+YpdGqZkc6dOiQjj3aVVddxfIqq1SpQkuWLCGw5vIGSHqEIpBILNNkoOlVsSMBmdwOjDabplM9SUBZx3fDnguj3R\/EtONjZE8YJpB\/8ap2jkXllh1J9plO5zn1B5EXPqLSp3phW7LjAATWmxl8l52USrkhEIaA1xMZL0OHDmUVEABhQuoZqg1OnTrFCnV79OhB48ePlwLmjchZnIZpdLw8a0ApO1KrVq10hB\/WrVtHQEeD8dx99900cuRIZnBoKGpFSIIjpTkpLzJAJw1Fx8uzBpTOgEZQJoQigA0KMk4OQ+gEymRUptMSNCNjFn3zTb+E9gH2g2Wacd2mQCLX7Egu2X0+oXRaQVk\/7nDd4Z7ysGFIVs8eyKGJ4tiW0Fc2e3In9qP0Eg57oxadrlPOjoRkbGQIIEuFp40BkBdOGDhlOCwhpl3ZGdDOCZOs0NxBqk\/p4l4wICgwX84PEajFxJORT+k0naYxAyz\/TZ7spdjW0ml5fj4zQtbQfygMwL8YVAakqfysLKpv4RzgxmckS3NiTQqEHWnixIn6xx9\/TKCh\/uqrr1hCLKoOeD4nquUBU4hUNBipLO+eGTuSH+g8vwNOJ8GvxTsvACgwXwZo9ZL5+QTjCwp+3q9uvV0vT3cWx0NhhyZlOGZJwpKVRVkmmTC2RlvC+KScHen555\/XAUcB5wsaB2ACTD0etmHDBkJGDDyjHCfUm8KDJhCxlgrOS8apmAAosEAMsOTVHEiMvXZLEq4zJ3vB8g4ZMlZsS14FRZ8AVhOoDnG5oLihrNGWMD55lcHqOq1z5876ww8\/zMqNICgcMPB4IgcUfwc4E+KEVhTVshXxM2e+RF27YvJPbMNkh4QRifxlJYIFaYDBMiApeX3Hm8iSvahkJvLaJyplsDVAq+UlikgRHxSr3a3AbZwq4oNk8LF6uYC2ebaDzGtnO45cKt7mBMsBKCOF93OM\/ZGIAQ5pg+wT79oovlJ7\/PHH9U8\/\/bSMg0WsokbFPEIRiA0++eSTsWe6rYgPagkFLgP8FBZ2iMmG30eOLKChMZJyv6qSu14FE4\/dk1auJFqypPQ95aRK\/lnJ6g+8uYo+CYwbom\/fvjoERCKsWak+agJfeuklAm6M34r4IJZQ6Fgw+IDJp1jZaRWeXKSwsD2dODEu7oOTfBOLlwD9Urv2eEpJ+axC9Edg7EjXXnstK0cC8NKll14a0yIKGAH3AGbcr7\/+mgC0hIJcPxXxl146wHEJVbxHKIsUAYelWQkXPNFNmuSGbfwlTB7+wdm\/P42GDFHLEWjHJ4H+sEoB5EvNHj0qTr8ENgM2bdpUh8MFThYU3W7atIl5PQE\/8a9\/\/YsZJZafMEQQNPqtiHciEBFZeqyclglwZibMgFQ+yEm3VnnkVh89Jz4JWR4Kle9Y0e6lZWRk6EiMBthS9+7dWdk+Au6Y9Ro3bkx9+vShO++80xJm0G1FPBQYdVxww8hOtxYxaxbP5iFRrx83r9cFp4nycWft448\/1lHtgDAEuBYQD2zQoAHDtARtGXJCwSugqiLeqJao44IbKC5i1sEJEd3ZVgMa4yYjYjyAILBAAna3bt1Y8WQQFfFe+sMNIxDu75Y1SVYmVXL4QQ13KwPeLWJHGhDTQejYkebPnx+rSQQQ044dO9iMd\/PNN7NcUN4uvvhiuuOOOxJulG5ZcCCvK2DeSy6Rsj9VckTsSKUsTRE7EpHGYQmdRqHIy+d0bpDHnVhw8OyIHWkSDRo0iHmuI3akYl2Elh1p9erVOpwvIiy9mQHhOGZBFO9apZ8Zr\/PzhbMyYicmHqXkLDZfEj9yJJoRKGJH6kQi21Go2JFatmypAz7Q+IWw4wc083warzcjhvQ7M8ow8STCAP3IIQ6ERDECBWmAdroAUQ2oz28ZM4Z1fZwcl11WPBxKAG3idNG+fdyx2LixYatCWhsHfjajp+N6Dx07Uq9evZgXFAYnww9olX4mxgfxkmZLHz8GKMvEE\/QS1K8cZkshyGxEE7fTlawMyWJHWjl8OFWbN48qbd9e+hrp6XTq2Wdp3ty5NP7s2TieDGaEy5czmrfO\/\/gHXXHgQNx1LEZiAaQ7Z+dOVivoxJoFXYSSHWnChAn6q6++Sv\/73\/\/olltuieMHRAnSH\/7wB6pVq1YMlMmKkEXkg+DaMxor\/ztQuGHwgMCQaeCtuP7662PEIvxrCkYnDpsBECkkDKC5+bsbKmIVcgAmffv27cxRZEaa4qQPNzKIrEQiOQuea6YjFbrI692bMnftcnoNZcf3TZ5MV0ydGruf1bvhBBQXgNLcmHIpo4vAoOn79Omj79mzh5FvIvxg3Avu27ePMesAngJfaYA0idRjnBFJ1gBhfDCaJk2asNInlU0FCYdfecIgA94hGXKk5uZSXYH9168uZa\/\/fPVqKkorTsPj\/4rXqtBFYOQszZs315s2bcqg6eFgMTbEBzGzcB55\/I6qeRgjpnVxD2C81mwG5DG6VatWsawblU0ZGYgPocIgA8RPhhwpGRmUsmOHD+15uxRGx9mRuBGKJDYqdBHYDAhUNCw9H3nkkdjbix5P\/NEIyiTjhOHLRNFY8beEQdOnpnrrTZ9XhaX2LOFyJKPg06mvSkhsEq4LJ7mE46ZxQDHmB5Tsxx57jM4\/\/3yGE1O1atW4MARPUcNsZ2QgtZsBV69eXcbz6kJu01PDoOgwyADlJFyOMBogFLFlC+1PSyuhLDCBpPA76Hxer2VlZenbtm1jxnDNNdcwTBie9YICXNQJLliwgOWJqtizRTOgzx6TvDzhBgi5gqq4lnxns9PeTE+nrkIZSBDIZj7EI8aOBPAl1AOCIVfkB0RsBcnZffv2dZ0b6pSPGc2AfrrN+dqkGGAQFdfOr+p4hhn+GmA3Ob254w0CPIElY4OYBXWAcIyI\/IB169al4cOH08CBA9nSU7YlmpyFy5WUQWdQShhkSMoSFA8NKWiNFQLp8uVbCEhsZuQ2smPd73naunXrdFBQ\/+53v2PxERX8gE7I2ABwUkXOIiogWYQkYZMB8iRNFwCtCRktnDU5SynWtgxIehAzJnPCtGvXjgXaa9as6deg2fURN4QSNUY3CZkGVHJC8FfTpk6dqoP9CGloYMY1a0DMRhywV69ebJ\/o1CIDdNJQdLw8aiAQAwRH\/KxZs5gTxq65KUeSWYICZeryyy9X2g+uiVGUPr34ZmGQISxyBK4LGzJCJ5KV0q4vyzgIEGcO5Mz5FnF+IEvQpUuX6ojvAf+lY8eO9PrrrzMgJixLUZz7wQcfsJlv7NixDKrCLFvGOI4jJ8znBAdWGRj0AAze6pZhcAYlRAZTEptiGlBrxnmuNewBwVlg34JEV9fGjBmjHzt2jOWCYnk5Y8YMOnnyJAu6YwC9\/PLLDKQJdGVihbyT0GbkLHx\/iHq4KAzhpEF\/xxMy+B1ETLgMJSA44Jbo6gghDpoEzH4xviVHhZck1jie5+YErUOHDnrv3r1ZoB0NOaEoC4HB1a5dm3lFkQlz5ZVXSjPk2gkQBeLddI\/3cxM++E1ETaYMSCABqLR5syIoc9Y3SH5U8owwLyiKWF977TU2A2LZOWnSpBg\/IERC7ieWopwf0E9FfGSAzp2s4oxkDn4uf7JlMKMnI4LxgRnQG8ciShMxE6pqWvfu3XUYFNCiUJ\/3n\/\/8h305kH4GijJugDCcnJwcFiuUSca2qoiPDFBV19nfJ9mDH9KFQQYuB+jJzpxpSz17+k\/SL8YRVNO0FStW6ChmRXkRUM+44SBDABUSKOVA\/R+UiRkQAV6nciS7inhugPCCtufQA2rehSF7I8Xo7NmzdNNNN1GLFi0U3Vn+NiqIQOSfZn1mGOQIgwzQkCjHm2\/W801uc\/BgDEnDd1dpX375pQ4PZ15eHvN8wshWrlxJwIkBNRn2gJ999hnjCkS88MSJE0oKcnfu3OlbeLMbAFoRnlrEbJyApgIRILpp6DXgl9xG6Qx4\/Phx\/YILLmDOl8OHDzOHC4wOpUUbN25kAxnAOliePvXUU0y5firicT2q4vHj1FCp\/8YbbzBUbsiItmXLFlq2bBn7PxxHV199ddxtAK2BKv69e\/cybFMkGEQt0oCVBji5zeTJHaQy6GJsy4pUqg0YMEAHgBIIWcR25MgRhgeD2RAGCUOEEWKGnDlzpueKeFm5OQK0yMwrguPCyOCtxUcB\/wfBDGAusEdFWAXXg3gUs3jUIg04aUAmjzyIeKDWsGFDHbPeqFGj2FoZjEgvvvgi4+nG72jg1r7nnntY5jjqBWWcMLjOCpSJH+MzKaif4Hnt1KkYvxH7RDAxob399tssJomZTMSf4XtTXIePBz4QR48eZftA8BjCm4u9IDBPoxZpQEYDTuxSInOXzP1kztHGjx+vg3oMRoYZhZcjoQIeS0\/sD7E3FDNgRA+n24p4USjMaPC4YulrFpg3Aj6J+DNmxo2ZGkhuSCqHAT\/00ENxCFgyConO+WlrINHMXVrjxo11noSNCng0zCJwYOAHM97o0aPZD\/6vumE2hQGaoapxAwR4E4qG4WBBmhxqF9EwWwLmD3ICOIpjQwL2b2gJN7X4d6siYdl3ckuMYvW8iJylFCo+UbrggLxuyFkSwdwVw4RBvufBgwcJzLhgzMXsh\/xQ7AHBFQjHxw033CA7VqXOw4CG8wfL2927d5cBp8Xxv\/3tb2wp\/MwzzzD2JmToQC5AJQIiAx2IRAJgPgIzEy0iZynWBfbDZvFYu1xdmY5zS1RjJYcf6gK3MmDscPRsrhMUmmdkZJiOFzcYqTI6szpH69Spkw4MGHDAg44MMwYC7sCIQWwQZUjIAs\/MzKQnn3xS2SzIg\/98poKx8VmNC2tcgkLpEyZMYLNg69at2XJzw4YNbMmJvSBIONAicpaInAVjmDNRZXXpwsaLWPqOMdKsalVWkfPUqlVszPthrvJqhFqLFi10eDXnzp3L8j2RjI29EzdA7KsQkOeB+OrVq3t9luvrzEB\/8TEAiNTPfvYz5mxBJT8ad+IkghuCGznwc9w+D+dH5CzFmLLiEh06FUlgTQeLBTcEzl0yaRLBmVerTRvmy8CWptK2bfTpiBHU4LPPSm+Xnk7f3nEHfbJqFTX54ovY3\/V69ej7pUtpwsaNMWeg6wHr4QKtdevWOiioN2\/ezMqNMOthv8cNkC8TgBvDU9E8PEfJJX5IUawMRSRLkRXSjxw\/JXIW0bMN3dp5xW3JWaw8IyVJmUdGj6Y6e\/bEuu949ep08W230XkvvSTbpbHz\/g\/gwiNGxLEpub6JiwvYEpR7PjG7AYQJXBFw38MYw2KAsoQkQS9B\/crxUyBnsVrO2bEjod\/W3HuvOTmLACvoYmx7PnXPokV0da9exdcHjNiknTt3TsfsB74GHnDHcxF6wFIUsPVTp06lZM6AGPRwAImD18qRANmDcMJww\/YrB5IGtm7dyj5udjOC1ehxowuRnEXM3\/XrhHE+yZjWAAAKIElEQVSrC1GOBX36mLIjfdexI124Zo1no1F54Q9XXEGVDh2KW7ayEgiVdUgld2ewhHwgwLnRuXNnFpP76KOP2ClwzODvCEFwpiSVL+t0L+M+Aefz7BhQafP9lBhHdCoGxj3cFgSrkIOzQWEJi1xbNMd9j6AgLzJYLf2sdOTUHzjuVY5vJ06kynPnyjwinOcEUJGrbd++XQf47tNPP80yShASgLEhVxOuW2SUIL8SHiLUDPpN7cJ9AYOIMIdqchaEKzCL46MRRMxSZlSYyQAdAncH2UW8wYGD0A4v+SooKI6xpqUVZx\/5bWHTBZiTQN5S7pviilxHjniOBAVX\/5\/+9CdpA3RCxkb4QQXUvdihn3yisXS0Fi0uYrHMZDTkpEIGoAlAhoULF7IfqzZu3ALKzb2Pdu4srVODEc6de5Q6dCj0\/ApGOTzfyMeFYn+kZ2VRakAVMD5EdH+p4opcbf78+VLlhZwvArOLU5MBZVJJT4aJJTubygziZcuKYst2Gw+20+uYHre63\/79RSyZoU2bWmyphoRw5wZgoLLYJIsXF8bkd+sLUEHJ5Sy3+Rlm\/ZFO+bSchlEXKl0FeL1\/0q9TWI\/EnDDicg3OFgS4kZQNZK+RI0eyfaEMGhpXjBMsoUpQpuk\/wl\/B+KwajlmwG7PBbWeYZsesPOJmLMpE+UQEXBKnQQd4BGecA2M2vp3syapGd+oPGGGWBF5Z0o3MTgCFFbka6gE5IjZnw0VKmtgefPBBwo\/svioC5g318ImE86iB2FJR5QxYWFioY6+CPQNq67DPw7\/9+\/cnVEmgMPef\/\/wnoymD40SmRQYoo6XonPKmAWaAiitytby8PHZfxGrgEr\/22mtZOhp3YgCkCTEkEKogdiUzCzotQYHZaAxIu+0MLL8SHJ91K6LhfCxH8WPV5PEpnQTh+0V4Qhs0UF\/BYnw+7wc3\/eFqL4gXwo9I+sL\/xoWxOQY9oMLHER3BgVRmSwAVuVpmZiYzQORYAvdFLN\/B373kgso4YdzG4cw6vT54p8pVM2OqY59VKYRm2VfFOBGNwc3eUfYZOM9sPyx7\/UGqT3DMxBqE5JtyozFNm4YBWnyqXY2QxTHp\/XASKnK1nJwcZoBYbq5fv56hiiHJmTevqWhOwXAYep8+fWT7y\/S8ypX9Q8z5EsD1xWZMde4Rml0\/tuQCK4cUvMXXXecu\/jhnTqqt88tJRp1KP0ZFaWlUNGVKqZE5GZrTzQ3HYYDwTCOhRGoWzM6OC5lAPpo2jVJGjnT5ZOfTWSbMmTNnWDUB0M9eeOEFqlWrlm8D5DcwVjRww1QRBxw0qG5c6MH5dZN9hnEG9I7QrPpN5s07Sv36fWN5WzFRIDc3lQYPrutZhPbtC2nNms8ppaCA2OAOuHmNiYry1ahRQxl9n\/i6zAA\/\/fRTBg2BcIOx5g+J2tgDIgMGJR5umHI55AScN7zinRugijjgjh0plJER\/B5HxfhIT8+n\/PzSNTMyYbKyplF2tjeEZhUyGe+xaVNp3JEfM4vp+Xk2VppeZlw\/z1QRE4XvQ8b\/4VZODfRkb731FgEo97nnniPwRIgN0IRIygY2DHBBZRteGulXMNxdu3aVMUC\/e0Auh92yXVbWoM8T92CoyobxiQMcsbMwkMpiC4Z0Ry6eU0zPrd44Cy22dIls0nvARApV8iztV7\/6lQ5HC4oZkSDME4aRgvbuu++yCnQcR4mJuDd0kpVXuIt1eFh\/8xlQxR7Q7iuNdK477ywi7FWS2bgcdskCXD7uQ8BH5f77kyu30ZHjV4fQw5QpRTFfit\/7ubne1R7Q4saBzYAgZ4FhwPh4YjDQrzEjIokYD8ZMhrigLNI0lp7AkpkyZQqhYoFXKIsGqGIPaNQV1vq7d5+OywXFfmXhwppl0tT4nsZ4DwwUu2PYv+C4MXezX7\/TlJtbuczfx407Ybu3shpIVnLjOXif8tLWrXsnqbm50JPXPaCo48D2gKNGjdIRIwE4L8\/z5E4ZgPMiAwZ7QzvjE+EFUSrEUczEF8DfkZSscg9oHIROa30YDq82wP5x1qyUMqElLI9wjtWxgQNLE6TF+3FZIMP7739N11xTQxlBp\/E5ZrKH0SDxsVqxIp+tqpJJVuo0LmR0F9gMOHv2bF1kPpIRxs05YlaMOAOq2gOKsnhd63sILVmqwKsMbnQqnstll0F29voML9dhCYtk8saNI7ZgO\/1ps2bN0oF8hvADzwn1onDrpVSu6RI0CHakMLDxJFOGlSvJN\/OPir5PSSmgbt0K2J4P3B6gDIAvIFlNRZ\/AR4If1U3r1auXDhov5H+CAAXLTxTiwihRDXHLLbcofTAKcgF\/ERQ7kmoFlbf7mTH\/wCCqVXuFTp4cp\/x1cG8QnPCG32vWXMieV5EaJgz8qG5as2bNdJQfwQGDPR+nKuMPAkQ9PJZ9+\/aVdsI4CSnLjuR0n+i4vQY48w8\/a\/\/+NMrJSVMW8sAyc8aMAmrQoNgIYXwVtQU2A65bt06HhxOwE3CSLFq0iOWFIvh+4MABlpgNZGxUQwCgKWoVQwPYO4JC3Wv8MVkxvYqh\/dK3YJkw+JVnvMDSAWsOvng0hCIAAw\/2JATiZUMRFU1RFfF9ZBw3VoUIYn50RdRNot4pZoDwVgKjBTmhwAbl7dSpU8zw4EaeP39+LFSRKAGj5wSrATcFAIkgKwn2bcN395gBgngTwXjkaDIc\/ZLmtRpC5auqYiWK2JFKWYlEXQwZkkPbtnU1jYnyKiBjf7rtE1xvRsYSZnYklWPY6l7aa6+9poMhBlkrIGhByhm8n2ExQLcsOJA7CGBeVXL4IQBxK4MXdiSZWU6VHBE7EpHWsmVLHdRecL60bNkyFo7gBvjVV1+x\/R9KlMKwBOWB\/dtvv51Rlhlh0CF3xI4UsSM5sR1xigHEJ83Gi1\/EBtnZk8UBYVzAfYHH00hWwp0wQ4YMYfG7ZDthRMXxHFO8bMSOVMwIJOqC96URAt8Os0d24IjnOfWJnRyJZoqC3CJiw7Fjx2KJIma686IPN9doY8eO1ZGtACNEqEEslUGBLpZzH3zwAS1evDiWrO3mASrP9cNKFLEjjWCYPpwWzOzjFRRTlJUBimMjjh1pwABXw0ZmXHAZjMte1R8jV4ITEUPGxqyGQlxUKOD\/KD\/CchMQ8oCtdwtL6FYImfP9shJZLU3dLjX8yhGxI5V+CIz9Dt2i4UMh22T7A3oXZ76GDRuyR9gBiMnK4Oc8Rk\/Wo0cPeuKJJ2LguxyICeliyIy56667kgb1zg3HLyuRlXPGDRWxG2Yiq+f91NmRRJYmDP5EMUWhPwCxOW3aNIYAyJsKpihfBjhx4kQdxidCziM2j5kPsT\/khyazeWHicQKEwvu4rcZQKYfoev8psSOZ0bElShfic\/h45giAfpii\/NoGW4K2atUq6ey3fl8kuj7SQHnUACNncUO8Uh5fMpI50kBYNRDLhAmrgJFckQYqsgb+H604d6ZTPvKbAAAAAElFTkSuQmCC","height":135,"width":224}}
+%---
+%[output:52c70a11]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: MLO_tr_def.ncalready exist"}}
 %---
 %[output:4525a005]
 %   data: {"dataType":"text","outputData":{"text":"Fichier NetCDF créé : MLO_tr_def.nc\n","truncated":false}}

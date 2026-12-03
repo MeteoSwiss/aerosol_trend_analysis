@@ -218,6 +218,7 @@ CPR_tr.BaR1_A12_clap=[];
 names_tr=fieldnames(CPR_tr);
 
 %%
+%THERE TRENDS ARE TAKEN FOR TREND PAPER
 [CPR_result_MK,CPR_result_LMSlog,CPR_result_LMSlin]=all_trend_STN(CPR_tr,CPR_st); %[output:9c4f8ee6] %[output:01cc6dbf] %[output:547ae233] %[output:59634298] %[output:898fdb23] %[output:5cc7630f] %[output:19acba5c] %[output:0773cf19] %[output:21acef99] %[output:01ccbbf7] %[output:9638c3ef] %[output:170ed567] %[output:96c0cc8a] %[output:72b12e7a] %[output:9e2023c9] %[output:3f9d1a10] %[output:9920ecd7] %[output:9c9f72fc] %[output:94b97ad3] %[output:7fdd5cb1] %[output:5b8d2c79] %[output:92da2209] %[output:0bd94ead] %[output:7b710bac] %[output:62ae1e5b] %[output:9bc406cd] %[output:569a30d3] %[output:40414edf] %[output:464a4a6a] %[output:4297493c] %[output:33e6fbc6] %[output:82f66760] %[output:105aef65] %[output:71989899] %[output:8646cee6] %[output:04d548b2] %[output:3ca4d301] %[output:57302814] %[output:0bec44cb] %[output:8acb6bd3] %[output:7048df0a] %[output:4cea7154] %[output:3ac551da] %[output:6d95efd7] %[output:1341c330] %[output:405e96a5] %[output:1bc34743] %[output:1c6525d5] %[output:523a7507] %[output:3c771061] %[output:7b30f713] %[output:8f86ba27] %[output:5e9681d9] %[output:5dec8760] %[output:278cb81f] %[output:24a48836] %[output:6ab1bb8f] %[output:65a44539] %[output:26eba85c] %[output:3f657583] %[output:51744fcd] %[output:2d10591c] %[output:899b7544] %[output:8f732d0e] %[output:5e7abcdf] %[output:5430ec2c] %[output:37883ea4] %[output:78c4ee1a] %[output:9378a7b6] %[output:69c36b06] %[output:0bdb75a0] %[output:94259e45] %[output:750e2b5d] %[output:8f3c89df] %[output:114e7ec6] %[output:04cc6974] %[output:545e8163] %[output:1fa58ac9] %[output:3ab0f921] %[output:9ceeb85b] %[output:62fc791f] %[output:5339a8c8] %[output:91672778] %[output:5b89d3c2] %[output:50febde0] %[output:8bf96648] %[output:1bb75f19] %[output:9b608be9] %[output:56b8409d] %[output:89217ad0] %[output:6599d2a2] %[output:07e8a5a3] %[output:4520916d] %[output:607422cf] %[output:697c6a40] %[output:642b6a73] %[output:31584e8b] %[output:095f0afb] %[output:6e23e616] %[output:38cc1927] %[output:142384ba] %[output:960baee6] %[output:1830d9e3] %[output:002d0a9d] %[output:1c0c14db] %[output:88882ea0] %[output:30867367] %[output:01fe5cba] %[output:0e591ddf] %[output:6f0e9b5d] %[output:4e5a40b6] %[output:7e9681f4] %[output:75b07d0a] %[output:61cf846b] %[output:0104a8a5] %[output:679d2085] %[output:822f859e] %[output:1dd5dece] %[output:4c0b3515] %[output:716222d4] %[output:7d732956] %[output:7a7bccb0] %[output:0cd9b66b] %[output:7f407832] %[output:8b460970] %[output:9d2788f1] %[output:83707da0] %[output:5817ed2a] %[output:71508668] %[output:2827e516] %[output:0b399e81] %[output:4523f98c] %[output:2e9487a7] %[output:45c35501] %[output:4f38088b] %[output:792a8fde] %[output:3d605fa4] %[output:7470fc7b] %[output:05bc2918] %[output:04cd14ab] %[output:1cedeb77] %[output:1098e192] %[output:01c33624] %[output:5aeb6cb5] %[output:582e20fc] %[output:4786651a] %[output:8b33752c] %[output:148274f4] %[output:950e5f3a] %[output:4d659793] %[output:4a1bc5e9] %[output:63d4bfb7] %[output:9af4e727] %[output:2d59065a] %[output:9ae9fe2e] %[output:5af3e2b4] %[output:9dce9427] %[output:1ce4a95d] %[output:15b38152] %[output:32c90f87] %[output:83fb0aae] %[output:254b35d8] %[output:25876f96] %[output:3d088817] %[output:89aa0cd0] %[output:2d8beab7] %[output:84a22d6d] %[output:695efc5b] %[output:3052d5da] %[output:4ccb16bf] %[output:9432cd0f] %[output:8071a48b] %[output:55d6da1e] %[output:347a751b] %[output:98b7b7af] %[output:2fde95ac] %[output:4d627de4] %[output:2139b15f] %[output:9903db43] %[output:39072a7d] %[output:2a02933f] %[output:303bae7b] %[output:55f4c590] %[output:143c352b] %[output:7f481b56] %[output:91c1e5a5] %[output:20db8867] %[output:29738bae] %[output:209d1bea] %[output:57b79375] %[output:84da7a38] %[output:58d727dd] %[output:68d7c576] %[output:383d79b1] %[output:44b80f94] %[output:1ab71540] %[output:472e525b] %[output:446b48ef] %[output:08506f7a] %[output:3cf03c13] %[output:7fba643e] %[output:2bff4c57] %[output:75da75ae] %[output:09e8469b] %[output:81a3e150] %[output:0d915d17] %[output:02ecc320] %[output:95aa6745] %[output:9da61134] %[output:574782b6] %[output:7e50d0b5] %[output:2f722a44] %[output:8e1d914b] %[output:252352d3] %[output:4e4a73ac] %[output:728ab3eb] %[output:86a51fc6] %[output:4d0fa829] %[output:88adf114] %[output:099a1ded] %[output:30bab6c7] %[output:2a0c6db8] %[output:20a254dd] %[output:50d9cfd9] %[output:9e0b424d] %[output:72870f7d] %[output:5cf1f315] %[output:9576152f] %[output:62b2fbcc] %[output:33303251] %[output:3f55b3be] %[output:7a01cd93] %[output:67d0e17a] %[output:0021943b] %[output:66edaf63] %[output:7e4ed1c6] %[output:8cc6e520] %[output:3846d98c] %[output:7d2bbebe] %[output:15b4dd3d] %[output:6306e5b1] %[output:64520361] %[output:098961d5] %[output:562fdbf8] %[output:18c2d3d4] %[output:427299dc] %[output:9510cba4] %[output:92051fec] %[output:816e2d1e] %[output:43553757] %[output:3ee3924a] %[output:4b93c467] %[output:739da980] %[output:6b95bf4f] %[output:684c8e38] %[output:02b1f6ba] %[output:42fadee0] %[output:99c9f2e8] %[output:8e420edc] %[output:65b2e8e5] %[output:6b31701a] %[output:069cd19d] %[output:19279f5f] %[output:3899b639] %[output:5ef5708e] %[output:4035668f] %[output:937ce311] %[output:71712dad] %[output:9b3c3ba7] %[output:89346796] %[output:63a34adc] %[output:749b2a42] %[output:5f6399b4] %[output:2eebcda9] %[output:13a7fe4a] %[output:9f81c285] %[output:2e9bb933] %[output:3023cbaf] %[output:0382a39c] %[output:86736042] %[output:754261a0] %[output:3c2894f0] %[output:9cfeae8c] %[output:7cd730e0] %[output:57507cdb] %[output:0ba69a76] %[output:3f13e7e9] %[output:0410b5f9] %[output:08cf74c0] %[output:4ced3565] %[output:6ad20850] %[output:335b447b] %[output:1a998426] %[output:2377e347] %[output:82ef6dca] %[output:15328d74] %[output:3591f940] %[output:0acfdecd] %[output:4f5eb42d] %[output:95dd8ada] %[output:578b11fe] %[output:05e00723] %[output:59bd3119] %[output:1f1e7b81] %[output:4fd7c310] %[output:7b8c1eb8] %[output:3aac5d3e] %[output:4b9e6449] %[output:64a2c3b5] %[output:3bbf7f40] %[output:33fc3314] %[output:9868613d] %[output:57d0fecc] %[output:150c1575] %[output:20e05562] %[output:64f5900f] %[output:4dd98704] %[output:7660a737] %[output:219075e7] %[output:5dc52686] %[output:26d5939c] %[output:3e4eb860] %[output:3643c075] %[output:3b905bda] %[output:67943cfc] %[output:3e94c21a] %[output:3b77d80f] %[output:4b4ac8e0] %[output:13bd8c77] %[output:504cdae5] %[output:505dd88c] %[output:4e845244] %[output:2fd953f6] %[output:9461a51c] %[output:94ebe730] %[output:58e3b68a] %[output:6aa4a2c3] %[output:26e345bc] %[output:33e2cf78] %[output:4279a0fc] %[output:2f79f068] %[output:9beaa9ce] %[output:2dd1622d] %[output:73b7c4c0] %[output:7431ac36] %[output:9e50e188] %[output:43602835] %[output:87519db6] %[output:5ab73757] %[output:48b9dd62] %[output:1ba0f3ef] %[output:879341e6] %[output:1dc3ed31] %[output:75b0cc24] %[output:6d6c0100] %[output:74ca70f5] %[output:20758137] %[output:1edc50ef] %[output:4a8370e5] %[output:02e7d3bb] %[output:29cc1eef] %[output:77891ca8] %[output:494d5850] %[output:6be6ae6b] %[output:31b1d45d] %[output:480895e1] %[output:4b3fd063] %[output:2e36b3ae] %[output:53b5e4db] %[output:2e19392e] %[output:3282c06d] %[output:77514a71] %[output:7c22ceae] %[output:965f715d] %[output:02d0fc2b] %[output:0019249f] %[output:09fc8759] %[output:1ffe2a8b] %[output:471f2acf] %[output:908331e7] %[output:5b7caa55] %[output:9f5df17a] %[output:295d82d7] %[output:76d09c84] %[output:07cf3a47] %[output:262a2c1c] %[output:00132093] %[output:11c4ccc7] %[output:7ba0bc17] %[output:29672a8c] %[output:9be00ce5] %[output:90568965] %[output:1eefa1ba] %[output:4e59b7df] %[output:924f1716] %[output:25e020f9] %[output:6b539251] %[output:81adc9b1] %[output:1bf68097] %[output:50ff7953] %[output:0d885176] %[output:45a7c49b] %[output:6a12a774] %[output:1107f73b] %[output:6b696751] %[output:61834e81] %[output:961962a3] %[output:3ca7a8ab] %[output:3e30de32] %[output:4ab2f3d6] %[output:7a8b6e53] %[output:8634473d] %[output:62ed5db5] %[output:457e710c] %[output:202cd29e] %[output:7e3845e1] %[output:615dfdc5] %[output:114bfe4a] %[output:7d07aa12] %[output:206b1b38] %[output:9d4a9d0e] %[output:8aafc53f] %[output:01112f2a] %[output:9b8315c9] %[output:28e54ab4] %[output:54269859] %[output:36dcab1a] %[output:4db0c1d4] %[output:75150f17] %[output:46cc618f] %[output:9b22a5fd] %[output:4b215ea2] %[output:65954ef4] %[output:84696c3e] %[output:4d8df399] %[output:1d6e1993] %[output:98bd0d43] %[output:8b2783bb] %[output:5305119f] %[output:00296ee4] %[output:67e07b59] %[output:6c798c69] %[output:00952a2f] %[output:05cfe2bb] %[output:1a8fcb23] %[output:020a0d58] %[output:5ee9e93d] %[output:138ebb69] %[output:49dc483d] %[output:070a70ce] %[output:0c14bd93] %[output:153fe9eb] %[output:27a9c215] %[output:1d3485f6] %[output:5e183f1c] %[output:1e218a32] %[output:08edcc72] %[output:9655e157] %[output:84a45fc9] %[output:261e091b] %[output:83d21a4e] %[output:1e5a52b8] %[output:536c91a1] %[output:86c3d6d2] %[output:9b1d3c7e] %[output:9010dc93] %[output:98166eec] %[output:0fc1b214] %[output:28cb1378] %[output:652ec4dd] %[output:2d2e4fa9] %[output:30da4956] %[output:90ba0939] %[output:6b5b9a71] %[output:42432ec4] %[output:408b8c3e] %[output:9b5f5449] %[output:2c231b59] %[output:585b3052] %[output:9f32ada1] %[output:10598cda] %[output:27ad3c57] %[output:4b76b391] %[output:2b4ee3b9] %[output:51cecf91] %[output:9124cde0] %[output:453e0cf8] %[output:37f88bad] %[output:9ac8242d] %[output:57bfade3] %[output:75f1e1eb] %[output:081a4353] %[output:8df238e9] %[output:44a27886] %[output:17958de5] %[output:419f053f] %[output:121750d6] %[output:5eceabc5] %[output:8ed2befe] %[output:6fb6cc70] %[output:67719cd5] %[output:6b200e14] %[output:7e15b8ef] %[output:13afe7bc] %[output:756a6aef] %[output:6a934c57] %[output:4639e0ad] %[output:850cec74] %[output:7a9bd2ce] %[output:31d0fd4e] %[output:8ea04630] %[output:0edc7745] %[output:8082e298] %[output:1e95e7ad] %[output:7e30a983] %[output:611df1a3] %[output:61208dc8] %[output:7c27ca15] %[output:6e1180a8] %[output:4bebfc6e] %[output:3c8ff5f2] %[output:35ca86b1] %[output:79cef4e4] %[output:122a0020] %[output:5c06a6e1] %[output:4dd80d3e] %[output:1ba4f1e7] %[output:257dc720] %[output:1f58c26c] %[output:4bc35aed] %[output:997cc351] %[output:8ff7e665] %[output:37db2284] %[output:15614607] %[output:92abafaa] %[output:9c0d65a7] %[output:10080cbc] %[output:87162b37] %[output:310d532f] %[output:84a44f5f] %[output:337aca69] %[output:29cc3dd7] %[output:956748ac] %[output:3c081d86] %[output:211b5908] %[output:2b406670] %[output:41a06020] %[output:50996e82] %[output:4cef8863] %[output:997e6a31] %[output:97795b23] %[output:6847c07d] %[output:0bcdf485] %[output:4c085ef3] %[output:3ac5dce6] %[output:7ce4b2a3] %[output:10df044e] %[output:3ed7a385] %[output:5a3eafbd] %[output:7fbad148] %[output:7cb2c4d3] %[output:16be243b] %[output:53827284] %[output:9f536856] %[output:31938356]
 
 writetable(CPR_result_MK,'CPR_res_MK_present_10y.txt'); %, 'delimiter',',' )
@@ -226,6 +227,26 @@ writetable(CPR_result_LMSlin,'CPR_res_LMSlin.txt');
 plot_10y_in_two(CPR_result_MK, CPR_st,'y'); %[output:0ce42da7] %[output:92cc90ad]
 %%
  timetable_to_netcdf(CPR_tr,'CPR_tr_def.nc');
+%%
+% test without 2005 and 2006 for scat and bscat
+CPR_tr2=CPR_tr;
+names2=fieldnames(CPR_tr2);
+P=timerange('2005-01-01','2007-01-01');
+% for i=1:numel(names2)-3
+%     CPR_tr2.(names2{i})(P)=NaN;
+% end
+CPR_tr2.BsG1_S11(P)=NaN;
+CPR_tr2.BsG0_S11(P)=NaN;
+CPR_tr2.BbsG1_S11(P)=NaN;
+CPR_tr2.BbsG0_S11(P)=NaN;
+
+
+[CPR_result_MK2,CPR_result_LMSlog2,CPR_result_LMSlin2]=all_trend_STN(CPR_tr2,CPR_st); %[output:45a53f8b] %[output:59739c5e] %[output:91729c2f] %[output:22a9cfe4] %[output:6c634609] %[output:083499f1] %[output:479e888d] %[output:587f63e6] %[output:8e086f7a] %[output:199b7c12] %[output:08a78380] %[output:54438377] %[output:855a3346] %[output:8e6f2c4c] %[output:339da60b] %[output:6c4d9018] %[output:1147d50b] %[output:9bc52450] %[output:28b35afb] %[output:03bcdcea] %[output:1aa4bc36] %[output:87cacf66] %[output:4fadb7cd] %[output:03938ddd] %[output:5e094782] %[output:18e85322] %[output:23695742] %[output:18eac2ee] %[output:42b535c2] %[output:27280efc] %[output:69d2ee44] %[output:1e6df89f] %[output:1f6772c9] %[output:208e9ef7] %[output:9b9ffec7] %[output:2be44f73] %[output:72ebe387] %[output:2c124c72] %[output:1a5c3427] %[output:13f790d8] %[output:5988e30d] %[output:1dfabdca] %[output:83bafc84] %[output:7a1df320] %[output:9455cb0b] %[output:9f71fd18] %[output:95ace6d9] %[output:367e04a8] %[output:9dd0de86] %[output:62a515cd] %[output:8dfabb5c] %[output:5ce320ef] %[output:68b0c498] %[output:3ac8478c] %[output:431f9ecf] %[output:72381a93] %[output:193d8775] %[output:5bd77d40] %[output:81b191b0] %[output:95631a25] %[output:4d245fa5] %[output:27dc56f5] %[output:21bc3fd7] %[output:8c0ae143] %[output:49dd0db4] %[output:1c77161d] %[output:59874d47] %[output:72bed0ea] %[output:0b5cf098] %[output:320e3668] %[output:5474eab6] %[output:7447bd0b] %[output:96f23542] %[output:5867bc68] %[output:2e46860e] %[output:874292f8] %[output:5b70878b] %[output:14caf929] %[output:1a2e8307] %[output:09479442] %[output:54dece14] %[output:0aade356] %[output:8c76d3f9] %[output:74299be8] %[output:8df039b8] %[output:04a5d117] %[output:00c80d87] %[output:0e9fa80e] %[output:2941ea5d] %[output:47f09227] %[output:3c76053a] %[output:7f7c601b] %[output:69e5a872] %[output:43464b64] %[output:7b71bfa2] %[output:453b3c35] %[output:9d0e07f6] %[output:40bbb826] %[output:95f6e3eb] %[output:2ee9d75d] %[output:69fbf66e] %[output:78ce4f7d] %[output:4edd1235] %[output:65133b53] %[output:391b758d] %[output:78659dde] %[output:2532cd63] %[output:9805c077] %[output:92cc7657] %[output:57889960] %[output:2d7f8eec] %[output:58854431] %[output:5a663c51] %[output:0b2c6cd4] %[output:1f856c39] %[output:46d0bada] %[output:03eb34f8] %[output:69f9215e] %[output:07874f07] %[output:2708ea62] %[output:978c62b3] %[output:36e81731] %[output:02fb511f] %[output:7b0100a7] %[output:8a6820d5] %[output:58272294] %[output:7e2a0ab5] %[output:85918f04] %[output:10a72749] %[output:7b15073f] %[output:1106b4c0] %[output:9d9fa658] %[output:62778baf] %[output:9a5389fa] %[output:99d85008] %[output:9edbffb5] %[output:9e499061] %[output:35574b3e] %[output:5184ac04] %[output:3d97eaa3] %[output:010df135] %[output:152b44ae] %[output:9fa2899e] %[output:57059aad] %[output:12105de8] %[output:3467cd1a] %[output:2a704be6] %[output:6a9e2a2a] %[output:63455127] %[output:7a31ee08] %[output:1d7cf3d5] %[output:0703dac5] %[output:31382f84] %[output:13cf2045] %[output:8a174b9b] %[output:49823d93] %[output:7906073b] %[output:166b9378] %[output:6924fc62] %[output:81674348] %[output:2c45bfe2] %[output:8bf69359] %[output:20ddbdac] %[output:04b90a94] %[output:04b1c1c8] %[output:9c93d7d7] %[output:0ea597e7] %[output:0133ec9f] %[output:5555e9b7] %[output:6095bc83] %[output:7f1fd79f] %[output:1b7268a5] %[output:37545e43] %[output:326d4b71] %[output:65e88e3e] %[output:192dd573] %[output:84ceb633] %[output:6a3f1d25] %[output:544260f4] %[output:584dc2bf] %[output:280f9217] %[output:50bd5849] %[output:7ab12615] %[output:05cee737] %[output:8686a079] %[output:14e056b1] %[output:91d4980f] %[output:085f577a] %[output:59d65a8b] %[output:66720ee8] %[output:731bf8fb] %[output:25928712] %[output:21927b4c] %[output:87b283d9] %[output:921fb3db] %[output:44a4dc80] %[output:67d94c17] %[output:200e4628] %[output:8b03588e] %[output:04dbac57] %[output:9098816e] %[output:4b550cba] %[output:4d2cbaee] %[output:988df710] %[output:85af6e61] %[output:45a9ea21] %[output:7fbec69b] %[output:6e9176a9] %[output:27afd4eb] %[output:9e538f07] %[output:60a69730] %[output:82833fde] %[output:55ad6527] %[output:3273236d] %[output:19ec3b8c] %[output:225f4691] %[output:3dca5622] %[output:563e0e1d] %[output:5c3fa46d] %[output:9fd91894] %[output:7e9470c2] %[output:226490d2] %[output:0d0b3a65] %[output:3ce6063b] %[output:58ca5a59] %[output:1e984fba] %[output:7c49e9c4] %[output:344167bb] %[output:381a4113] %[output:083eb269] %[output:1dc7e303] %[output:7786621c] %[output:4b5e3f8a] %[output:837c9ac5] %[output:0c361041] %[output:1870e3ac] %[output:83e02823] %[output:0cf2e0db] %[output:95b45b34] %[output:884541a1] %[output:6cfa7376] %[output:4820e073] %[output:0c9b6ac0] %[output:9b2a9e06] %[output:517f3601] %[output:5a38cab8] %[output:2287998b] %[output:95344a3b] %[output:0c4f5408] %[output:55aec4a3] %[output:4fcfad4d] %[output:01d64396] %[output:0cee0856] %[output:208b6cba] %[output:50892d93] %[output:237f0136] %[output:113603e9] %[output:9f7d146a] %[output:83d0528b] %[output:718facee] %[output:6c4da366] %[output:5b546b75] %[output:3286328c] %[output:460a188e] %[output:4b7be9e2] %[output:7244aee7] %[output:2f192bd2] %[output:9237a818] %[output:6cb7ac92] %[output:1971bdc4] %[output:65e6d2f3] %[output:1570aac1] %[output:7201946a] %[output:65144a0d] %[output:969820e2] %[output:0346007c] %[output:17f3bc8c] %[output:435cc929] %[output:6569c20b] %[output:8c2fdba1] %[output:19f0a6f3] %[output:00a2c548] %[output:4e8989bc] %[output:5188051c] %[output:5f481d05] %[output:956704ea] %[output:0051fd2c] %[output:4d30b9b0] %[output:86ec9e13] %[output:6cd6bc32] %[output:57efb8c3] %[output:6809c177] %[output:27dd86eb] %[output:7b4c5ab5] %[output:74cc4c76] %[output:4d5293ca] %[output:89971aad] %[output:73274a73] %[output:9e0e8701] %[output:449a8261] %[output:9057b282] %[output:791e0e2e] %[output:57a8cc19] %[output:1fa9a4e6] %[output:8eb9ef5c] %[output:598a2052] %[output:9cd6e240] %[output:80552c50] %[output:8d2dde67] %[output:79d4ac5a] %[output:77917ad9] %[output:6a719ad7] %[output:48d2117d] %[output:40d435a7] %[output:6a1b2137] %[output:529372b1] %[output:6895adce] %[output:13ae1b3b] %[output:2195fb2b] %[output:4112539a] %[output:2c3a8fb2] %[output:5027fbb1] %[output:93217cfd] %[output:57caa54c] %[output:74b16fbd] %[output:02a6a0b9] %[output:13da00fb] %[output:1fb94855] %[output:4e561079] %[output:86534508] %[output:9779c5dc] %[output:0b687f32] %[output:70d78955] %[output:0f0e951d] %[output:3c56de57] %[output:62fb3ffa] %[output:1770689e] %[output:72bf296d] %[output:063fd7c7] %[output:6df353d6] %[output:04412776] %[output:7190beef] %[output:3c4bb596] %[output:7d8b37dd] %[output:07140913] %[output:126dbe6c] %[output:71e89d32] %[output:0abbae8d] %[output:9f2a2db0] %[output:6f38a271] %[output:9bd578fc] %[output:9444804f] %[output:1b457aff] %[output:4975eff4] %[output:8e65b473] %[output:6d8d6c25] %[output:9fa01494] %[output:8d6472ab] %[output:60e9098f] %[output:338ab20d] %[output:55ce750f] %[output:5a17e742] %[output:96ec5355] %[output:7c87d14f] %[output:13e7f357] %[output:92a6cf70] %[output:9c6faa88] %[output:46277346] %[output:3af85352] %[output:579d4f70] %[output:3476dd0b] %[output:4616fccd] %[output:50ea58f3] %[output:870f7766] %[output:5a273a40] %[output:205831ba] %[output:7b6efbaf] %[output:67643ab6] %[output:1aa6f5c4] %[output:94568ea6] %[output:678aa97b] %[output:26a6c6d8] %[output:4a54701f] %[output:44776088] %[output:0cd57880] %[output:0afb05dd] %[output:9290c1b1] %[output:78c42d7d] %[output:5490642e] %[output:1eaa8c5e] %[output:55d222c6] %[output:61733d6e] %[output:2312cbe8] %[output:84fc98e8] %[output:18479baa] %[output:6e2a4df7] %[output:434e5545] %[output:1be53bf1] %[output:80937918] %[output:3808a69c] %[output:429a8c16] %[output:5d4d0c42] %[output:4c4391da] %[output:5610df22] %[output:6f51c83d] %[output:94331187] %[output:0fde97ce] %[output:6a4d8ed7] %[output:94c4eaad] %[output:905470c1] %[output:2aa71b20] %[output:4bd40256] %[output:85184747] %[output:069eb311] %[output:6634cab8] %[output:6caea0f8] %[output:20ad8420] %[output:69a6ec3c] %[output:0cdebf70] %[output:6b3845dd] %[output:4fc477b6] %[output:82e3bed5] %[output:8575442a] %[output:59d01972] %[output:0a3949df] %[output:5ec09cbc] %[output:031e535a] %[output:356a7812] %[output:557f5cbf] %[output:3ec5fb17] %[output:918b74a5] %[output:45a26d48] %[output:3be25d4a] %[output:4c53aeac] %[output:4b2fd17c] %[output:54258b43] %[output:7e3c7c63] %[output:9b837cee] %[output:7c6a3012] %[output:2f940d1b] %[output:2079fd8c] %[output:05701c29] %[output:3a5a4700] %[output:97edc605] %[output:23eea141] %[output:08fac5c2] %[output:0089b693] %[output:271e07ef] %[output:0a88b408] %[output:8b7ed940] %[output:91f4a023] %[output:8c7dbe14] %[output:991f57f6] %[output:9e02392e] %[output:827fd414] %[output:7c2a15b0] %[output:9af53039] %[output:9a5a0489] %[output:7da52a05] %[output:73d730a6] %[output:1b4ef47f] %[output:9c8f3784] %[output:83133daf] %[output:9b69019a] %[output:8313151f] %[output:0b9d68cd] %[output:0780e123] %[output:1f3c959b] %[output:3eb1d5a5] %[output:2c4b81a1] %[output:9502b034] %[output:4027a37e] %[output:4a81d708] %[output:61d4e8e4] %[output:48136938] %[output:21c869f4]
+
+% writetable(CPR_result_MK,'CPR_res_MK_present_10y.txt'); %, 'delimiter',',' )
+% writetable(CPR_result_LMSlog,'CPR_res_LMSlog.txt'); 
+% writetable(CPR_result_LMSlin,'CPR_res_LMSlin.txt'); 
+ plot_10y_in_two(CPR_result_MK2, CPR_st,'y'); %[output:5103ba3c] %[output:63c2c034]
 
 %[appendix]{"version":"1.0"}
 %---
@@ -2244,4 +2265,1438 @@ plot_10y_in_two(CPR_result_MK, CPR_st,'y'); %[output:0ce42da7] %[output:92cc90ad
 %---
 %[output:92cc90ad]
 %   data: {"dataType":"image","outputData":{"dataUri":"data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAjAAAAFRCAYAAABqsZcNAAAAAXNSR0IArs4c6QAAD9BJREFUeF7t1kENAAAMArHh3\/R0XNIpIB0Pdo4AAQIECBAgEBNYLK+4BAgQIECAAIEzYJSAAAECBAgQyAkYMLmXCUyAAAECBAgYMDpAgAABAgQI5AQMmNzLBCZAgAABAgQMGB0gQIAAAQIEcgIGTO5lAhMgQIAAAQIGjA4QIECAAAECOQEDJvcygQkQIECAAAEDRgcIECBAgACBnIABk3uZwAQIECBAgIABowMECBAgQIBATsCAyb1MYAIECBAgQMCA0QECBAgQIEAgJ2DA5F4mMAECBAgQIGDA6AABAgQIECCQEzBgci8TmAABAgQIEDBgdIAAAQIECBDICRgwuZcJTIAAAQIECBgwOkCAAAECBAjkBAyY3MsEJkCAAAECBAwYHSBAgAABAgRyAgZM7mUCEyBAgAABAgaMDhAgQIAAAQI5AQMm9zKBCRAgQIAAAQNGBwgQIECAAIGcgAGTe5nABAgQIECAgAGjAwQIECBAgEBOwIDJvUxgAgQIECBAwIDRAQIECBAgQCAnYMDkXiYwAQIECBAgYMDoAAECBAgQIJATMGByLxOYAAECBAgQMGB0gAABAgQIEMgJGDC5lwlMgAABAgQIGDA6QIAAAQIECOQEDJjcywQmQIAAAQIEDBgdIECAAAECBHICBkzuZQITIECAAAECBowOECBAgAABAjkBAyb3MoEJECBAgAABA0YHCBAgQIAAgZyAAZN7mcAECBAgQICAAaMDBAgQIECAQE7AgMm9TGACBAgQIEDAgNEBAgQIECBAICdgwOReJjABAgQIECBgwOgAAQIECBAgkBMwYHIvE5gAAQIECBAwYHSAAAECBAgQyAkYMLmXCUyAAAECBAgYMDpAgAABAgQI5AQMmNzLBCZAgAABAgQMGB0gQIAAAQIEcgIGTO5lAhMgQIAAAQIGjA4QIECAAAECOQEDJvcygQkQIECAAAEDRgcIECBAgACBnIABk3uZwAQIECBAgIABowMECBAgQIBATsCAyb1MYAIECBAgQMCA0QECBAgQIEAgJ2DA5F4mMAECBAgQIGDA6AABAgQIECCQEzBgci8TmAABAgQIEDBgdIAAAQIECBDICRgwuZcJTIAAAQIECBgwOkCAAAECBAjkBAyY3MsEJkCAAAECBAwYHSBAgAABAgRyAgZM7mUCEyBAgAABAgaMDhAgQIAAAQI5AQMm9zKBCRAgQIAAAQNGBwgQIECAAIGcgAGTe5nABAgQIECAgAGjAwQIECBAgEBOwIDJvUxgAgQIECBAwIDRAQIECBAgQCAnYMDkXiYwAQIECBAgYMDoAAECBAgQIJATMGByLxOYAAECBAgQMGB0gAABAgQIEMgJGDC5lwlMgAABAgQIGDA6QIAAAQIECOQEDJjcywQmQIAAAQIEDBgdIECAAAECBHICBkzuZQITIECAAAECBowOECBAgAABAjkBAyb3MoEJECBAgAABA0YHCBAgQIAAgZyAAZN7mcAECBAgQICAAaMDBAgQIECAQE7AgMm9TGACBAgQIEDAgNEBAgQIECBAICdgwOReJjABAgQIECBgwOgAAQIECBAgkBMwYHIvE5gAAQIECBAwYHSAAAECBAgQyAkYMLmXCUyAAAECBAgYMDpAgAABAgQI5AQMmNzLBCZAgAABAgQMGB0gQIAAAQIEcgIGTO5lAhMgQIAAAQIGjA4QIECAAAECOQEDJvcygQkQIECAAAEDRgcIECBAgACBnIABk3uZwAQIECBAgIABowMECBAgQIBATsCAyb1MYAIECBAgQMCA0QECBAgQIEAgJ2DA5F4mMAECBAgQIGDA6AABAgQIECCQEzBgci8TmAABAgQIEDBgdIAAAQIECBDICRgwuZcJTIAAAQIECBgwOkCAAAECBAjkBAyY3MsEJkCAAAECBAwYHSBAgAABAgRyAgZM7mUCEyBAgAABAgaMDhAgQIAAAQI5AQMm9zKBCRAgQIAAAQNGBwgQIECAAIGcgAGTe5nABAgQIECAgAGjAwQIECBAgEBOwIDJvUxgAgQIECBAwIDRAQIECBAgQCAnYMDkXiYwAQIECBAgYMDoAAECBAgQIJATMGByLxOYAAECBAgQMGB0gAABAgQIEMgJGDC5lwlMgAABAgQIGDA6QIAAAQIECOQEDJjcywQmQIAAAQIEDBgdIECAAAECBHICBkzuZQITIECAAAECBowOECBAgAABAjkBAyb3MoEJECBAgAABA0YHCBAgQIAAgZyAAZN7mcAECBAgQICAAaMDBAgQIECAQE7AgMm9TGACBAgQIEDAgNEBAgQIECBAICdgwOReJjABAgQIECBgwOgAAQIECBAgkBMwYHIvE5gAAQIECBAwYHSAAAECBAgQyAkYMLmXCUyAAAECBAgYMDpAgAABAgQI5AQMmNzLBCZAgAABAgQMGB0gQIAAAQIEcgIGTO5lAhMgQIAAAQIGjA4QIECAAAECOQEDJvcygQkQIECAAAEDRgcIECBAgACBnIABk3uZwAQIECBAgIABowMECBAgQIBATsCAyb1MYAIECBAgQMCA0QECBAgQIEAgJ2DA5F4mMAECBAgQIGDA6AABAgQIECCQEzBgci8TmAABAgQIEDBgdIAAAQIECBDICRgwuZcJTIAAAQIECBgwOkCAAAECBAjkBAyY3MsEJkCAAAECBAwYHSBAgAABAgRyAgZM7mUCEyBAgAABAgaMDhAgQIAAAQI5AQMm9zKBCRAgQIAAAQNGBwgQIECAAIGcgAGTe5nABAgQIECAgAGjAwQIECBAgEBOwIDJvUxgAgQIECBAwIDRAQIECBAgQCAnYMDkXiYwAQIECBAgYMDoAAECBAgQIJATMGByLxOYAAECBAgQMGB0gAABAgQIEMgJGDC5lwlMgAABAgQIGDA6QIAAAQIECOQEDJjcywQmQIAAAQIEDBgdIECAAAECBHICBkzuZQITIECAAAECBowOECBAgAABAjkBAyb3MoEJECBAgAABA0YHCBAgQIAAgZyAAZN7mcAECBAgQICAAaMDBAgQIECAQE7AgMm9TGACBAgQIEDAgNEBAgQIECBAICdgwOReJjABAgQIECBgwOgAAQIECBAgkBMwYHIvE5gAAQIECBAwYHSAAAECBAgQyAkYMLmXCUyAAAECBAgYMDpAgAABAgQI5AQMmNzLBCZAgAABAgQMGB0gQIAAAQIEcgIGTO5lAhMgQIAAAQIGjA4QIECAAAECOQEDJvcygQkQIECAAAEDRgcIECBAgACBnIABk3uZwAQIECBAgIABowMECBAgQIBATsCAyb1MYAIECBAgQMCA0QECBAgQIEAgJ2DA5F4mMAECBAgQIGDA6AABAgQIECCQEzBgci8TmAABAgQIEDBgdIAAAQIECBDICRgwuZcJTIAAAQIECBgwOkCAAAECBAjkBAyY3MsEJkCAAAECBAwYHSBAgAABAgRyAgZM7mUCEyBAgAABAgaMDhAgQIAAAQI5AQMm9zKBCRAgQIAAAQNGBwgQIECAAIGcgAGTe5nABAgQIECAgAGjAwQIECBAgEBOwIDJvUxgAgQIECBAwIDRAQIECBAgQCAnYMDkXiYwAQIECBAgYMDoAAECBAgQIJATMGByLxOYAAECBAgQMGB0gAABAgQIEMgJGDC5lwlMgAABAgQIGDA6QIAAAQIECOQEDJjcywQmQIAAAQIEDBgdIECAAAECBHICBkzuZQITIECAAAECBowOECBAgAABAjkBAyb3MoEJECBAgAABA0YHCBAgQIAAgZyAAZN7mcAECBAgQICAAaMDBAgQIECAQE7AgMm9TGACBAgQIEDAgNEBAgQIECBAICdgwOReJjABAgQIECBgwOgAAQIECBAgkBMwYHIvE5gAAQIECBAwYHSAAAECBAgQyAkYMLmXCUyAAAECBAgYMDpAgAABAgQI5AQMmNzLBCZAgAABAgQMGB0gQIAAAQIEcgIGTO5lAhMgQIAAAQIGjA4QIECAAAECOQEDJvcygQkQIECAAAEDRgcIECBAgACBnIABk3uZwAQIECBAgIABowMECBAgQIBATsCAyb1MYAIECBAgQMCA0QECBAgQIEAgJ2DA5F4mMAECBAgQIGDA6AABAgQIECCQEzBgci8TmAABAgQIEDBgdIAAAQIECBDICRgwuZcJTIAAAQIECBgwOkCAAAECBAjkBAyY3MsEJkCAAAECBAwYHSBAgAABAgRyAgZM7mUCEyBAgAABAgaMDhAgQIAAAQI5AQMm9zKBCRAgQIAAAQNGBwgQIECAAIGcgAGTe5nABAgQIECAgAGjAwQIECBAgEBOwIDJvUxgAgQIECBAwIDRAQIECBAgQCAnYMDkXiYwAQIECBAgYMDoAAECBAgQIJATMGByLxOYAAECBAgQMGB0gAABAgQIEMgJGDC5lwlMgAABAgQIGDA6QIAAAQIECOQEDJjcywQmQIAAAQIEDBgdIECAAAECBHICBkzuZQITIECAAAECBowOECBAgAABAjkBAyb3MoEJECBAgAABA0YHCBAgQIAAgZyAAZN7mcAECBAgQICAAaMDBAgQIECAQE7AgMm9TGACBAgQIEDAgNEBAgQIECBAICdgwOReJjABAgQIECBgwOgAAQIECBAgkBMwYHIvE5gAAQIECBAwYHSAAAECBAgQyAkYMLmXCUyAAAECBAgYMDpAgAABAgQI5AQMmNzLBCZAgAABAgQMGB0gQIAAAQIEcgIGTO5lAhMgQIAAAQIGjA4QIECAAAECOQEDJvcygQkQIECAAAEDRgcIECBAgACBnIABk3uZwAQIECBAgIABowMECBAgQIBATsCAyb1MYAIECBAgQMCA0QECBAgQIEAgJ2DA5F4mMAECBAgQIGDA6AABAgQIECCQEzBgci8TmAABAgQIEDBgdIAAAQIECBDICRgwuZcJTIAAAQIECBgwOkCAAAECBAjkBAyY3MsEJkCAAAECBAwYHSBAgAABAgRyAgZM7mUCEyBAgAABAgaMDhAgQIAAAQI5AQMm9zKBCRAgQIAAAQNGBwgQIECAAIGcgAGTe5nABAgQIECAgAGjAwQIECBAgEBOwIDJvUxgAgQIECBAwIDRAQIECBAgQCAnYMDkXiYwAQIECBAgYMDoAAECBAgQIJATMGByLxOYAAECBAgQMGB0gAABAgQIEMgJGDC5lwlMgAABAgQIGDA6QIAAAQIECOQEDJjcywQmQIAAAQIEDBgdIECAAAECBHICBkzuZQITIECAAAECBowOECBAgAABAjkBAyb3MoEJECBAgAABA0YHCBAgQIAAgZyAAZN7mcAECBAgQICAAaMDBAgQIECAQE7AgMm9TGACBAgQIEDAgNEBAgQIECBAICdgwOReJjABAgQIECBgwOgAAQIECBAgkBN4ehMBUnpfq9cAAAAASUVORK5CYII=","height":200,"width":332}}
+%---
+%[output:45a53f8b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:59739c5e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:91729c2f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:22a9cfe4]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:6c634609]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:083499f1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:479e888d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:587f63e6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:8e086f7a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:199b7c12]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:08a78380]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:54438377]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:855a3346]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8e6f2c4c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:339da60b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6c4d9018]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1147d50b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9bc52450]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:28b35afb]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:03bcdcea]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1aa4bc36]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:87cacf66]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4fadb7cd]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:03938ddd]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5e094782]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:18e85322]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:23695742]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:18eac2ee]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:42b535c2]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:27280efc]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:69d2ee44]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1e6df89f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1f6772c9]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:208e9ef7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9b9ffec7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2be44f73]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:72ebe387]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2c124c72]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1a5c3427]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:13f790d8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5988e30d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1dfabdca]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:83bafc84]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7a1df320]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9455cb0b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9f71fd18]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:95ace6d9]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:367e04a8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9dd0de86]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:62a515cd]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8dfabb5c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5ce320ef]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:68b0c498]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3ac8478c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:431f9ecf]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:72381a93]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:193d8775]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5bd77d40]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:81b191b0]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:95631a25]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4d245fa5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:27dc56f5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:21bc3fd7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8c0ae143]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:49dd0db4]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1c77161d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:59874d47]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:72bed0ea]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:0b5cf098]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:320e3668]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5474eab6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7447bd0b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:96f23542]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5867bc68]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2e46860e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:874292f8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:5b70878b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:14caf929]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1a2e8307]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:09479442]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:54dece14]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0aade356]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8c76d3f9]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:74299be8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:8df039b8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:04a5d117]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:00c80d87]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0e9fa80e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:2941ea5d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:47f09227]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3c76053a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7f7c601b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:69e5a872]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:43464b64]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7b71bfa2]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:453b3c35]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9d0e07f6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:40bbb826]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:95f6e3eb]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2ee9d75d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:69fbf66e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:78ce4f7d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4edd1235]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:65133b53]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:391b758d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:78659dde]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2532cd63]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9805c077]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:92cc7657]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:57889960]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2d7f8eec]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:58854431]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5a663c51]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0b2c6cd4]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1f856c39]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:46d0bada]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:03eb34f8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:69f9215e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:07874f07]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:2708ea62]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:978c62b3]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:36e81731]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:02fb511f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:7b0100a7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8a6820d5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:58272294]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7e2a0ab5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:85918f04]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:10a72749]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7b15073f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1106b4c0]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:9d9fa658]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:62778baf]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9a5389fa]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:99d85008]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:9edbffb5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9e499061]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:35574b3e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5184ac04]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:3d97eaa3]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:010df135]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:152b44ae]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9fa2899e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:57059aad]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:12105de8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3467cd1a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2a704be6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:6a9e2a2a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:63455127]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7a31ee08]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1d7cf3d5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:0703dac5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:31382f84]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:13cf2045]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8a174b9b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:49823d93]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7906073b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:166b9378]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6924fc62]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:81674348]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2c45bfe2]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8bf69359]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:20ddbdac]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:04b90a94]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:04b1c1c8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9c93d7d7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0ea597e7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:0133ec9f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5555e9b7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6095bc83]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7f1fd79f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:1b7268a5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:37545e43]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:326d4b71]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:65e88e3e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:192dd573]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:84ceb633]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6a3f1d25]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:544260f4]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:584dc2bf]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:280f9217]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:50bd5849]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7ab12615]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:05cee737]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8686a079]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:14e056b1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:91d4980f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:085f577a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:59d65a8b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:66720ee8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:731bf8fb]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:25928712]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:21927b4c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:87b283d9]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:921fb3db]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:44a4dc80]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:67d94c17]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:200e4628]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8b03588e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:04dbac57]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9098816e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:4b550cba]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4d2cbaee]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:988df710]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:85af6e61]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:45a9ea21]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7fbec69b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6e9176a9]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:27afd4eb]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:9e538f07]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:60a69730]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:82833fde]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:55ad6527]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:3273236d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:19ec3b8c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:225f4691]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3dca5622]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:563e0e1d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5c3fa46d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9fd91894]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7e9470c2]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:226490d2]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0d0b3a65]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3ce6063b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:58ca5a59]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:1e984fba]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7c49e9c4]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:344167bb]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:381a4113]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:083eb269]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1dc7e303]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7786621c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4b5e3f8a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:837c9ac5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0c361041]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1870e3ac]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:83e02823]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:0cf2e0db]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:95b45b34]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:884541a1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:6cfa7376]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:4820e073]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0c9b6ac0]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9b2a9e06]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:517f3601]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:5a38cab8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2287998b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:95344a3b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0c4f5408]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:55aec4a3]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4fcfad4d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:01d64396]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0cee0856]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:208b6cba]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:50892d93]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:237f0136]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:113603e9]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: no s.s. autocorrelation"}}
+%---
+%[output:9f7d146a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:83d0528b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:718facee]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6c4da366]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:5b546b75]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3286328c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:460a188e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4b7be9e2]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:7244aee7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2f192bd2]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9237a818]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6cb7ac92]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:1971bdc4]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:65e6d2f3]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1570aac1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7201946a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:65144a0d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:969820e2]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0346007c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:17f3bc8c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:435cc929]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6569c20b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8c2fdba1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:19f0a6f3]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:00a2c548]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4e8989bc]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5188051c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5f481d05]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:956704ea]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0051fd2c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4d30b9b0]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:86ec9e13]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:6cd6bc32]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:57efb8c3]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6809c177]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:27dd86eb]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:7b4c5ab5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:74cc4c76]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4d5293ca]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:89971aad]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:73274a73]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9e0e8701]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:449a8261]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9057b282]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:791e0e2e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:57a8cc19]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1fa9a4e6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8eb9ef5c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:598a2052]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9cd6e240]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:80552c50]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8d2dde67]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:79d4ac5a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:77917ad9]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6a719ad7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:48d2117d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:40d435a7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6a1b2137]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:529372b1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6895adce]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:13ae1b3b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2195fb2b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4112539a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2c3a8fb2]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:5027fbb1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:93217cfd]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:57caa54c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:74b16fbd]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:02a6a0b9]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:13da00fb]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1fb94855]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4e561079]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:86534508]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9779c5dc]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0b687f32]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:70d78955]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:0f0e951d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3c56de57]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:62fb3ffa]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1770689e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:72bf296d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:063fd7c7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6df353d6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:04412776]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:7190beef]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3c4bb596]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7d8b37dd]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:07140913]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:126dbe6c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:71e89d32]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0abbae8d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9f2a2db0]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:6f38a271]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9bd578fc]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9444804f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1b457aff]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:4975eff4]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8e65b473]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6d8d6c25]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9fa01494]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:8d6472ab]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:60e9098f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:338ab20d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:55ce750f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:5a17e742]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:96ec5355]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7c87d14f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:13e7f357]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:92a6cf70]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9c6faa88]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:46277346]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3af85352]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:579d4f70]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3476dd0b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4616fccd]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:50ea58f3]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:870f7766]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5a273a40]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:205831ba]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7b6efbaf]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:67643ab6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1aa6f5c4]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:94568ea6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:678aa97b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:26a6c6d8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4a54701f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:44776088]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0cd57880]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:0afb05dd]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9290c1b1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:78c42d7d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5490642e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:1eaa8c5e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:55d222c6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:61733d6e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2312cbe8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:84fc98e8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:18479baa]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6e2a4df7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:434e5545]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:1be53bf1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:80937918]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3808a69c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:429a8c16]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:5d4d0c42]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4c4391da]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:5610df22]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6f51c83d]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:94331187]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0fde97ce]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6a4d8ed7]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:94c4eaad]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:905470c1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2aa71b20]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4bd40256]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:85184747]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:069eb311]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6634cab8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6caea0f8]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:20ad8420]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:69a6ec3c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0cdebf70]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:6b3845dd]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4fc477b6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:82e3bed5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8575442a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:59d01972]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0a3949df]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:5ec09cbc]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:031e535a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:356a7812]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:557f5cbf]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:3ec5fb17]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:918b74a5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:45a26d48]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3be25d4a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:4c53aeac]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4b2fd17c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:54258b43]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7e3c7c63]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:9b837cee]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7c6a3012]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2f940d1b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:2079fd8c]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:05701c29]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3a5a4700]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:97edc605]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:23eea141]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:08fac5c2]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0089b693]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:271e07ef]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0a88b408]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:8b7ed940]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:91f4a023]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8c7dbe14]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:991f57f6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:9e02392e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:827fd414]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7c2a15b0]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9af53039]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:9a5a0489]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:7da52a05]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:73d730a6]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1b4ef47f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:9c8f3784]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:83133daf]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9b69019a]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:8313151f]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:0b9d68cd]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:0780e123]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:1f3c959b]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:3eb1d5a5]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:2c4b81a1]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:9502b034]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4027a37e]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: more than a third of data is NaN! autocorrelation is not reliable"}}
+%---
+%[output:4a81d708]
+%   data: {"dataType":"warning","outputData":{"text":"Warning: the trends for the temporal aggregation are not homogeneous"}}
+%---
+%[output:61d4e8e4]
+%   data: {"dataType":"tabular","outputData":{"columnNames":["station","end_time","length_period","granularity","parameter","instrument","MK_seasonality","method","ss","slope","UCL","LCL"],"columns":12,"dataTypes":["cellstr","double","double","cellstr","cellstr","cellstr","cellstr","cellstr","cell","cell","cell","cell"],"header":"195×12 table","name":"CPR_result_MK","rows":195,"type":"table","value":[["'CPR'","2025","10","'daily'","'BbsG1_S11'","'neph'","'y'","'MK'","95","-0.0084","-0.0057","-0.0110"],["'CPR'","2025","10","'daily'","'BbsG1_S11'","'neph'","'MetSea'","'MK'","[95;95;95;-1;95]","[-0.0043;-0.0171;-0.0094;-0.0006;NaN]","[0.0024;-0.0075;0.0004;0.0039;NaN]","[-0.0111;-0.0271;-0.0199;-0.0050;NaN]"],["'CPR'","2025","10","'daily'","'BbsG1_S11'","'neph'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'CPR'","2024","10","'daily'","'BbsG1_S11'","'neph'","'y'","'MK'","95","-0.0077","-0.0052","-0.0102"],["'CPR'","2024","10","'daily'","'BbsG1_S11'","'neph'","'MetSea'","'MK'","[-1;95;-1;95;95]","[-0.0022;-0.0138;-0.0084;-0.0033;NaN]","[0.0040;-0.0049;0.0005;0.0009;NaN]","[-0.0084;-0.0226;-0.0177;-0.0076;NaN]"],["'CPR'","2024","10","'daily'","'BbsG1_S11'","'neph'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'CPR'","2023","10","'daily'","'BbsG1_S11'","'neph'","'y'","'MK'","95","-0.0081","-0.0054","-0.0107"],["'CPR'","2023","10","'daily'","'BbsG1_S11'","'neph'","'MetSea'","'MK'","[-1;95;-1;95;95]","[-0.0030;-0.0135;-0.0105;-0.0049;-0.0077]","[0.0035;-0.0035;-0.0005;-0.0006;-0.0006]","[-0.0096;-0.0235;-0.0209;-0.0092;-0.0153]"],["'CPR'","2023","10","'daily'","'BbsG1_S11'","'neph'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'CPR'","2022","10","'daily'","'BbsG1_S11'","'neph'","'y'","'MK'","95","-0.0079","-0.0051","-0.0107"],["'CPR'","2022","10","'daily'","'BbsG1_S11'","'neph'","'MetSea'","'MK'","[95;95;-1;95;95]","[-0.0092;-0.0094;0.0015;-0.0063;NaN]","[-0.0036;0.0001;0.0123;-0.0018;NaN]","[-0.0151;-0.0187;-0.0092;-0.0110;NaN]"],["'CPR'","2022","10","'daily'","'BbsG1_S11'","'neph'","'month'","'MK'","13×1 double","13×1 double","13×1 double","13×1 double"],["'CPR'","2021","10","'daily'","'BbsG1_S11'","'neph'","'y'","'MK'","95","-0.0087","-0.0086","-0.0089"],["'CPR'","2021","10","'daily'","'BbsG1_S11'","'neph'","'MetSea'","'MK'","[-1;-1;-1;-1;-1]","[0.0004;0.8158;1.4474;-0.0004;0.4081]","[4.3817;7.4405;7.4874;2.2104;5.9111]","[-3.5006;-5.5268;-4.3629;-3.3474;-3.9317]"]]}}
+%---
+%[output:48136938]
+%   data: {"dataType":"tabular","outputData":{"columnNames":["station","end_time","length_period","granularity","parameter","instrument","MK_seasonality","method","significance","ss","slope","UCL","LCL","slopeP","UCLP","LCLP","slopeR","UCLR","LCLR"],"columns":19,"dataTypes":["cellstr","double","double","cellstr","cellstr","cellstr","cellstr","cellstr","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell"],"header":"11×19 table","name":"CPR_result_LMSlog","rows":11,"type":"table","value":[["'CPR'","2025","10","'month'","'BbsG1_S11'","'neph'","'log'","'LMS'","5.7570","95","-0.0664","-0.0434","-0.0895","-5.8710","-3.8314","-7.9107","-0.4854","-0.4851","-0.4857"],["'CPR'","2025","10","'month'","'BbsG0_S11'","'neph'","'log'","'LMS'","2.5819","95","-0.0478","-0.0108","-0.0848","-13.2701","-2.9909","-23.5492","-0.3800","-0.3794","-0.3807"],["'CPR'","2025","10","'month'","'BsG1_S11'","'neph'","'log'","'LMS'","7.0998","95","-0.1021","-0.0734","-0.1309","-13.9929","-10.0512","-17.9347","-0.6399","-0.6396","-0.6402"],["'CPR'","2025","10","'month'","'BsG0_S11'","'neph'","'log'","'LMS'","2.5100","95","-0.0549","-0.0112","-0.0987","-2.1900","-0.4450","-3.9350","-0.4227","-0.4220","-0.4234"],["'CPR'","2025","10","'month'","'BaG1_A12_clap'","'abs'","'log'","'LMS'","1.2163","0","-0.0444","0.0286","-0.1174","-2.0319","1.3093","-5.3731","-0.3586","-0.3573","-0.3599"],["'CPR'","2025","10","'month'","'BaG0_A12_clap'","'abs'","'log'","'LMS'","1.5279","0","-0.0453","0.0140","-0.1046","-2.8372","0.8767","-6.5512","-0.3644","-0.3633","-0.3654"],["'CPR'","2021","10","'month'","'expS_bg_CPR_EXPs0'","'neph'","'log'","'LMS'","6.6205e-04","0","1.3901e-05","0.0420","-0.0420","0.0012","3.7533","-3.7508","1.3902e-04","0.0013","-0.0010"],["'CPR'","2021","10","'month'","'expS_bg_CPR_EXPs1'","'neph'","'log'","'LMS'","0.1445","0","-0.0013","0.0162","-0.0188","-0.2010","2.5801","-2.9820","-0.0126","-0.0121","-0.0130"],["'CPR'","2025","10","'month'","'SSAGO'","'abs+neph'","'log'","'LMS'","1.1609","0","-0.0011","8.1281e-04","-0.0031","-5.9544","4.3037","-16.2126","-0.0112","-0.0111","-0.0112"],["'CPR'","2025","10","'month'","'SSAG1'","'abs+neph'","'log'","'LMS'","1.7070","90","-0.0032","5.5577e-04","-0.0070","-6.0169","1.0328","-13.0667","-0.0319","-0.0318","-0.0320"],["'CPR'","2025","10","'month'","'expA_bg'","'abs'","'log'","'LMS'","2.6613","95","-0.0468","-0.0116","-0.0820","-79.7067","-19.8064","-139.6070","-0.3738","-0.3732","-0.3744"]]}}
+%---
+%[output:21c869f4]
+%   data: {"dataType":"tabular","outputData":{"columnNames":["station","end_time","length_period","granularity","parameter","instrument","MK_seasonality","method","significance","ss","slope","UCL","LCL","slopeP","UCLP","LCLP","slopeR","UCLR","LCLR"],"columns":19,"dataTypes":["cellstr","double","double","cellstr","cellstr","cellstr","cellstr","cellstr","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell","cell"],"header":"11×19 table","name":"CPR_resultLMSlin","rows":11,"type":"table","value":[["'CPR'","2025","10","'month'","'BbsG1_S11'","'neph'","'lin'","'LMS'","7.2411","95","-0.0239","-0.0173","-0.0305","-7.4172","-5.3685","-9.4658","-1.2392","-1.2390","-1.2394"],["'CPR'","2025","10","'month'","'BbsG0_S11'","'neph'","'lin'","'LMS'","3.1376","95","-0.0659","-0.0239","-0.1080","-4.5994","-1.6676","-7.5313","-1.6594","-1.6583","-1.6606"],["'CPR'","2025","10","'month'","'BsG1_S11'","'neph'","'lin'","'LMS'","8.0143","95","-0.2560","-0.1921","-0.3198","-12.3355","-9.2571","-15.4139","-3.5596","-3.5579","-3.5614"],["'CPR'","2025","10","'month'","'BsG0_S11'","'neph'","'lin'","'LMS'","3.2503","95","-0.6975","-0.2683","-1.1268","-5.6763","-2.1835","-9.1691","-7.9755","-7.9637","-7.9872"],["'CPR'","2025","10","'month'","'BaG1_A12_clap'","'abs'","'lin'","'LMS'","1.3390","0","-0.0049","0.0024","-0.0122","-4.3619","2.1535","-10.8772","-1.0491","-1.0489","-1.0493"],["'CPR'","2025","10","'month'","'BaG0_A12_clap'","'abs'","'lin'","'LMS'","0.0755","0","-4.7712e-04","0.0122","-0.0131","-0.2356","6.0049","-6.4761","-1.0048","-1.0044","-1.0051"],["'CPR'","2021","10","'month'","'expS_bg_CPR_EXPs0'","'neph'","'lin'","'LMS'","0.3901","0","-0.0024","0.0098","-0.0146","-0.7308","3.0159","-4.4775","-1.0239","-1.0235","-1.0242"],["'CPR'","2021","10","'month'","'expS_bg_CPR_EXPs1'","'neph'","'lin'","'LMS'","0.1526","0","-0.0021","0.0250","-0.0292","-0.1102","1.3337","-1.5541","-1.0207","-1.0199","-1.0214"],["'CPR'","2025","10","'month'","'SSAGO'","'abs+neph'","'lin'","'LMS'","1.1599","0","-0.0010","7.5795e-04","-0.0029","-0.1066","0.0772","-0.2905","-1.0105","-1.0104","-1.0105"],["'CPR'","2025","10","'month'","'SSAG1'","'abs+neph'","'lin'","'LMS'","1.7097","90","-0.0029","4.9482e-04","-0.0063","-0.3075","0.0522","-0.6672","-1.0291","-1.0290","-1.0292"],["'CPR'","2025","10","'month'","'expA_bg'","'abs'","'lin'","'LMS'","3.8146","95","-0.1038","-0.0494","-0.1582","-9.9813","-4.7481","-15.2145","-2.0379","-2.0364","-2.0394"]]}}
+%---
+%[output:5103ba3c]
+%   data: {"dataType":"image","outputData":{"dataUri":"data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAASUAAACwCAYAAABJu3gzAAAAAXNSR0IArs4c6QAAIABJREFUeF7tXQuQFcXVPibXsESJASQguxsggUQqWgiBsCIRKKUo1E0UMLzUhQISIwRUYJcFFAlPeZRAsJAAwqLhUYGYiKaMWAqRUkxISoyV38oSAVl2MWis+CiWuBX+fL32Td\/ZefTM7bl3Zu7pqlv7uD09p7\/T\/c3p0+dMX3ThwoULxIURYAQYgYggcBGTUkQ0wWIwAoyAQIBJiQcCI8AIRAoBJqVIqYOFYQQYASYlHgOMACMQKQSYlCKljngJc\/78eXr55ZfpiSeeoNdff50++ugjatOmDZWVldHo0aPpuuuuo1atWmV0avfu3VRdXe3Y0W7dutFNN91Ed911F3Xo0CFdz+u6iy++mK655hq6+eabaeTIkXTJJZfEC0yWNo0AkxIPhkAIvP3224Jc\/vjHPzpef+ONN9KSJUt8kYtsrHfv3rRu3ToqLi4W\/\/IiJVWI2267jRYuXEiXXnppoL7xRflFgEkpv\/jH8u7\/+Mc\/aPr06fSHP\/zBU\/4RI0bQokWLqHXr1r7JZdKkSVRVVUWpVMoXKeFGa9eupfLyck\/5uEL0EGBSip5OIi1RU1MTPfzww7RlyxYhZ69evWjmzJn0ne98h77whS\/QBx98QE8++ST97Gc\/I9TFMmrbtm307W9\/uwUpLVu2TCzzZPn444\/p2WefpaVLl4qlIK75+c9\/Tm3bts0gJet1uB7X7t27V1hmuO8PfvAD+ulPfypk4hIvBJiU4qWvvEt76tQpmjhxImH51rNnT0EacoklhQMprF+\/ns6cOSNI5+qrrxbWjnUZ5kQulZWV9NxzzwnCA\/m1a9fOk5TQdm1trZCtvr5eWEnLly9PW2h5B44F0EaASUkbKq4IBA4dOiSc0Cj33XcfTZs2jS666CJtcFTfkElLCRZaTU2N8EOh3H333TR79mxfsml3giuGigCTUqjwJq9xlVSwRMNul5\/ix2Gtkp6f67ADiCUjnOVc4ocAk1L8dJZXiVVy2LFjh9j+91N0yWXgwIG0atUq+spXvtJi2ed2v\/bt29ODDz5It9xyC1tJfhQTobpMShFSRhxECdNSkrFGo0aNErFKaqyRF5lddtllNGfOHHEdLCUu8UWASSm+usuL5C+++CJNnjw5FJ+SW4fsfFHYocMyTe70de\/enVauXCkc5FziiwCTUnx1lxfJT5w4QYgfOn78OIEEsPvWtWvXDFnwNhxEeb\/xxhsEq6dPnz7prXk3R7dfUkJ97PSBlPBBQUQ4ZPr617+eF3z4ptkjwKSUPYYF1YJdnNL8+fOFdYJtf+yCPfXUUyKW6dNPPxXYqIGMpkkJ7eOeM2bMEDuDKNaAzYJSUAI6y6SUACXmugt+IrqRarJ69eq0nycMUkL\/33zzTWHBnT17VpDjmjVrhH+JS\/wQYFKKn84iIbFO7ht25mAxlZaWpmUOi5SwZNy+fbvIeUNxWlpGAjwWwhUBJiUeIIERwFsCnn\/+efrlL39Jr732mliuYecL2fp33nknffe733V9S4BdRLeTMDpkBsc3Ul5eeOEF0cyECRNo7ty56WjywB3lC3OKAJNSTuHmmzECjIAXAkxKXgjx94wAI5BTBJiUcgo334wRYAS8EGBS8kKIv2cEGIGcIsCklFO4+WaMACPghUDiSOncuXMiB2rs2LG+k0W9wOLvGQFGIHwEEkVK\/\/znP0UA3dGjRylIBnv4cPMdGAFGwAuBxJASLCS84Au5VrNmzRLvdvb7Wg0vsPh7RoARCB+BxJCShEpaS1ZSqqurI3xKSkrEhwsjwAhEE4GCICWQEV6NiqhjJG7iw4URYASiiUCiSOnw4cPCwY0yZcoUkWKAgv+PGzdOHFKIDy\/rojkYWSpGAAgkhpSwbEPe09SpU+mBBx4QOVePP\/64OAlDkhI6HFVLCdYcjggCaUZ1eRkHGaHjOMjJMjoTcGJICcSDjHS81\/n+++8Xp6P+5Cc\/EVaRainhb+uRQFF4Pp0+fVosMUGa\/fv3j4JILWSIg4wQOg5yxknGXO9kJ4qUdu7cKc76QkGs0oABA8S5Y6pPKZKznYViBCKKAB6QeMVwLq33giAladKDnLgwAoyAPgL52K1OFCnJ46Rxbj1HdesPPK7JCEQJgcSQknR0yx03nEeP17DC0c2FEWAE4oNAYkgJkKu7bLl2zsVH5SwpIxBtBBJFSnZQq0Tl5\/WrYalNJgzv27dPnACyZcuWFtacKnPnzp1p69at1KNHj7BEsm1XR055oVMUfdgC68qIZf3GjRuFOPl4WOnIqeZt5kvndvrKR4J7okkpiks6vGsaZ6chDQaTBWemYYdQneCIt8IyFESE+rt27bIlrzAnvZec6r3lpM\/1hNeRUa1TW1tLNTU1NG\/ePILfMVdFR05giIJxgfqvvPKK2EnOpZxWPPKV4J5oUpKxS7BGouD8lk8dGaoA+WQYg9Pgw0TKtX\/Mj5zowzPPPEN4aX8uXxejIyPqLFmyhCoqKnJuacoJriMn6qrEpf6eK+K03iefCe6JJyWn2KV8KNtqCquk6eSQz8cA1ZUTT1IcaVRZWUkrVqzICylJIrTDUpKSXLblY\/mmi6UkpurqaoqCmyGfS3MmpRyyk58BCrF0LKkwxNeVE0uOQYMGCd9YrkMwdGSUy48xY8aIJbLOQ8A0njpyWq2pqCzfgEU+\/IWJJ6UoxS7pmvJWc970RPFqT0dO1d+gtpcrv5KOjFZCwFJYWnW52jjQkVP1fUKufMjpNCaYlLxmi8\/v4+joloSEn6oD3GfXs66u45y1+k1y6VOyErfdpoG1Tj4sJR057YhLPkzzHWfHpJT1VGrZQNRil9Tt4fLy8vQOC0gApU+fPjRx4kSqr69Pd8YpdCAEuNJNesmpEmY+to0hqI6Map18bbXryBnVkAAmpTBnGbfNCDACsUAg0T6lWGiAhWQEGIEMBJiUeEAwAoxApBBgUoqUOlgYRoARYFLiMcAIMAKRQoBJKVLqYGEYAUaASYnHACPACEQKASalSKmDhWEEGAEmJR4DjAAjECkEmJQipQ4WhhFgBJiUeAwwAoxApBBgUoqUOlgYRoARYFLiMcAIMAKRQoBJKVLqYGEYAUaASYnHACPACEQKASalSKmDhWEEGAEmJXUMnDjR\/FfXrjwyGAFGIE8IMCkB+AMHiBYubP4pC4hp61aiwYOzUg3OeGvmOSa6rIDkiwsGASalIUMyyciqepDSSy\/5GxBo8zMykqSUQUwgKL9t+pPAV+0wDMQw2vTVKa7siEDUdZMoUvJ9RDcsIxCIVwGB+LGYunVLk5Jt0yCl48e97hrq9wpvSv7MWLkG4U3Tbart2YGRrYxRbTPsfktSUj0VQbAMa4AmhpQCnVziZSVJ1CdMaF7KaZQDBw5Q1yFDyG2xhgXdiZdeosF+iE7j3n6qhMGbpts03R7wiUObcZDRz1jzWzcxpOR1RHddXR3h06lTJ\/FJ1dVRqkcPbbwaz53Tqjt8+HDaCmJyqQ1Smj9+PG3evFmrTdOVDh1K0dChKc9m9+9vooEDmzzroUIYbfbsWZRhxVkFKSlpotpaPfnktXFo07SM2egmlUoRPrksiSIlpyO6QUalpaW5xJXvxQgkBoELFy7ktC8FQUqwoq699tqcAss3YwSSggCTUkBNui3f8N2IESNEyzjYER+UK3fvpq6q18\/h3ie6dqW3Ro\/Wkgwnm8L75LV8m\/jfwxSrqqq02lQrvfvuu\/S73\/2Ohg0bRh07dvR9fVNTCa1efZX2dePHv0BYJrkV0236ba+q6jnP\/sShzSjIaNV39+7dafLkyZ74mqyQGEvJzdGN5dvs2bPptddey8Cuf2Mj7WxocMWzLpWi2R060GtFRVq4NzQ00P81NnqSUs+iIrriiiu02jRd6fjxt7Wb7Nbta1p1TbaJyXnq1O+17otKpaXXUypV50mcUW8zjH4DlGx0M2PGDMInlyUxpATQ3I7olo5uK7hl1dXOcUqfBTwe3rlTWyfHjh2jkjvvdCUlBFI+uWgR4SmUj1JdXZYRJ+okAzYHly07rCWiiTZPnz4tNiNQ5szpr3VfVFq+PPNh43RhHNoMQ8bHHutvu2EAEsRHFjt9l5SUED65LIkipcDAOUV0L1hAhHAAn2Xbtm00cSIWaC0LCGnChAm0AG3nqeiEZ\/kNaM+2TSdrNk8QFcRt+\/fvT3v2rBTE5FffYQLEpGRFFz4mAykhiFdauHAh4acsICSQEUgp32XbNiIH3hTdh4h+eTObNqWVu3LlSiouLs43PIm\/P1wZa9eupYaGHdSpU1kgfYcFEpNSWMgq7SLVJIq5b4YNRNHjoG1KUtqxYweVlZXlQCuFfQuJd6tWO6iqqpmUolIKgpR2795N1fAdfbb7tmXLFmrXrl2GD2rZsmU0WtlhO3fuHM2ZM4fGjh2bniS1tbViWVZfX0\/l5eW0fPlyat26tTFdmpJTbedHP\/qR1i6froHoR8a33mqkDRuqaN++fQIjVRZrSlCXLl1o3LhxZJqU0K+amuasH1iAFRVGDGFbnavjQ1bw6g82aCZNmkRHjx5tMT7V9nT0CEwPHjyYoW\/sBg8aNKgF0Uf5IZB4UoJily5dSqtXrxZEBCWBVCorK2n+\/Pk0d+5cMRjUOupAkYNK3d3r0aOHaMdO2UEZypScaAd9W7FiBbVv314MeIQemLA+\/Mq4f\/9+gpWI+0tMx4wZQ0OHDqWZM2dmYA9CwsTzmsS6+Eoyeuihllfgf36Xpjr3BT4I15g2bZqojr9rampo3rx5tg8v65jCNSALBAE\/+OCD9Mgjj1BFRQXpjDf5sJDkJR+qeCDYYcqkpKPRHNWRSkfc0po1awhWE6wdaRUhhmndunU0atQomjVrVnpC2z2FwhQ5qJzqQAcpycmPgW26eMloJUIQOZaxsIrwu4o9cF+8eLExUsKbaOwISWLgI51RGzY7UsL\/brrppgyrHH1F30HaKKqFLm8GPW7atImmT58uxiewPnnypGPd119\/nb74xS+mLSVYXvj7V7\/6FVtK2hrMU0V1YjilpUA0+WSXVoacgO+8844wtcNYvqmQBJVTlR2\/y6VqGHDryihlkgT5\/vvvC2sAy18UPBCQj4hJaMJSgpWEpFav4vflD17t2S3fpOWyfv16EfCqPhxUa1u1zkFacPjv3bs3g5SwNMPDElYRtunPnj1L99xzT9oK4+Wbl4Yi+D2UKZcTkmTUiTFgwID0k8hKSrh2165dGU93tb7J7mYjpxrZDplMLt\/UPvqR0eqfs8PeSkogFo1ge1vY4UPCTqBXgbUEH1OQAv+UdZPWaimh30uWLBFLMBTpj3SzlHANLPWRI0e2ICVYSpdeeqkg8D59+gg3RJs2behLX\/qSaJ9JKYgm83iNfKpLU9nrrQJOlpJ0bqM9lCCpIm4wZCunSha4Txhy+pHRyW\/itXzzWn7lcSiJW9v5pexICQQzZcoU4c+UBTpCUX1r0oKSfjssZTds2NDCp9S7d296\/vnn6ZlnnqG+ffvSHXfcwZZSvgdDkPvbOaW93r9kJSW1PkxnLDlMW0om5LQjW5Ny+pERukKsFmKz1Elph73V0R1XS0laQ3KcyuUocNu4caP4t7SUgInf3bdDhw6J62EhvfDCC3TZZZdRv3792FIKQgz5ukbdepYySH8QfEOYDChWX4aVlKR5LOvrbNH66bNJOYOEBOjI6ldGdSLK9mXohTUlCN+bCgnQiS7H\/Uz7lHQwzLbO3\/72N9q+fTu1bduWzp8\/T3fffXcG4eu2z7tvukhxvYJFwPQk8XqpaBi7b3FSnmm8TfY98XFKJsHitsJDIIxJ4uSXCitOKTx0zLccBt6mpGRSMoUkt5MVAmFNEmtE96BB\/s6AyKpTEb44LLxNdJlJyQSK3EbWCER5kmTduQg2EGW8mZQiOGAKUaQoT5Ik6iPKeDMpJXHExbBPpicJduAOHnQGIoxlnOmEXCm9bp4lB0\/GcOCzyNFFwDQpeQVfhuHsNpmQq2YaOCXVqtrkhNzojm2WLKYIJJWUgibkQo1eSbVS1Yip44TcmA58Fju6CFhJKZuIbvTSK\/8tm7w3tO+U+2aN6A6akKsmUqvLt7\/\/\/e+ckBvdYcySJQkBKyl5Lb\/y3Xfd3LegCblqvpxKSs8++ywn5OZb+Xz\/wkAgKZaS+pI3mfEfJCFXvpQQ2ldJCaklnJBbGHOCe5lnBJLiUzKZkGu3+8YJuXkeqHz7wkEgCaSUC21xQm4uUOZ7MALKQaIm3jwJQPMRpxQnRZp+CJjsOwdPmkST2wqMQJQnSeBORfjCKOPNpBThgVNIokV5kiRRD1HGm0lJHXHypdAGTsiVzeKd4ChRPIwySpNNTpIZM2YQjpPmEi4Cp0+fptmzZxs5qMG0pExK0gGBwBjliO1sD1d3OrZ769atNHjwYNN6jH17dXV1YpLgOGkuuUEA5I9TU\/B65ygVJiWvVxSCQPDeVB8F76V+yOXQMRDThAidkxyCgegDrf9VBTHhwyU3CICMokZI6HmiSEl977P1GG5bNYfwMmdYSOA5oq4uI+vEZ++Hzp\/FBBklGalHGcmVK3765OKM\/pomOlPtqf22U1C2\/TZBJ3GQ0UQ\/ndpIDCl5nU5iC4CXlSQv8vFC5yFDhtCBA1s9SWnChIUEiylfBYc1up2rhsl5\/Lg\/6UwTnen20Juw+22C6OIgo7+R4a92YkjJ7mihsWPHkjw6Wi4NcJAfPqm6Okr5OMq68dw5T2Rxj+bzuzCb3S0lom6ENIR8lEOHUjR0aMrz1vv3N9HAgU2e9WSFnj2LXImupKSJamvz1x7kNC1jGG1GScZUKkX45LIkipScjuEGWZSWluYSV74XI5AYBC5cuJDTvhQEKcGKuvbaa3MKLN+MEUgKAkxKATXptnzDdyNGjBAt33DDDeKDcvmjj9KlR4543vHjvn3pvalTPeuhwqOPPkpHjqCu+\/Ktb99Haapmm+qN3333XUIm+rBhw6hjx45aMqmVzpwpourqTtrXLV58moqLP3Wt77fNrVubY7eciun25H0eeKCE6uq8lyJ9+35MU6e+p4WR6TZNt4dOZNPml7\/8Zbr11lu1sDBVKTGWkpujW92VAyHdeOONAr9LjhyhW1atcsWyLpWi1++9lz7p21cL8yNHjtCqVe6klErV0b33rhVnwfstZ86cobVr19L48ePpqquu8nu5qD9mzGjt63btaj733q00NRXTHXcM9KqW\/n7Vqr0E\/5JTMd0e7uO3zTD67dVmFGX81re+FXicaQ8IS8XEkBL6pZKPmtjpFpi3o6GByhobbfEDIaFc79MfderU76mpyTkgDaRUWnp9UJ1lfV1Dww5qbCzzbKeo6DBdcUXzseZe5fjxt72qpL\/v1u1rnnUho27RldFPmx06VBL05FVMt2m6Pcjv1CbGqHWcYlyq\/UaEPT65LIkiJTfg3ALzSo4do5ItW1pGdC9YQIevvNK3Pqqry5QYoP8tVdRUk507D\/tu19QFx46V0J13ukfxIiRg0aI66t7de2JCLvRZDYh3khWxqNOm7aU9e\/Zw9LYphQZsBxHde\/aszCCmV1\/NHJf5CLAsGFLS1huCdwzmvuG+yH+LWu7btm1EEyfao4LuIzRrwQJt1AQhNQeNOhe0i9AsWGDjxo0TKQ7FxcX6N+GaxhBAOg\/cAKrVHCB5wZg8akNMSqHAGo9GQSR2KX8goyBZMLpEF+UM9XhoLnsppQ4kKckHRhTSMpmUstdvIlowZSDqEF1YpIQ+4BQT2ZeKCuNGb1rXbgdP4gy2Ll26pAN3vQaIPLNN1lNTpPB+7o0bN1Lnzp1FBkBzcK59QTCuPKhA1oOcNTU1NG\/ePGrdunX6QpWUOnUq820Ze\/Upm+8LgpRUpffq1Yvk8TVuuXJQ8Jw5c0iNClcHYnl5OeHAQFXR2SgC15qSU21HHvGTrWzyej8yvvVWI23YUEU4TBFFymKalCQZ2eVAh3HoJPridvDk008\/rU1KwBPL+6qqKoGROu7w98GDB8V3TuQi9YLd50mTJtHZs2fT5CVxthur8rtWrXZQVVUzKUWlJJ6UoMylS5eSPB0CT576+nqqrKyk+fPn09y5c4Uu1DpSwTgMUO7iqSEHeArpHqWsq2hTcqId9G3FihXUvn17MVAxqGW6ja48dvX8yrh\/\/\/70hJOYjhkzhtq1aycIytSrb72OY\/KRuqgNjx0pyYMnJdHAwkFBP\/EwxENOEjSsoaFDhxLeKLFgwQKBibWoFpfTySjymhdffJG++c1v0oYNG6iiokJk\/7\/00kvCsnKzlEzpQBs4jYqJJyUrBnhCIB0FwZRr1qwRVhOsHWkVYfCsW7eORo0aRbNmzUpPaLtz2jXwDVwlqJwqeYKUZs6cKYjXzewPKqSXjFYiBJHD4f\/JJ5\/Q4sWLjZASrCQksHoVvPHApL\/EbvkmLUHV+pEWzujRo4XVM23atLSoVutHtUJBWihyGSiXZohPe\/XVV+nzn\/884UVtiLuTL8ULsnxjUvIaOTn4Xk4MKNspVw5iyCe7tDLkBHznnXfEccphLN\/U7geVU5Udv6snrZqGV1dGKZMkyJdffjmDlLI5DdfrJFzZ52xOxHU6Ddd6xpv05\/z5z3\/OIBM85HD226ZNm4R\/CMXNUsJYO3nyZAtSQju33347\/fa3vxUW8Oc+9zlh9Xf7jJWZlEyP8By0pz7BJMnAL4QCS2nAgAGEJ5odKeHaXbt2ZVhWan2T4mcjp5puA5lMLt\/UPvqR0eqfe\/zxxzNIyWv5ZRLbIG3pnoYryQfLVhSMJTtfEB54ctmmLnGlbCrZ2\/mU4Dd68sknqaGhgX74wx\/S1VdfLS5lUgqi3TxeIxUtScfrVSdOlpJ0bqM9FOmgNNW1bOW0Ok7DkNOPjFZfHHCyklJcLSWngyehA1gzsAjlrhn6rdZXd9j87L61adNGkFHv3r3pww8\/FA9K+JBatWrFpGRqEuaiHTuntNdL4aykpNaHE9FqWZnohwk57cjWpEXnR0ZgYufIhXVgytGtE7QJOUz7lEzoO0gbTU1NYncN4xFHePfr14+GDx\/uuynTO6C+BXC5IPGObnXbX+Ig\/UHwDSGyGMXq8LOSEuqobZneajcpZ1ghAX5llDE26viDhQB\/HnA35WT1eoFoGLtvJidhPtpiUsoH6nzPyCIQxoRw8kuFFacUWXA1BQtDB5q39qyWeEvJEwGukHMEwpoQ1ojuQYPMhgHkHKgQbxiWDkyIzKRkAkVuwxcCUZ4QvjoS48pR1gGTUowHVlxFj\/KEiCumfuWOsg6YlPxqk+tnjYDpCYEduIMHncUKYxmXq4Rc9Mor7032nOOUsh6a3EChImCalLyCL8NwduciIRdpOm5Jter4CZqQa2oH1ORYZkvJJJrclhYCSSUl0wm5sHzckmpVsDkhV2vocSVGwB4BKyllE9GNO3jlv2WT94b2nXLfrBHdphNyZfaBuny7+OKLafv27ZyQy5OLETCJgJWUvJZfJu8dpC3d3DfTCbl2pNTY2Ei\/+MUvOCE3iCL5GkbACYGkWErWtwSYTsi1IyW8ZgdvquCEXJ5fjIBBBJLiU8pFQq519+1f\/\/oXJ+QaHIvcFCMgEEgCKeVLlZyQmy\/k+b6JRsA0KeUjTinuCjKtA5N4cEiASTS5LS0EojwhtDqQgEpR1gGTUgIGWNy6EOUJETcsg8obZR0wKQXVKl8XGAE5IXBGvXzpfeDG+MJACODQgdmzZxt7p1UgIRwuYlIyiSa3pYVAXV2dmBA4OpqLOwJwbKOkUinjUOGBgKPT8SbVKBUmpShpo4BkATHhw8UeARwY8NBDDxGCJWUBMeFoqkHIMM6ifHZQCl13XUnkCAndShQpqa9rVV\/MnoX++FJGIOcIDBkyhA5gS9GhDB48WOTE+S1OR6pv3Rqtl+ElhpS8DgLwq0CuzwgEQQB5fCjIlwtSQEYgJa8CUgI56Rav95ijqQA8p3t7X\/USQ0p2p3iMHTvWyHHVvhDlygWHACa8JCP5UyUmEJTuhPeykiS4EyZMEKea6JS4nfiSKFJyO\/FW+jA6depE+HBhBEwh0LNnUZqU7NosKWmi2tpmh7VbwRj1c7w6Xm2iU4YPLyKX1WC6ifHjm2jz5kw54ccKw8nuJndBkBKUXVpaqqM\/rsMIMAIWBC5cuJBTTBJFSjhnbMuWLYRMahwWKZdvWNp973vfEzExffv2pY4dO9qCDPL6zW9+Q9\/\/\/vcjuSsBoeMgY1zkNIHlww+7W0lyoA0c2ESwRLzKj3\/8Y68q6e83bNjgWbeuLkVLluiHE1RVNWb4w2AlTZ482fM+JiskhpTcHN3qrtywYcMIH7ty5swZWrFiBd111110zTXXmMTZWFtxkBGdjYOc2crY1FRMt9\/eT1u3Tz31a8+69913H51QHVMOV3Tt2pUeeeQRz\/ZQ4bbbbtWqh0pWGa+88krCJ5clMaQE0FTyUd89zMF6uRxShXOvpqYSOnXq99odLi29nlIp99gsxCU1NDS4tgnrpUOHDlRUVKR174aGHdTYWOZZt6joMF1xRfOJ0bIg6h6fXJZEkZIbcBysF96wQspCoQZCzpnTXxvY5cv1Itgfe+wxT2tp+fLl2vc9dqyENm8ublEfpIoPCnYIFy2qo+7dM0kT0d65jvguGFLS1iBX9IUAW6G+4IpUZfhY9+z5X5rJ8ePREI9JKRp6iK0UcsmMHKri4pZP49h2LOGCI+9w7dq11KrVDqqqKiMcrhCVwqQUFU3EVI4ovwIjppDmROwo660gSGn37t1UXV0tlN2rVy8RNtCuXbsMx7g1Vw6BaWpYAa5VT0UtLy8nrOsRfmCqmJJTbUce+xOWjPfccw\/hHqYPNcQGFI5Owk\/4OyoqgqduePXd7bRbt2tVnFFPHUMIT9m4cSN17txZRF67BUVaT7aVB0sePXrU8XqQysmTJ0keLuDVR+v3TEp+ETNYHwNu6dKltHr1akFEGCz19fVUWVlJ8+fPp7k8GrvjAAAFG0lEQVRz54q7qXXUQSEnmxpygAGGdpCtjVNMTRRTcqId9A2hDe3btxdH8VRVVRmR007Gv\/zlL\/TKK68YIyVJRjjWyFrCOOlWPmzUk0l0jskGIWHrHtiiqA8x\/I0sf3zn1Zbdybbq2HK6nknJxKyLSBtQJtJRRowYQWvWrGkRbAlLCkfljBo1imbNmpWe0LhODrRcdCWonCp5gpRmzpwpiNdP+oJu\/yDj+vXrjZKS1xlw8H1opnzpdkMQh5WU5Gm3VisKD6lvfOMbtHDhQlqwYIF40FkLCKtLly7iQQCykkcv2dW1nmxr1RP0uWnTJpo+fXqGVS5JaejQoeLBA6tKtdYkacJaQ7FasmwpaQ+P8CviKYTAMwwat1w5+QSTVoYkCZy5hQEQxvJN7X1QOdGGlB2\/y6VqGMhCxv\/85z9i0phYvsFK6tbNW1Ikt\/pIkPds0G75Jpe90DVICMt0+WDCA62mpobmzZsn\/q8u47CEQ1FJSR5S+dWvflUs+W+44QYaOHBgWi7r8k1+YbXO1Y5IUkKGQtu2bQU5qlbV008\/nbbk7KwtJiXPYZGbCqrJLUlGxnvAfzRgwID0Gt1KSrh2165dGZaVWt9kD7KRU31bAmQyuXxT+yhlxBJ23LhxaVLK5ghur+O35f2zOYbb6Qhu68GSkkgQo4OxsW\/fPnF7kNWUKVNsLSVJFFZSkpbS+++\/T2+++Sb9+9\/\/ppEjR6YTXe1IybpURv4ZXleCe9x8883CApM+Jem\/wn3lwxKk5GatMSmZnLEB25KWh3QMer3qxMlSks5ttIcifQoBxWpxWbZyWn0dYcipymgd3F7LL1M4BW1H9whuSSSwAJGWhGWVuoS34gx5VOvWzqe0f\/9+6t27N\/3pT38SaUyw2FGspKQ+MOVGyqlTp+iNN94QsoCwPvjgA8L\/VAJkSynoqMjDdXZOaa+XwllJSa0vn56mLSUTctqRrUk5rTJaSSmulpLbabdy5xZWCHbTpH\/Hz+7b5ZdfTtu2baN+\/fqJ5TXevY1loJWUrJaZtH6QFPvee++JF8B9+OGH9Ne\/\/lVYSrCGYKmiwGpFrNj9999PIEA44p12ANlSygMRyVuq+XDyf9LEhb9AKtTqE7GSEq5V2zK91W5SzrBCAuxkBOGZ2n2L28vI\/AxrWEewiOBLOn\/+vHAD4C0W8AfpFFz7xBNPiJy3jz76SIxbt\/ccqc52u\/aZlHRQ5zqxRMD04PZ6bWsYu2+xBN5DaCalJGqV+6SFgGlSwk2d\/FJhxSlpdTRhlcLQmymICiKi2xRY3E5LBMIa3NaIbpwqZDIMoNB1GZbeTODKpGQCxQJuI8qDu4DV4tn1KOuNSclTfVzBDYEoD27WnDMCUdYbkxKP3KwQMD24sQP338NhHUsYy7gwEnLRAa+8N9lJTsjNVDeTUlZTki82TUpewZdhOLvtct\/UNBI7Lbsl5CLnTeLilY7ECbkt0WVSYl7JCoGkklI2CbmwfJASgihwL3LjhFwmpawmIF\/svfuWTUQ3WvfKf8sm7w3tO+W+WSO6s0nIlalM1uUbgiY5Idd7FrGl5I0R13BBIKm5b9kk5DqREkiKE3K9pxOTkjdGXMMHKcXVUrK+JSCbhFwnUkLmPifkek8nJiVvjLiGD1LKFqx8ObpNJ+Rad99wnhsn5OqNDiYlPZy4lgMCSXB050K5nJCrjzKTkj5WXNMGAdOklI84pSQqlhNyk6hV7pMWAqZJSeumXClrBKKst\/8HBnZ177bQujwAAAAASUVORK5CYII=","height":176,"width":293}}
+%---
+%[output:63c2c034]
+%   data: {"dataType":"image","outputData":{"dataUri":"data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAASUAAACwCAYAAABJu3gzAAAAAXNSR0IArs4c6QAAIABJREFUeF7tnQm8HtP5xw8NghStNcQSouSDNtSSP5HEEhrRRiRSiYTUUkLtW1NLEHtqa0u0UhJVVEVaVDRBiAihKBUpIglJBdFaWnVL6L\/fE8917tyZOWfe98y88773nM\/nfsK9Z84855kzv3n2Z4X\/\/ve\/\/1UJ4x\/\/+Ic64ogjVPfu3dWZZ54ZO4vLL7nkEvXUU0+pX\/7yl+qrX\/1q0nLh94EDgQOBA1YOrGCC0n\/+8x91zTXXqMcff1xf+PHHH6t58+apNdZYQ3Xq1Cl2MZnTq1cvdeWVV6oOHTpYbxomBA4EDgQOJHGgBSgx6aWXXtLS0RtvvOHMtY4dO6qxY8eqXXfd1fmaMDFwIHAgcCCOA61AyZzkor4FtgYOBA4EDvjkQCoooc49\/\/zzWn3baqutfN43rBU4EDgQOBDLgVRQCjwLHAgcCBwomgNOoIQa9\/DDD6vXXnstkb4111xTDR48OBi6i36C4X6BAw3GASsovfzyy2rkyJFqwYIFqVv\/xje+EUICGuxwhO0EDtSCA6mgtGzZMnXZZZepiRMnqu9\/\/\/tq0KBB2r4UazFfYQWFtLTiiivWYh\/hnoEDgQMNwoFUUHr33Xc1GHXu3FmNGTNGrbLKKg2y7bCNwIHAgbJyIIQElPXJBLoCB9ooB1JBiWjtc889V3322WdBUmqjByRsO3CgaA5YDd1PPPGEOu2009RFF12kevbsqVZYYYWiaQz3CxwIHGhDHLAGT\/75z3\/W4QAk22677bZql112USuvvHIrFoWQgDZ0asJWAwdy5ICTTem5556zkhBCAqwsChMCBwIHHDiQCkrYkt5\/\/32VUt2k+RaodSEkwIHjYUrgQOBAKgesNqXAv8CBwIHAgSI5kAmUkJj++c9\/qk8\/\/VQHUSJJrbTSSkXSG+4VOBA40OAccAKljz76SN12223a2L1kyRKF\/ehnP\/uZLuqGynb88cerr3zlKw3OqrC9wIHAgSI4YAWlf\/3rX2r06NFq8uTJaqONNlJNTU26CiWAdM4556hZs2apnXfeWf3kJz9R6623XhE0h3sEDgQONDAHrKB08803qwsvvFAHTx500EG6wiSxS0hNq6++uvrNb36j\/04sEykpYQQOBA4EDlTDgVRQ+vDDD9UPf\/hDteqqqzZHdJOgK6BEkwAKwSExvffee4XW6EalhLYhQ4boxgZhBA4EDjQGB5zilMxuJlFQgg1xv8uTPVKml\/ipW2+9NYBSnswOawcOFMwBpyoB22+\/vRo1apROMYkCkLRYevbZZ9UvfvGL3A3eSEjYryijgspI66cgKRV8asLtAgdy5IC1nhK2JFouATibbbZZK1CSInA9evTQaly7du1yJPeLpUVaioLS4sWLFT8Y45PaQhVCYLhJ4EDgQEUcsBq6kYBGjBihNt98c3XqqaeqBx98UJEPh\/eNdkxITgDEhAkTFBJVtcNUzb797W+rSy+9VNu0zME9r7\/+ev2rtddeW4crbLnllhqMTj\/9dDV79mx14okn6p8wAgcCB+qLA1ZQQj2799571dlnn60DJ6OD4Ek65A4YMMBLBQEAB4nsO9\/5TqwhWwzc\/fr1U+PGjWuhvmGAHzp0qPYQkjgcJKX6OoyB2sABOGAFJWHT0qVLNThNnTpVxyq1b99e7b777ho8fL38UZWMcIOFCxe2aBnOHCS24447TpdTMdU3AaVg\/A6HO3CgfjngDEpFbFEA50c\/+pFWxwAlgjNNFU6AR5KEUfEwfDPkb6htAwcO9AaWRew93CNwIHBgOQfqDpTMByeqHO3Cv\/vd7zaDEnOCTSkc8cCB+uSAFZToaHL33Xera6+9NrXNko96Si7qmykR8d9Uw+zatatW44JNqT4PYaA6cMDkgBWU7rvvPnXSSScpwImuJkktlrArXXDBBVXHKdkM3di0sCWNHz9e13o64ogjtGF7n332aQalstuU8BJOmjSpLlTMeqG1Xujk5asXWmtFZyooiXr0wgsv6KoASCR5DzMk4Oijj9YSEL87\/\/zzdWIwcVGoZhjeGVtssYVOgSGA0rQp4X0r6\/jb3\/6mQxfYR5nphH\/1Qmu90FmPPC36I++UZrLTTjs1R3TX+kUHeIhLwvjNIP9NbEpmnFKt6Qz3DxxoBA7w0UQT8eVhd+FJKih98MEH6gc\/+IHaZpttWrjlXRbOa04aKIloDDiFETgQOFA9B2qRGZEKSrjdUdtIM8HQXYZCboASdidKpxDpHSoFVH\/wwgqBA2XigNXQ\/fbbb+vE14033lgde+yxqmPHjmrFFVes2R7MWCaIuPjii9UVV1yhKKMSRuBA4ED9c8BaJYAOuS+++GJqOABs8BES4MpOMWgzv2gjnCuNYV7gQOBAZRxIBSVsM8ccc4yi2Ntaa62VeId3331XffLJJ+qWW27RYQO1GCZQkYtHMGUZhngw77nnnkTgNmnfcMMN1U033aQj2oscLnQKPUkVGoqi15VW1Pyf\/\/znmqxafLxc6DS9zbV69mnPrRbFFJ28b2aRt+gGpJ7SU089pe08tVCjyqzSmfl7EoNlAmZcas3tt99eOC9tdJrPXV72Wrzo0OFCqznnlVdeURMnTlRnnXVWq4oTeQKpC53wkkHoS1xaVZ702dauVTHFFqBEadtrrrlGG7YZH3\/8sZo3b54OmExyCcqcXr16FVoO12RoWY3fcWkwEs4QLcci++EFKtpOloVOeE1iNhUjalGK2IVW5hBge9hhhxUuccpzdKEzCrBxCeg24Mjr77UspthKUqJGElHSb7zxhvN+MX4Ty0C8UC2GLUygFjRxz6joa4JnkkRZi4PpSqcEsZ5xxhnq8ssvrykoCSDG8VRASdS2WqhvrjwVYKKya5nMDrVU1Z3UN6QkHv7f\/\/73Vu83RdZg5l577eWlnlIlANIooGTuI0mSqoQ\/tmtcXyBUDSRinBq1CsVwoVXUjoMPPrg5UVvCSIoyL7jQGZWmyqa+cW5qYT9MBSXUuT\/84Q\/qqquu0jWURo4cqfbcc0+tzhFYiRiPrr7KKqtoG8hWW21lO\/+5\/L0R1LdaSEhZVA3TvmA+xKLtSi5qURQQUIlFuivKgeBCZ9SeWAs6bS9k6UCJJFy+MFOmTEkEHVH3+vbtq411RdXoNplZz4ZuEd\/5t5YeQxejbBTEamFTitph4pwH0TkuarPt5azk7zaexgFX0RKdbV+lAyVJM8FmtOOOO+rs5uj47LPP1IwZMxSddAkJYG4tRlljl0y3sFlznAPL2GGHHdT3vve9Fja8ImO+okBD6EIcnSZg1sJNbJ4pG0+h1ZxTK1e7C51lDwkoHShB0CGHHKLefPNNXSYkbWADoe4SWfthBA4EDgQOVMqBVJsSXW8POOAAtWjRIt2Smy9QtJ4SIQEYugEtytIm1VuqlMBwXeBA4EDb4oDV+0ZjAPLfrrvuulYeNgInUd1OOOEEdeSRR+qKAjSsDCNwIHAgcKBSDlhBafjw4RqUkIT23XdfXeGRagGkllAF8o9\/\/KNuiSTNKislJFwXOBA4EDgAB1JBCdWMhFwA6Z133lFPP\/10K65RAA71jWaVYQQOBA4EDlTLAWvpErxalC658MILNfC8\/vrrzffcdNNN1UYbbVTTUibVMiBcHzgQOFAuDliDJ2nR\/fDDD+s4pW233VbXlF555ZVb7WLNNddUgwcPVh06dCjXDgM1gQOBA3XFAatNiTy45557zrqpWsTWWIkKEwIHAgfqjgOpoERgJPlupBJQFpcI7+hAMqKjLUZwai7Vsipl3XE\/EBw4EDjQigNWm5L0fdt+++3V8ccfr775zW\/qmjREcKPaUYp2\/vz5upgWdZfCCBwIHAgcqIYDTn3fKGPy05\/+VK2\/\/vq6js6nn36qgySRpAgXILByu+22080o4+xN1RAYrg0cCBxoWxxwsikhHZE\/hLF7yZIlunQF6tyVV16pMHATRInUVKvKk23rkbWt3S5cuFBvmFi4MNoGB6x936jRTYwSFShx\/1PChPpKANI555yjZs2apZNw1113XV1bugxtmNrGo2vsXeLxpSsy\/8oAmDhjvXv3buzNt\/HdWfu+oZo9+OCD6qSTTtJpJFSYJHYJqWj11VdXN9xwg6631LNnT3XjjTcWkmZS1iYBbfksfS7QKB8CDWB03nnnJbITYBoxYkRbZndD7z0VlOhiQuDkq6++qruVUC9p9uzZWlUj+fa1117TNb3p4051AGpLA1QMcuBQ7Xx748pcO6mhT0rC5hBk\/ochyhBoNDDddJNSlQg0SEZ77LGHlZXTp08PEpOVS\/U5IRWUACMScv\/97383S0DYj2RI8m3c7\/KKWyprlcn6fPzVUQ0YpQg0GpiyCjQAkqmyJVGIpITEFEbjccDa923o0KHaXrTbbrtpYHrssce0ZEQhMEIDACR+R82lfv36NbewySvC21aPm0J0\/GywwQb6J4zWHFi8uJ3+ZadOrePOXPk1c2Y71afP8nXSxrRpy1SPHm734bllKVdLEbUw8uUAlWSLriabCkoES44ZM0a3XJIqAJTrFJsSRdhffvllXbu7R48e2vCd9wbSQIlDTXvxMAIHAgf8ccDUhPytmryS1dD9zDPPqMMPP1wn45566qna6I1NCe8b9bkBKew8V199tW6xRBOBPEea+sbfUDdPPPFE7SmMjkceUWrChNbUoWL06lUZ1XmsaVKCt5NAVaLlqwF8VC0xRsftFPvPYYe58eC119LVtugqWbQsSgO7jkrVN188daWzmnlloLVop4I1Ton+XojUGLYJnIyOlVZaSQ0YMEART0IhuLxb2KQZusUrByj179+\/hfp22WXtU+0fN9ywTA0b5qZmCA\/yWDPKXw4lqjGBq5W2XfKtaqH+bbmlXXWTvcyd2+TslevTp4+aOXOm9T1GMp82bZp1XtwEHzyt6MYVXFRrWkunvknRcNQiqkvigeMgwKj27durbt26afUNT8jOO++sxo0b5xynZBZMNwvVm88tbg5\/p8qldPHdf\/\/9NWAyzFABuqMeeuihn\/++vRo61N7Q4NZbl6ju3Zucjs4TT\/hfM+7GtLlaunSptutVKoUOGdJRzZ7d3rqvgQP\/pcaOXWqdx4TNN+\/sNI9J8+cvcJ5rPsOki4iT42NZaVqTD546b6jKibWmFQm96NhDq\/qGqkYoAJLQsGHDdLwSSbgPPPCA7s1OATha7RDDxIvjOqQ1DupWUmPDuDmEIUALNMU1HcQwTywVUehi6MYgi7RgG4ccskyNH+8mLeWxZhx9GHPfeustvRc+BFkHKlvXrl9c167dYsVP0pgyxQ2UR45sn6oOyvqEB4wb57amXIONUiK5k+mckpUVzfOxlZJozgtXKdBXfPOMF+ZJK+DOT9oonaQkxFL6FpvRbbfdprp06aJD\/gEl7DYAB9Uns9TmjrZtiWvE6DIH+sy+X\/KVNRsk8lJ2dv+oKyPiIfFZ5bFm0s2QSkntIWq+UlCS\/QNGgwadrmPNwggcoDYaH3AbMBXNKWuVAJCa1knXXnutWrAgWQzPEpcU7Qwa1664kjlxNqU87B95rJn04FGdf\/3rX+tOMpXmf6266nJJqX37J1THjsslyThHQNGHL9yvdhzgw0TgM1kYaWpwKSUlKV0COOEahEiM23zBid4GZfmC8y9VAlz0z0oAJwpccQ0RTXsE9Z34YQwYcIDz0588+XdOc\/NYM+7GGLmxn2Afw4ZXyTj55G5q4cLNmkGp6FbbldAcrsmXA\/Ku2M7V1ltvrfgpcqRKSkRyk5D7pz\/9SXccxZhN3BK1uX\/3u9\/ptBLAiTpLVKhM8g5Fu5WC0NT8xi4ESmdV36KgJgxDqjj99NbqyZIlt6qmJnutJ5EkXB5AHmu63LeSOU1Nu6glS27LDZSw\/0ycOFHbgZDmcDJUKtVVsr+s16DyU\/+L4aN7rnm+hRbRHLBdRTsgJzl2uDb6Lrzyyiv6PaNuGXmmQrcL7Wk5oi4OBe6BJ5ufIodTmgnAg4Ebr5cJPHjeCJh86qmn1N57760Z9+Uvf9mJ\/koN3V\/72td09vjo0aNjww8kotskYt68Tmr48HSDHgbZMWMWqy5dko3Aea\/pxLgKJw0Z0l29+eZy9c2XpCRgFJc8y+94RmUbvIyPPPKI\/iAyeOkBVJw2lYZcAEp4gI866qjmM2m2ZacNGY4gGZz9Xr16JapNci1OIHNdygUh\/UvUe3QvJq\/5cMt7wr4uuugi\/bEwrxWnUJoq72IM9\/2MU0EJT9egQYPU7rvvrgEnzpjNA6FiAA8aFHeNUzLd\/UcffXTzITEfWNwc8ysnzKDFk9nrPo5JGHvTggcBpRSTWSzf81jT9wOW9chx5RD7BCVbNn8e+WlRqVsCKEWaYL8E+Z5yyikK0wMFCu+55x5dA4xziuTiCkLm+eMFxgNqgovw1jcosR4gMmfOnGZtgnslgRLhOniw2SeD92GHHXbQPRmFXoAODUfsR3FOobzOXtZ1U0GJCpMwAqMYhu4kexG2Jr6aPLRKvzZZCc86Pw8AyWPNrPvKMt\/nQeR5d3Zwa\/rO5hcpgo+QKQ0ANnfddZcO8EUi4AtvhpqY1yEdiUplqm+AGAnBcobND6SoVQAejh\/CNBjcBy3BBAV+LyoakntUfZOPMHTwIRdJhYBQPNkMM3NBPvTRD7IJtFFpjLWjoMS68vH2eRaynEGXuVbvG+VuKV9CThnxI8QoAUJSDhejdz0MJIU0SYk9ZJWU8lgzT15GDyLAYosHSqIHaWNCXM5O5AKkJUCikoFdKmqbir6YJqiYwBOVXqIvqdBjAhuBwQSq8vHt27evtuGISibXoz795S9\/UQceeKB+D+bOnatB5frrr2+hvsn65n3NewE0\/I2f\/fbbrwV7RKXcc889tWlEVM2opGReZPKloSUl4pPokIsYaTu8WUICKjmgrtdwMEeNGqWnmzSlGf3iPHnm1zTNMOlKV3SeLzrNdUw1OI6uKCjZ1K9K9+bruji7lAk85n3EvoJHGOBIkpTkGpEYTPC6\/\/77NRjRCIP68w899FCz7UckJWxBDNONHqe+xYESvzNtWEhRqJ184Bk8P6RP0\/5j7jcNlKIgi\/OJuvrY9dJsSr7si76eOeukSkqAEu2TnnzyScV\/0xSAh8W\/m2yyiS4RQrIoB4GHhOvaJSTA5wbMtUxPBV8ivh7YFM444wx19tln670wxP7AHNNuIA8o6t2zGSaz7scXnazD3uD72muvrT2g4tF0AaV6lJSini4+PEjwpDhhM2LE2ZTMD0tU2pLnjk0G6YTSPJxtQjCk76HYlAA8ktQBNSQlVCRouPnmm62SkjwTATikLVNSivs4mr\/DC24auk3gM1VEsbG6eN\/qDpTYNMzGfU8owEEHHdSqHC4M5u+oeJTOLdOQMic8fCLSObR8NcTWwGHCu4ExH\/rlhU7zauSxv0rpNMETUOJlBHiTahL5tCOUvUJkmvSS9AxRwTgf5JsdcMABuoiceMlEYhk4cKC64447tE2JDzTeYPIvs2Q0mGBi2pS6du2qvvWtb+VxxFqt6fMs+CbYWg6XF5gHBSiRJxStp8QDJCzgvffe0+VMytS2W8IO8DqQInPppZdq\/rEnyqyICB9NaRGQeP3113V34DzUN\/NBVkonawjt\/Letm4zvg2irEpmH9831BagElKJrmyp8WcwTrvu3zfN9Fmz3y\/J3a+kSxFdUs2OPPVZXmATZEfuRmnA7UpGSkiVs0vZSZCGs2rlmEJqAjCsoce3tt9\/eQrIyQaxa2szrq6HT9NCwZlb1zcc+kuxSZY1T8rHnRlijbkEJOxIqGdn\/eAFwu0YHagPgxBeb6pS1tCkJbWaSLr8zX15TfRNjZZKkBIgxn\/UY4gXxdSirpTMa\/WujM6+DGI3oRuUJbZB8nZJ81snrLPig1loOFzsFXgmM2QRiIdK+8MILWp2jGBfSEcZuvBaob9VUR\/SxoTijtK0DShSUzPnixfEtKfmgMw5s0+gs80H08ezDGu4cKPNZcAKle++9VxtP8WBFy+ECTiSNYuwj6ruWoBSXzyP2IGxDeFAYUY9DFJREupL5Nle7+1FYPtMnndWEBGSlO8xvHA7ULSh98MEHzWHqFHtDIooOQIhEXfq7EUchMReN8\/gaZye+DyIeONKLkkZZ1bi2kpDLc5GUFTPvzfww1l1IgEgQ2F5oHoDENHXq1OZyuOTEkTRIvZ+yGbobB0r87cQ3KNmCL8to7I6GezRqQi6nRt5fotQJbzBDRXyfBX+n1BI8iWREYiNlQyUkIHrzMocE+GRUI6zl+yDWApRCQm7rKgFxCbmEuxCRvtVWW+nA0oaRlIhYRSUbP368DjLs2bNniyAx\/j5jxgzdVICyJhjCKwkia4QXvh724DP3jf3a8t+qyXtj\/bjct5CQu7wOFCMtIVfmNJz6xsYIuScsADGXEPd99tlHu\/0JF0CVI8yewyPNKuvh5WyrNDZC7ltIyP1CUjLPcTQh18zti9ZSqmubkmyaBEWSXIlVig5KLZBrQ7PKMMrNgUaTlExuh4Tc5dyIViJoSElJHjx5PkhNFH6TQfoGZRvwvIVRfg40mk1JVJiQkPtFfSh4YhY9bGhQKv8rFyi0caARQMm2R9OWEi1Ra7s2JOTaOFTM361F3iADg\/aiRYt0SMCjjz7aHBKAfYmgySxNKIvZVrhLHAd8g1KZ45RCQm76O+D7LPh846z1lIji5gGTUkKbpeigUQDxStQtwkvnWqPb5ybCWm4cKPNBdNtBmOWLA2U+C9YqAdSPQUqiDTbV7PiXJFVimIjy\/vGPf6xefPFFXfSNOjMBlHwdG\/\/rlPkg+t9tWDGNA2U+Cy1ACUmIpFp0axmobsQeyb\/RjWIAZ2D0pqD6mmuuGU5DSTkgB5E+XrRsDqPtcgCnFT0S6yLNhL711PUlNJ1mlMQn0QGXyNCkQQcJSuTecsstQVIq8TlPatZZYpIDaTlygA8TLdyphFGmYe37Rm4bxcwnT56cGK1N4Bb1g8tST6lMDC4bLXHNOstGY6CnGA7UotGky86sfd9osU1BdSpOUo84Oihbgq2Jguu0+C4izcQs\/eHSiNKFEWFO4EDgQDk4YA0JwKB91VVXKdy\/6KCIfCTofvjhh9rQTRsXCsANGzZMbb311lrVYwBO2Jd8B1baCraVg62BisCBwIFKOWD1vtG6heZ7WUdehdZtpW2z0hnmBw4EDpSLA6mghJREzhtBk1\/60peaE3HpaoJ0hNRCa++OHTvqjOUttthCz2MgJQ0ePNh7dxNAKa0zidhMaCHOTxiBA4EDlXOAIo5FV5NNBSVqJdFH7K9\/\/au2Ka233nq6Yy7jggsu0IBEJxPqtmDklp7olbPAfmUaKAFItBcPI3AgcMAfBwgHKnKkghLdS2jbQ7lbJCbsRDfeeKM2fEs7JUqYHHfccWrHHXfU\/yJF5TnS1Df+hreQOJw0gGxqatLBn9jGiv4KZOVNvdBaL3TCf5+0Ug14woTWT3XECKU+7\/Cd9ZG3mO+TVllYcuo33dSNNOpiFTlSQenVV1\/VDRv79OmjM48ZSEVIS1Jek4DLo446Sjdt\/P3vf5+7pJJm6HaNUuVBE4+F2imG+SKZnuVe9UJrvdApoOTj+Z9\/vlLnnZf8NG+6Salq3+d585bps7rTTutWfVYfflgpaOZfGZttphR09u6d5VTmOzcVlEgvoRsIahytuQcMGKDBB+Qkzw1Vid\/fd9992sYEKLnWVZL6wWkdaJPmUOkSOxeDtBZsTNQfDqCU72FJW72tgRIv9h572Pk9fXplL7xvACkCQO3ccJuRCkqkkJCQ+9vf\/lavNnz4cN0Zl7K35MBNnz5dvf\/++zrFZLXVVlMTJkxwbkYpjRhRt2ijPWTIEN2J1xxxczCoJ80PoOT20POY1dZACUAyJY4kniIpIYlkGb4BJG8AzbI3l7nWOCVUOOxKGJExeOFhQ3JCiqJCwLbbbqsrUlKYnA6yLjaaaJ+1aKdXCE+ag6pIg0wM8GZ3Bq4xc7v69++f6H3jBSLoc\/3119fJxWUe9UJrvdAp6ls1z3\/x4nZqyy3bOR+bjz5qcp47c2Y71aePfe1p05apHj1aV+2Iu1Hfvu2dAPSQQ5ap8eNbrlk675ts8PXXX9c2JR4k6hYDyYgASozfXbp00Q0G4iK+45hk2oUAFkBp1qxZStpkCyiZ4CNzDjzwQEXslAyzUaQZ6Q1IHnroobGHgWTEu+66S7FWER5D5xMZM7FeaK0XOmFxtbQCSj17unt5Z8xYpDp1cgOQIUM6qtmzlwcgp42BA\/+lxo5dapumstI6f\/6CFmviDKImf5HDKilBDOCDYZvobQzDvMiECXTt2lU3FaDYWxaJoxpQMoFL2u1Iq2oBJcqt4A1EEoobSH0Y6\/EWooaWedQLrfVCJ8\/aB6177OFuGZ4+3bAspxy2Zcs6qT59ujgfR5d1s655000PK4zfMuI6yjgTWOHEVFBCXXv++efVxRdfrFU0mgTQ\/w0bEpIG0hOqHLlvqHhJwBTt1UU+HQZy1D3sSFnUN64xB3YnBr8PWfAVnoJwWWYOLFlyq2pqamkDjVukffsnVMeOy9vF2wYAsmjRDNu05r9vvHFP1a7dYuv8BQvmW+fIhM6dWzYAIbyGnyKHNc0EsJkzZ45uo0T5kssvv1yDD9ITkgZgBejsvffe6oorrtB2JpdRqaGbtWkVDQhF7U7yFQScwggcyJMD8+Z1UsOHp5f8QOIYM2ax6tLF\/Tz+3\/\/ZgU729fjjTzhtcdSo7k42JcICLrmk5Zq1qCRgBSWkIDqYvP3226pfv36KrqhrrLGGDj6kGBwNCTGGodLdfPPNzvWUTHe\/aRcCrOhBjwSVNocIc4Z5rdMTCpMCBzxxgKBJw7zZYlUACc\/b6NHZbubq1QNACDdwGS7etzLFK6WC0scff6wACWKCULmoEBAtTfLyyy8rWtxgmznnnHOcJSUXZoY5gQNl50BSPBFgVEngZF7N5rCiAAAVV0lEQVQAkgeA5vVsrI0DMGRvv\/32Os2EQZVJct6QlohjQkrCtvTss8+GIm95PaWwbl1wYOFCWo1XT2peAOIbQKvfafwKVvUNmxJS0IYbbqjz3Qh5J4CREADqeVMNAIM4tZUkHy4vYl3WxWguAGqWT0krDCeGeDOAkzLAhB7QpYWodtPr50KHbY4vOs118lJls9BqOjWi6nXexfl80JlGv+2ZZvm7jdampl3+54q\/Rr344nrNy2LU5nennrqOtqmaIy6sJo0eXwCaZc+uc1NBiQdErBCAQ4wSdiOC5DB+AUioa8QXEcsAcF199dU63aRWAyDBU4jBnfQTVE9A5YwzztCR6QRcMsw5pt1KiqhHQxZMO5ePvfmik3XYG86HtddeW3tAxaPpg07WyErrtGnT1MKFC1s4Ig4++GCdPylxZ9Fn4INWX3RCSxz95ID6GllpvfXWWerDD+e04qnQJB9Q3kHfH09fe86yjjVOCQ\/blClT1L777qvbKSEh8cVDKqKqJNUoH3zwQX3oxPichYA850qZE4IkAUxoxnMoaSpIUnRRHTRokDrttNOaX2jpSx\/9GuVFa6V0muAJKCVFuvuk20ZrUqoQYSSAe\/QZROf7orVSOqPgI15in6AU3WM1tEpbbjItEB4aHpRw+\/Oyzp07V3vgsCNRmoTfEyKA6\/2DDz7QcUsk4vKCd+jQwde5qnodOVDQl1YYLhpaIIeESPa0hOGqCfx8gUrp5HKhnf8uQn12pVVoE6CkDE7aM\/DFS1mnUjrN1KWoxOybRh+0orYxzDOeJZA5rz1Vs66zTYkyH9RSQh2SgZ3p8MMP13amp59+upCXwnWzZkCmrVplXJ7d7bff3uKrLlHjrvd3nVcNnWZtKe6Xh\/pm7iMLrVE7ne0ZuPLLZV41dMr6cXZGl3tnnVMNrahthOScddZZ+uMpoN\/QoEQBN9P7RjgAEd1PPvmkrjhJ6RKM3GXzvkVFbltd7yRJSURhM2o866FLm18tndFI+LzoZA9ZaI2TMGzPwBdfq6UzKuFFk7590emDp6axXOjKwynjc88ua6VKShRwA4Qef\/xx7e5HZeOhi00JY7LEKfXo0UMbvl2qBLgQVumcOKO0rQNKFJTM+Rj1sUH5lpR80Bn3ovumU14eCWiV55LEU\/5OgC0NTc0W7rZnUOnzNq\/LwtM0OuPo90Gfb1rN9UxJtGElJWKQ6JAL6OAax2aEfeD+++9XM2fOVN26ddOBlDShxK5ELSXimWo5TJdz9MuBeDt06PIcpGir4rh0FXMt3652n3TmHRKQlVaAIerwkN585lq+20X7ohPPWxL9vs62L1pN43vDgxItlUiYxahNZYAZM2ZolzqBk9EBePGyMz9rjzf09kcffVRNnTpVu+vNL6uvAxDWCRwIHKgvDrRS3\/hSYEfiX6pCnnfeedqjhjEbFzkARVcT1BrqKJGQi0SFpEQpE5exdOlSXRnghhtu0ECXV484F1rCnMCBwIFycaAVKJFUi9Rz0UUX6fgdyXUDlPDuAEZmNQBUOXLfADLK5Ca17cY+haqHB49uu\/w\/g3IoVJPs3bt3ze1R5Xo0gZrAgbbJgRagJH3eFixYoA3b66yzTjNX0Fmp5IjRlzAAGdiTACOKvxHlHY1TQiqaPHmydl0CbAzKm6DykdaBBy8JyMr0SFBTH3jgAV02pW\/fvmq33XarC7rLxMNAS+CACwdagJIYfDfZZJNWkaFEcmMARJIyDdoSz0GgoQTv8QK\/9NJL+v\/vvvtuLRXhleM61EIirIuKlnZhgsuc+fPn64jZAw44QJdswfUaGl+6cC7MCRzIxgEnUBIJishugIZAShkmKFHeZPbs2VpFA5QYFIajXvZee+2lW3qjApJaUGtQivNWmJ6sOO8Q4EqQKHFaeCTLFL2e7bGH2YED5eVAC1BKUsXEnvT1r39dt+teeeWVm3f0zjvvaHsSKShIWi+88IJODqUVEz+Ev4tXTiSxWoOSgI8ZaGYmSRIGQXQse+W\/AeWtt95aewdJl+B6VDjyjcIIHAgc8MuBFqAkwZLEIpneNOwoGKMJpIwmJoqhG6M46g3ARuH+PfbYQ7dAMoMpiwKltOBHJCTy+BhmBxWz9INUR8B+hqeRqHVsY5988oluKcWe8TjSMCGMwIHAAb8caOV9E5DZbrvttIoFUOGNA2xQ3YjqlkGrGgIqqeGNzYmXFjc\/YQIM1Lxhw4bp0ALy5EhbKUp9M+shxali0fozZspGXDCllP+l3QygdtJJJ4W4Kr9nMawWOKA50AqUACECJvmRgbRjhgjwguJpmzRpko4zoo43P8xDqqBRJd1O6KwrHrdtttlG7bfffurOO+\/UEkYRNiWppxRXziErKAkvKBFsqq\/hHAUOBA745UBs7hveM6QdDLq466mVRKNJcd0DSqeccoo2ah977LEKqWqllVZS2JyIApeRFJu08847a0ljhx12yO0FB3TI9EftJELdVqkvTn2L68Lrl\/1htcCBwIEoB6xF3uJYhjSEhERsEgCFSsZIq+eDTYZicMQriWdO4pUGDx7cwiBe7WNC\/brnnnu0148hNWdMe1hUUoozdDdCwaxqeRmud+MAoS4M07zhdmWY5QWUzEUApTvuuEP\/CnCxucklhglwIqgSO1Qt0kziahqLVw77Fx2B8yxbEY5iY3CA7ASqCvCvDICJ80OWQhjZOVCRpJT9NvFXVJqQm3cBel\/7C+s0NgfwMJtgFN0toDTdtTlbY7Mq0+5qCkqZKP18chF1eSqhK1zTtjgAGAFKtgEoZZWYWPZzbTB2eRzgWbEujzVte6\/0706gJLWV6FSCsRsDNiVHiEsijodAQrPsCPYm6ndH45RIRSFFg8RcwgWOPPJInUOWpeRJURUMK2VouK5tcMAmJQkXRowYoVW5LKNzZzsoLViQZUWl8lgzGwXus62ghGRy7rnn6hQRMfzi7iewUDL98abRNGDdddfV3XSJhEavJqmXuB6GVKgk2dccZjiBC9m2Ws+AIT8bbLCB\/gkjcMA3B+SD67ouZooso2vX9qmSUqdOy9QrryyvsuE6Kl2TMJ+iq8laQUlKmdC7ix5jSE1UBSBwkoqCeNVwneN6J7+NLwNzKGdyyCGH6BAB0jQAKuKW+Jfo77feeksbCCm1S\/Q4PatcRhoocVhCkqwLF8OcwAF3DuBtL3KkghKtlJCI8JDR8w3PGu25KWFCpj81uRmknxAkSX4YoirR3dR0lkEwJQmsxCUxV2KZyJMjnICIb+KIXBA5TX3jb8RUAXppg\/3QVJOQhLKPeqG1XujkefuglQ+p6+BDnWXYlsamlMWxZ1tPaEtaN6v6mWWvcXOdWiyZCbQEJCIZEfHdr18\/vSaR04899pi2EyGqAkok6Mp46KGHtP1IajXL7yUIE4CIXpO0sTRDt3jlTjzxRNW\/f\/9E9Y370fF3\/fXX180pyzzqhdZ6oZNn7YNWPn6kZNkGDTXoGpxlVKpqxd1j8eJ2asst2znf\/qOPmlrMLZ36Fk2gJcUC+xJBkKAnyanSYono708\/\/VQ3GIgGHVKpEjCTa2TXcbWYbNzjGgAOtY+x\/\/77a3sWwwwVIHASiS5uoE6idmIDMyPQbfeuxd\/rhdZ6oZNn6IPWuOL\/0fNBlVZaqmftAtyz58YKMEka2JRmzFjkdBxZh\/VcB+uyvoy11lqr2S7suka181IlJamjhDcNYKFsB+oWJTukyiR2HLp9kIaCEZtSJSYoiQqIDSpazbISUIpLnMXeRbS2HJSxY8dqG1WSoZv7YtPi70Sll3nUC6150ykODB\/PCgcNZ5kXrpqPEnZTieROoouW91nHyJHphm7WmzKlpUSTdo++fePP+LJlnRQ\/5ii9pASx9913n85Tw4CMpAS40EyAWklEZf\/qV7\/SFQQAKQzZUVVM7Em4\/qN94aROEyAHkBFykHWYzQeD+paVe\/7m+1CJkqhB1R41apTOtQzDHwd22WUXdeedY5uBqUePZWratJZevdKpb2yfrwppJLz8HDwKupGEy8AITk0iVDrsSxjDASnTm0YOGjYe0wYlbBXAO+GEE7RHL+uIdmJ1Vd8AVsIaMNZvtNFGWW9b6Px6oTVPOunZRwI4EnDZn1ehh6OKmwHwVIpdsuRW1dTUXatsl1++VHXv3lICK536lrZnbElvvPGGtstIKQ\/xplEx4JhjjtGS1bhx43QtJep7izrFtc8884wOMcDYTSIv9qksI67Xu4ASReZ23HFHbciOG6gCAOlxxx3nHIqQhTafc+uF1jzplLV9N7AkanrixOWBinieyN82yoX5fIylW0veFUAJFW7vvRerM89srRISb1h0krE1TikLNwEbkmwRtXG7MiiNe9VVVym8EAwKvSE54bmI1mmKu5dZrE3K10plyGhpEQ7v6aefHsT8LA+tjub6AiUBo\/POa715fjd6dB0xpUJSBZSWLh2rVl31CdWhw6TYlXhX+SlyOIMS4jllcmkzhBqHWEeoPSkmSEvmwLMFmJA+QnE3Mx5IDN9vv\/22LgyXtVURKltar3efBtEiH0S4VzIHRNXwBUrnn6\/+ZxdNvh9hRRkzQ6yPz2xnblahMD+6LBJtEW86dsybmE0u+H003AbQoYx1UjFF0ymUphLjQeSnyGEFJWxKGLRxbYr0YxII4FAuF9d8Ef3b0nrVF8m4cK\/iOCAvkA9QQkoiD8w2SHjNEqCYtl4UIAAi3qmTTz5ZaxGEr0iZHM43gceEEaAREO6C99ucEwWqqClDACsKcCaNPnlq42XWv1tBicBH7EP0bEOy6datm\/aSwajnn39ehwrQEw2bUdZ4jKzEhvltkwPRFwhgScuiT+MSNiSXCGekpc9rBGZmOnYp0zYlIHTWWWe1CtY1QSh6I2lyQZgNdeEJe7FpCvydRPnVVlvNSVLyAfSZGWS5IBWUBIExaOM9i4v7Qa3DI0dJXGm\/FK0qIDSguhHdSqoK0d9IV0WLhr4ZGNbLnwNRULKpX\/lTlH6HOLuUqaZFiwia0r8p3ZDlsO++++p3BImJ\/FLiq5CyBOBMNc5U4VzVt7oDJZeWSBLRTU1vvGiAFOocQWlm6gg2JFz\/RH7LwEsHIwcMGOBN9TMfklnRMq0wXJwnL87A7jMlxRed5jpp4no1L2oWWoWXhIIwTJoqLc5X75JSlPdp0o6UbiZPlHxRBAIZAAhBynE2VZGqpORzw4KSNKck0RaPWpLNCKSnRtLZZ5+tvV9EuZJkS5AlSbzYpYiJuPbaa3UVAaLCUflIzn3\/\/fdb9Jir5uUx62xT30m6mRB6AG146xgXX3yxVjuZI8BLLIx8NaLxT2kidiX0+qKTddgb9j68nPAVw6ZPNTorrUjCPH\/oEN4ScU+uGO244p6BjYc+7R9UrXWozaaLqPmyKUVrxIutiNAVNJDRo0c31yMTcIGHYluCP6YKePfddzfzWHhnBhHzu4YFJaQgirJRIwmbUZyqRbQttqY999xT67G0YjLbMcEgidzmesBAvHHSYw71j+BJ34ZyKXNCkOTVV1+tJTmkHYI+hwwZomuDIxZTVeC0005rfqFtD9T2EmX9e6V0muAJKMlLn2dtcRutUUCUlwW7CP8dfQYuAOoTlHg2gJJRUrvV48rb+8YN5QMY9b4R9iIfGhOsuMb8OPryvpVefcMWhORi1k+hEyyRtFSN5NBj6Eb6IeiRriR8pTt37qwlJCQQ8t+iOW4cKpJjAYPDDz+8+RAktQnP+lInzTdfCNpwk8rCgI5dd921udtvtPmkvHjsGQnKbO\/tizZznUrpZA2hnf9O6ybji25XWoU2AUpsIWnPII0+36DEvZLsUm0tTqn0oGSqMlkPMfFIjLgqAdiWkLQoGIcXT0YlCbmudJluUwEZV1CSnnHmV90EMVcaXOZVQyf7EumDe+Whvpl7yEJr1E5newZFgxL3i0Z0UwLMl8rm8uxrOScPoPe1nxbeN2mXhLSUdWC0njp1qpaazCoBUmlg7ty5+kuO1y1vUIrTr9NUhyRJSfbBtQzfXX2rpTMar5IXnew9C61RmxzXmwBqqtC1UN+ynu1GnF83oFQN85NUMbEn0T1XQgbkPu+8844OJ1hnnXWaS6FUQ4O8PKaBMKpG8P+moVv+bkoZ5kuFHSyq7lVLoy864170PCS6OEN\/UrE99hbnHaqmC02ZXyAfZ6EWa5SZp9bgSRvDsD9RngQpad68ebrPFVUCunbtqi8l1J34CjxtZoda\/iaG7uHDh2ubVLWGbtPlLHSLPQjb0NChQ\/Wvo3p0VFKSL7vM9+1q90ln3iEBWWlNi7g318piy\/D9AmHkfuSR5JOdhxpXZJqJLXXFPN9ZnoMNC3z9vWJQws1PCdzrrrtOEaOEJwupB88BgZSoOswhZgkpCtXNzDYmngkj6Jw5c3QlAUnY9bWxsE7jcMA3KNmCL30bu6Pe3DzTTPDCivfOTF2Jmh9889TnacsMSiTbUgmAqFJUMwYufkrUEoM0fvx4HXshI1oJALsVBeEmTZqkU1WytljyufmwVn1wwPcLVDQoFZlmguRM+IVpq8PpQJiOmT\/nm6c+T5ITKCHxEBx544036jbF0u9tp5120h6f3XffvTmnh7ACJCcit1HHCJojClVUM2kWQOY3Ed7Dhg2rqiSpT2aEtcrJgegLVE3uGzu05b9Vk\/fG+tHcN35XVJoJQgOpKdFYNUlZkd\/XLSghyRA9iopmSkWULgF106K8k443NijWpTa2FIcr56sQqCoLB6IvkE3SqTXdNvUvzzQT9t5wkhKSDkGRqGeoaZQrwd2PwZjIZ+ppYzsy2y7V+hCE+zc2B+pdUioyzYScuYayKZlVITnmqGdEYvfs2bM5NcQlSbexX5Gwu6I54FvVsElaNkmnkv1HvZJ5ppk0lPdNAIeARzqYEPNCSok5AihVciTDNdVwoBFAqZr953Gtb576pLGFoRsrPd4zfrD74Dnr3bu3zldDLMQGFEDJJ\/vDWi4c8P0C1SJOyWWfRc7xzVOftMd63wCnRx99VHe0ffrpp7W3Dbc\/pRaoy00SLnFFvtMufG4srNU4HCjzC1SvXC4zT60hAXFxSTyI\/v3769o40aYB9fqQAt3l5YC8QHTVoIFiGNVzgOBlsijqOqJbYpXuvPNORVVBaSIQF6tUPcvCCoEDX3AgtM7K5zQA8JQlKltJaqukFMcO7E20WyKYkvABhll6Nh8WhlXbMgdC6yz\/T78W7ZNcdlERKMnCxDTRZYG23jQDIMiSErNhBA4EDgQOVMqBqkDJvCnqHc0n+QkjcCBwIHCgUg54A6VKCQjXBQ4EDgQOmBz4fy4FsqMK5UYeAAAAAElFTkSuQmCC","height":176,"width":293}}
 %---

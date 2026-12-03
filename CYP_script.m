@@ -41,6 +41,7 @@ AMX_tr.Coverage=[];
 AMX_tr.Serial=[];
 AMX_tr.C=[];
 AMX_tr=outerjoin(AMX_tr, AMX_cal);
+%remove unnecessary Ba
 %%
 [AMX_result_MK,AMX_result_LMSlog,AMX_result_LMSlin]=all_trend_STN(AMX_tr,AMX_st); %[output:6a46adc6] %[output:72665bd0] %[output:8591ccb8] %[output:147f93fb] %[output:3b60dbbe] %[output:0f0c5cd0] %[output:3c6d9183] %[output:2f300a8f] %[output:076cfa62] %[output:73050a29] %[output:739ccc3f] %[output:90b61416] %[output:354b53e1] %[output:3a1c860d] %[output:3f04cd0a] %[output:9c9cd2b6] %[output:4c0318be] %[output:97096e69] %[output:0d0a1c8a] %[output:57221ab2] %[output:45cb031e] %[output:16c06e4e] %[output:778da162] %[output:20fb95ab] %[output:1d23008f] %[output:3bf3333f] %[output:09ec86d5] %[output:2a1fcd24] %[output:702a741d] %[output:97c95f79] %[output:04dfdef1] %[output:35161873] %[output:4b3f8592] %[output:8fb385ad] %[output:2b425910] %[output:10e3e19f] %[output:320f5dc9] %[output:81e19783] %[output:70554226] %[output:1d8b04c0] %[output:8f343caf] %[output:93538bea] %[output:99f0f653] %[output:760a116a]
 
@@ -48,7 +49,8 @@ writetable(AMX_result_MK,'AMX_res_MK.txt'); %, 'delimiter',',' )
 writetable(AMX_result_LMSlog,'AMX_res_LMSlog.txt'); 
 writetable(AMX_result_LMSlin,'AMX_res_LMSlin.txt'); 
 plot_10y_in_two(AMX_result_MK, AMX_st,'y'); %[output:30ad793c] %[output:58b8e224]
-
+%%
+ timetable_to_netcdf(AMX_tr,'AMX_tr_def.nc');
 
 %[appendix]{"version":"1.0"}
 %---
