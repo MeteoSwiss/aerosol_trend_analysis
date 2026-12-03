@@ -38,7 +38,8 @@ T_CHD_abs_BP=make_table_breakpoints_def(break_CHD_abs_BP);
 names_expA={'expA_bgAE','expA_brAE','expA_grAE','expA_fit'} %[output:1bda24dc]
 break_CHD_expA_BP=change_point_analysis_Def(CHD_cal,names_expA,0.05,'CHD','Absorption exponent'); %[output:0a625657] %[output:6dc6abca] %[output:77654654] %[output:89620bea]
 T_CHD_expA_BP=make_table_breakpoints_def(break_CHD_expA_BP);
-
+%%
+ timetable_to_netcdf(ZSF_tr,'ZSF_tr_def.nc');
 
 %[appendix]{"version":"1.0"}
 %---

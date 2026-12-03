@@ -8,7 +8,12 @@ GIF_st.footp='U';
 GIF_rd=read_ebas_merged_STN('C:\github_trend\raw_data\merged_SIRTA Atmospheric Research Observatory.nc', GIF_st);
 
 names_rd=fieldnames(GIF_rd);
-
+%%
+% load new AE data via import
+GIF_AE31.Properties.DimensionNames{1}='Time'; %only 2012
+GIF_AE33.Properties.DimensionNames{1}='Time'; % 29.1.2013-7.2.2013 overlap between AE31 and AE33
+GIF_AE=outerjoin(GIF_AE31, GIF_AE33);
+plotFigControl(GIF_AE,GIF_st.name);
 %%
 datevec(GIF_rd.Time(1)) % begin in 2010 %[output:8271a9ab]
 datevec(GIF_rd.Time(end)) % end in 2025 %[output:1550d4df]
